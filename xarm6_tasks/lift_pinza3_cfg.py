@@ -40,7 +40,7 @@ Q_PREVIO_T0 = {"joint1": 0.006937, "joint2": 0.256482, "joint3": -1.083933, "joi
 ALTURA_BASE = 0.165
 H_MESA, MESA, MESA_CENTRO_X = 0.020, (1.4, 1.4, 0.020), 0.1
 BLOQUE = (0.198, 0.141)
-BANDA_X, BANDA_Y, BANDA_Z = (0.252, 0.728), (-0.540, 0.548), 0.087
+BANDA_X, BANDA_Y, BANDA_Z = (0.0, 0.70), (-0.68, 0.68), 0.087  # 11-dic: ensanchada para cubrir r<=0,65 m y q1 +-90 (antes (0.252, 0.728), (-0.540, 0.548))
 BANDEJA_X, BANDEJA_Y = -0.375, (0.30, 0.0, -0.30)
 BANDEJA_T, BANDEJA_ALTO, BANDEJA_FONDO = 0.004, 0.030, 0.007  # espesor de pared: SUPUESTO
 NEGRO, GRIS = (0.1, 0.1, 0.1), (0.55, 0.55, 0.58)
