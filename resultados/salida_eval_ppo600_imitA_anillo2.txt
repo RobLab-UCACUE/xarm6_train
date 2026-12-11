@@ -1,0 +1,64 @@
+=== evaluacion ppo600_imitA_anillo2 (2026-12-09_08-30-10/model_9997.pt) semillas 3000 y 3001 2026-12-11_13:25:06 ===
+umbral de cierre en el cfg: auto_incl_max_deg=8.0
+[K] termino aumento_incl: peso -5.0 | params {'eje_local': (0.0, 0.0, 1.0), 'tol_deg': 1.0, 'ancho_deg': 5.0, 'tope': 3.0}
+[K] === 2026-12-09_08-30-10/model_9997.pt | vivos 91/128 | sujetan alguna vez 3 ===
+[K] sujetan alguna vez | n=3: muy pocos, no se calcula
+[K] levantados (>5 cm) | n=1: muy pocos, no se calcula
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=1: muy pocos, no se calcula
+[K] no se tuercen | n=2: muy pocos, no se calcula
+[K] === fin ===
+[R] === 2026-12-09_08-30-10/model_9997.pt | vivos 91/128 | levantados 1 ===
+[R] altura final = z del tomate - z inicial (cm); cambio de incl desde el cierre (grados); zona: todos
+[R] levantado | altura final <8 cm | n=0: muy pocos, no se calcula
+[R] levantado | altura final 8-11 cm | n=0: muy pocos, no se calcula
+[R] levantado | altura final 11-14 cm | n=0: muy pocos, no se calcula
+[R] levantado | altura final >14 cm | n=1: muy pocos, no se calcula
+[R] cierra sin levantar | n=2: muy pocos, no se calcula
+[R] === fin ===
+[A] === 2026-12-09_08-30-10/model_9997.pt | vivos 91/128 | levantados 1 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=1: muy pocos, no se calcula
+[A] todos | cierra sin levantar | n=2: muy pocos, no se calcula
+[A] central | levantado | n=1: muy pocos, no se calcula
+[A] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] === fin ===
+[P] === 2026-12-09_08-30-10/model_9997.pt | vivos 91/128 | pesos: costo -1.5, premio 2.0 (valores por paso, sin dt) ===
+[P] EJE: corr(dy, y0 guardada por el termino) = 1.000 | max |y0 guardada - y0 medida| = 0.00 cm
+[P] punta en t=0 respecto a la base (y, cm): min -1.0 | media 0.5 | max 1.6
+[P] por zona y grupo: n | pasos activos | costo acum | costo/paso activo | costo pico/paso | con costo<-0.1 | premio acum | premio/paso activo
+[P] dy<-1.5 cierra: 0
+[P] dy<-1.5 NO cierra: n 32 | activos 240 | costo acum -28.7 | costo/paso -0.12 | pico -0.14 | con costo 1 | premio acum 288.0 | premio/paso 1.20
+[P] -1.5..3 cierra: n 1 | activos 16 | costo acum 0.0 | costo/paso 0.00 | pico 0.00 | con costo 0 | premio acum 31.3 | premio/paso 1.96
+[P] -1.5..3 NO cierra: n 3 | activos 240 | costo acum -802.8 | costo/paso -3.35 | pico -4.01 | con costo 3 | premio acum 81.8 | premio/paso 0.34
+[P] dy>3 cierra: n 2 | activos 106 | costo acum -125.2 | costo/paso -1.18 | pico -2.74 | con costo 2 | premio acum 84.7 | premio/paso 0.79
+[P] dy>3 NO cierra: n 53 | activos 240 | costo acum -73.4 | costo/paso -0.31 | pico -0.37 | con costo 7 | premio acum 194.4 | premio/paso 0.81
+[P] === fin ===
+[S] === 2026-12-09_08-30-10/model_9997.pt | vivos 91/128 | levantados 1 ===
+[S] cambio con signo = final - paso de cierre (grados); incl = angulo de la pinza respecto a la vertical
+[S] todos | levantado | n=1: muy pocos, no se calcula
+[S] todos | cierra sin levantar | n=2: muy pocos, no se calcula
+[S] central | levantado | n=1: muy pocos, no se calcula
+[S] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[S] === fin ===
+[M] === 2026-12-09_08-30-10/model_9997.pt | vivos 91/128 | umbral movido 1.0 cm ===
+[M] NOM (m): x 0.5045, y 0.0035 | tomate inicial respecto a la base (cm): x 6.0..62.6 | y -35.3..61.2
+[M] DESPLAZAMIENTO DEL TOMATE hasta el cierre (o hasta el final si nunca cierra): n | movidos > umbral | mediana cm | media cm | hacia el centro (cm, media; + = |dy| bajo)
+[M] dy<-1.5 cierra: 0
+[M] dy<-1.5 NO cierra: n 32 | movidos 1 | mediana 0.00 | media 0.52 | hacia centro +0.09
+[M] -1.5..3 cierra: n 1 | movidos 0 | mediana 0.00 | media 0.00 | hacia centro +0.00
+[M] -1.5..3 NO cierra: n 3 | movidos 3 | mediana 8.04 | media 12.70 | hacia centro -9.76
+[M] dy>3 cierra: n 2 | movidos 2 | mediana 1.80 | media 7.11 | hacia centro -4.35
+[M] dy>3 NO cierra: n 53 | movidos 6 | mediana 0.00 | media 0.64 | hacia centro -0.32
+[M] cierran con dy<-1.5 (primeros 12): dy | paso de cierre | desplazamiento cm | hacia centro cm
+[M] === fin ===
+[I] === 2026-12-09_08-30-10/model_9997.pt | vivos 91/128 | sujetan alguna vez 3 | incl en grados desde la vertical ===
+[I] todos | sujetan alguna vez | n=3: muy pocos, no se calcula
+[I] todos | levantados | n=1: muy pocos, no se calcula
+[I] todos | cierran sin levantar | n=2: muy pocos, no se calcula
+[I] central | sujetan alguna vez | n=1: muy pocos, no se calcula
+[I] central | levantados | n=1: muy pocos, no se calcula
+[I] central | cierran sin levantar | n=0: muy pocos, no se calcula
+[I] === fin ===
+=== fin ppo600_imitA_anillo2 ===
+error de posicion usado: vibracion sigma 0 cm, desfase sigma 0 cm (por eje)
+anillo usado (XARM_ANILLO): 0.376,0.65,-85,85
