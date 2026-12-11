@@ -23,4 +23,8 @@ PYTHONUNBUFFERED=1 PYTHONPATH=$HOME/xarm6_lab systemd-inhibit --what=sleep:idle 
   --external_callback xarm6_tasks.registro.registrar --num_envs 1024 --max_iterations "$ITER" --headless "${EXTRA[@]}" \
   > ~/xarm6_lab/logs/train_$T.log 2>&1
 S=$?
+# 11-dic: genera el CSV de la corrida (cada 25 it) y deja una copia en el repo; no cambia el codigo de salida
+NUEVA=$(ls -t ~/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate | head -n 1)
+bash ~/xarm6_lab/tabla_resultados_entrenamiento.sh "$NUEVA" 25 >/dev/null 2>&1 || true
+mkdir -p ~/xarm6_lab/resultados/entrenamiento_csv/"$NUEVA" && cp ~/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate/"$NUEVA"/tabla_cada25.csv ~/xarm6_lab/resultados/entrenamiento_csv/"$NUEVA"/ 2>/dev/null || true
 echo "salida: $S | iteraciones en el log: $(grep -c 'Learning iteration' ~/xarm6_lab/logs/train_$T.log) | carpeta nueva: $(ls -t ~/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate | head -n 1)"

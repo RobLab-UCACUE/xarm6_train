@@ -27,7 +27,7 @@ from xarm6_tasks.recompensas_pinza3 import pre_agarre  # B1+
 from xarm6_tasks.recompensas_pinza3 import ee_a_punto_agarre  # 19-nov
 from xarm6_tasks.recompensas_pinza3 import accion_muneca_l1, accion_muneca_golpe_l2, accion_muneca_en_pinza, accion_muneca_en_ascenso  # 23-nov
 from xarm6_tasks.recompensas_pinza3 import accion_joint5_levantado  # 27-nov
-from xarm6_tasks.eventos_pinza3 import empezar_en_previo  # B1+
+from xarm6_tasks.eventos_pinza3 import empezar_en_previo, reset_tomate_anillo, empezar_sobre_tomate  # B1+
 from isaaclab.managers import EventTermCfg as EventTerm  # B1+
 from xarm6_tasks.accion_suave_cfg import JointPositionEMAActionCfg  # EMA (config separada)
 from isaaclab.managers import CurriculumTermCfg as CurrTerm  # 23-nov
@@ -40,7 +40,8 @@ Q_PREVIO_T0 = {"joint1": 0.006937, "joint2": 0.256482, "joint3": -1.083933, "joi
 ALTURA_BASE = 0.165
 H_MESA, MESA, MESA_CENTRO_X = 0.020, (1.4, 1.4, 0.020), 0.1
 BLOQUE = (0.198, 0.141)
-BANDA_X, BANDA_Y, BANDA_Z = (0.0, 0.70), (-0.68, 0.68), 0.087  # 11-dic: ensanchada para cubrir r<=0,65 m y q1 +-90 (antes (0.252, 0.728), (-0.540, 0.548))
+BANDA_X, BANDA_Y, BANDA_Z = (0.252, 0.728), (-0.540, 0.548), 0.087  # 11-dic: tamano ORIGINAL (se habia ensanchado; el usuario prefiere la banda como antes)
+PLATAFORMA_X, PLATAFORMA_Y = (0.0, 0.70), (-0.68, 0.68)  # 11-dic: apoyo del tomate a la altura de la banda, cubre r<=0,65 m y q1 +-90; va en 3 trozos alrededor de la banda
 BANDEJA_X, BANDEJA_Y = -0.375, (0.30, 0.0, -0.30)
 BANDEJA_T, BANDEJA_ALTO, BANDEJA_FONDO = 0.004, 0.030, 0.007  # espesor de pared: SUPUESTO
 NEGRO, GRIS = (0.1, 0.1, 0.1), (0.55, 0.55, 0.58)
@@ -50,6 +51,10 @@ R_TOMATE, MASA_TOMATE, AMORT_TOMATE = 0.035, 0.15, 8.0
 TOMATE_POS = (0.5045, 0.0035)  # tomate 0 del CAD (rojo)
 # rango de aparicion alrededor de TOMATE_POS (PROVISIONAL, falta comprobar el alcance con IK)
 RANGO_TOMATE = {"x": (-0.05, 0.05), "y": (-0.15, 0.20), "z": (0.0, 0.0)}
+import os as _os
+_a = _os.environ.get('XARM_ANILLO')
+ANILLO_TOMATE = tuple(float(v) for v in _a.split(',')) if _a else None  # 11-dic: 'r_min,r_max,ang_min,ang_max' (m, m, grados, grados); None = rectangulo de pose_range
+INVERSO_PROB = float(_os.environ.get('XARM_INVERSO_PROB', '0'))  # 11-dic: fraccion de episodios que empiezan sobre el tomate; 0 = apagado
 
 # --- Efector: altura de la punta en el marco de pinza3/base_link (PROVISIONAL; medir)
 OFFSET_EFECTOR = 0.214
@@ -126,6 +131,14 @@ class Pinza3TomateEnvCfg(LiftEnvCfg):
         # Banda quieta y 3 bandejas (estaticas)
         bx, by = 0.5 * (BANDA_X[0] + BANDA_X[1]), 0.5 * (BANDA_Y[0] + BANDA_Y[1])
         self.scene.banda = _caja("Banda", (BANDA_X[1] - BANDA_X[0], BANDA_Y[1] - BANDA_Y[0], BANDA_Z), (bx, by, BANDA_Z / 2), (0.3, 0.3, 0.32))
+        # 11-dic: plataforma a la altura de la banda (color de la mesa), en 3 trozos que no se superponen con la banda
+        trozos = (
+            ("PlataformaA", (PLATAFORMA_X[0], BANDA_X[0]), PLATAFORMA_Y),
+            ("PlataformaB", (BANDA_X[0], PLATAFORMA_X[1]), (PLATAFORMA_Y[0], BANDA_Y[0])),
+            ("PlataformaC", (BANDA_X[0], PLATAFORMA_X[1]), (BANDA_Y[1], PLATAFORMA_Y[1])),
+        )
+        for nom, (x0, x1), (y0, y1) in trozos:
+            setattr(self.scene, nom.lower(), _caja(nom, (x1 - x0, y1 - y0, BANDA_Z), (0.5 * (x0 + x1), 0.5 * (y0 + y1), BANDA_Z / 2), (0.60, 0.43, 0.30)))
         for i, cy in enumerate(BANDEJA_Y):
             setattr(self.scene, f"bandeja{i}_fondo", _caja(f"Bandeja{i}_fondo", (0.25, 0.25, BANDEJA_FONDO), (BANDEJA_X, cy, BANDEJA_FONDO / 2), GRIS))
             zp = BANDEJA_ALTO / 2
@@ -223,6 +236,10 @@ class Pinza3TomateEnvCfg(LiftEnvCfg):
         # L4 (17-nov): ~1/3 de episodios empieza en la pose de agarre (se ejecuta despues de empezar_en_previo)
         self.events.empezar_en_agarre_abierta = EventTerm(func=empezar_en_previo, mode="reset", params={"prob": 0.0, "q": Q_AGARRE_ABIERTA_T0})  # 19-nov: L5 quitada (antes 0.5)  # L5 19-nov: curriculo inverso
         self.events.empezar_en_agarre = EventTerm(func=empezar_en_previo, mode="reset", params={"prob": 0.0, "q": Q_AGARRE_T0, "cerrar": True})
+        if ANILLO_TOMATE is not None:  # 11-dic: tomate en sector de anillo; va DESPUES de reset_object_position
+            self.events.reset_tomate_anillo = EventTerm(func=reset_tomate_anillo, mode='reset', params={'r_min': ANILLO_TOMATE[0], 'r_max': ANILLO_TOMATE[1], 'ang_deg': (ANILLO_TOMATE[2], ANILLO_TOMATE[3])})
+        if INVERSO_PROB > 0:  # 11-dic: curriculo inverso por posicion (arranca sobre el tomate); va DESPUES del anillo
+            self.events.empezar_sobre_tomate = EventTerm(func=empezar_sobre_tomate, mode='reset', params={'prob': INVERSO_PROB, 'tabla': '~/xarm6_lab/xarm6_tasks/tabla_previo_pinza3.json'})
         self.rewards.action_rate.weight = -5e-3  # EMA: vuelve a -5e-3
         self.rewards.joint_vel.weight = -1e-3  # EMA: vuelve a -1e-3
         # 23-nov: peaje por camino recorrido (L1) en joint4/joint6; el peso sube con la rampa de abajo (reemplaza giro_muneca: joint_vel_l2, -0.01)
