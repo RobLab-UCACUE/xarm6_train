@@ -1,6 +1,6 @@
 """2-dic: SOLO LECTURA. Comprueba que escalar x[:,20:23] (object_position) por f y dividir esas columnas de la primera capa por f
 no cambia la salida del actor ni del critico. No guarda nada.
-Uso: ~/IsaacLab/isaaclab.sh -p ~/xarm6_lab/verificar_escala_obs.py <corrida>/<model_N.pt> [factor=10]"""
+Uso: ~/IsaacLab/isaaclab.sh -p ~/xarm6_lab/herramientas/checkpoints/verificar_escala_obs.py <corrida>/<model_N.pt> [factor=10]"""
 import os, re, sys, torch
 import torch.nn.functional as F
 

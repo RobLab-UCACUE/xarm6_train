@@ -1,4 +1,5 @@
 #!/bin/bash
+# ADVERTENCIA (11-dic): usa las lineas fijas 241-242 del cfg; el cfg ha cambiado desde el 8-dic. Revisar antes de usar.
 # Control sin pareja (8-dic): pone weight=0.0 en empuje_tomate y alineacion_lateral.
 # Respaldo: lift_pinza3_cfg.py.pre_control_sin_pareja (con la pareja activa, -1,5 / +2,0).
 set -eu

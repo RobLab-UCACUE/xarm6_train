@@ -1,6 +1,6 @@
 #!/bin/bash
 # 9-dic: como evaluar_modelo_suelto.sh pero con otra base de semilla de evaluacion (originales intactos, no pisa salidas).
-# Uso: bash ~/xarm6_lab/evaluar_modelo_suelto_semilla.sh <etiqueta> <corrida/model_N.pt> <base_semilla>
+# Uso: bash ~/xarm6_lab/evaluacion/evaluar_modelo_suelto_semilla.sh <etiqueta> <corrida/model_N.pt> <base_semilla>
 # Semillas usadas: base y base+1 (--reps 2). No usar 1000/1001 (evaluaciones previas) ni 2000+ (datos de imitacion).
 ETQ=${1:?Falta la etiqueta}
 MOD=${2:?Falta corrida/model_N.pt}
@@ -14,7 +14,7 @@ LISTA="diagnostico_costo_aumento_incl:K diagnostico_altura_rangos:R diagnostico_
 # copias temporales con la base cambiada (se borran al salir)
 for S in $LISTA; do
   NOM=${S%%:*}
-  sed "s/1000 + r/$BASE + r/" $LAB/$NOM.py > $LAB/tmp_${NOM}_s$BASE.py
+  sed "s/1000 + r/$BASE + r/" $LAB/diagnostico/$NOM.py > $LAB/tmp_${NOM}_s$BASE.py
   if ! grep -q "$BASE + r" $LAB/tmp_${NOM}_s$BASE.py; then echo "No se pudo cambiar la semilla en $NOM: abortado"; rm -f $LAB/tmp_*_s$BASE.py; exit 1; fi
 done
 trap 'rm -f $LAB/tmp_*_s$BASE.py' EXIT

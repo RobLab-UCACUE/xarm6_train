@@ -1,5 +1,5 @@
 """1-dic: lee lr del optimizador y sigma (std) de checkpoints. Solo lectura.
-Uso: ./isaaclab.sh -p ~/xarm6_lab/ver_lr_std_checkpoint.py <corrida>/<model_N.pt> [...]"""
+Uso: ./isaaclab.sh -p ~/xarm6_lab/herramientas/checkpoints/ver_lr_std_checkpoint.py <corrida>/<model_N.pt> [...]"""
 import os, sys
 import torch
 

@@ -1,4 +1,5 @@
 #!/bin/bash
+# ADVERTENCIA (11-dic): este script copia un respaldo del 8-dic sobre el cfg actual y PIERDE los cambios posteriores (p. ej. el parche de error de posicion del 9-dic). No usar sin revisar.
 # Vuelve el cfg al modo pareja activa (-1,5 / +2,0) usando el respaldo hecho el 8-dic.
 set -eu
 F=~/xarm6_lab/xarm6_tasks/lift_pinza3_cfg.py

@@ -12,7 +12,7 @@ parser.add_argument("--g", type=float, default=1.0)
 parser.add_argument("--lado", type=str, default="ambos", choices=["ambos", "neg"])
 parser.add_argument("--semilla0", type=int, default=2000)
 parser.add_argument("--modelo", required=True, help="<corrida>/<model_N.pt> relativo a la carpeta de logs")
-parser.add_argument("--out", required=True, help="nombre del archivo de salida (se guarda en ~/xarm6_lab; no se sobrescribe)")
+parser.add_argument("--out", required=True, help="nombre del archivo de salida (se guarda en ~/xarm6_lab/imitacion; no se sobrescribe)")
 AppLauncher.add_app_launcher_args(parser)
 args_cli = parser.parse_args()
 simulation_app = AppLauncher(args_cli).app
@@ -83,7 +83,7 @@ def rollout(env, u, mlp, semilla, n, T):
 
 def main():
     n, T = args_cli.num_envs, args_cli.pasos
-    dst = os.path.join(os.path.expanduser("~/xarm6_lab"), args_cli.out)
+    dst = os.path.join(os.path.expanduser("~/xarm6_lab/imitacion"), args_cli.out)
     if os.path.exists(dst):
         raise SystemExit("Ya existe (no se sobrescribe): " + dst)
     ruta = os.path.join(BASE, args_cli.modelo)

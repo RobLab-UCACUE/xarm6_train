@@ -7,7 +7,7 @@ import time
 from isaaclab.app import AppLauncher
 
 parser = argparse.ArgumentParser(description="Agarre guionizado dentro del entorno xArm6 + pinza v2")
-parser.add_argument("--cinematica", type=str, default="~/xarm6_lab/cinematica_pinza3.json")
+parser.add_argument("--cinematica", type=str, default="~/xarm6_lab/herramientas/assets_y_escena/cinematica_pinza3.json")
 parser.add_argument("--pausa", type=float, default=0.0, help="segundos de espera por paso")
 parser.add_argument("--esperar", action="store_true", help="deja la ventana abierta al terminar")
 AppLauncher.add_app_launcher_args(parser)

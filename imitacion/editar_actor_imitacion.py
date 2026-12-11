@@ -6,7 +6,7 @@ import torch
 import torch.nn as nn
 
 p = argparse.ArgumentParser()
-p.add_argument("--datos", nargs="+", required=True, help="archivos .pt de recoger_datos_guia_q1.py (en ~/xarm6_lab)")
+p.add_argument("--datos", nargs="+", required=True, help="archivos .pt de recoger_datos_guia_q1.py (en ~/xarm6_lab/imitacion)")
 p.add_argument("--modelo", required=True, help="<corrida>/<model_N.pt> relativo a logs")
 p.add_argument("--salida", required=True, help="nombre del nuevo .pt (en la misma carpeta de la corrida)")
 p.add_argument("--epocas", type=int, default=300)
@@ -33,7 +33,7 @@ net = construir(); net.load_state_dict(sd)
 
 O, L, AN, VAL = [], [], [], []
 for f in a.datos:
-    d = torch.load(os.path.join(os.path.expanduser("~/xarm6_lab"), f), map_location="cpu", weights_only=False)
+    d = torch.load(os.path.join(os.path.expanduser("~/xarm6_lab/imitacion"), f), map_location="cpu", weights_only=False)
     n = d["obs"].shape[0]; por_rep = n // a.reps
     idx = torch.arange(n)
     O.append(d["obs"]); L.append(d["a0_lab"]); AN.append(d["antes"])

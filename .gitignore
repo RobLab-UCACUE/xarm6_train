@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 logs/
 *.pt
-!datos_guia_q1_ronda1.pt
+!imitacion/*.pt
 !checkpoints/**/*.pt
 *.pre_*
 *.bak

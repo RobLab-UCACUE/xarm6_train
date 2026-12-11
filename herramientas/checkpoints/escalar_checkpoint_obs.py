@@ -1,7 +1,7 @@
 """2-dic: crea <model_N>_escala<f>.pt a partir de un checkpoint, sin tocar el original.
 Cambia SOLO las columnas 20:23 (object_position) de la primera capa de actor y critico (/f) y las mismas columnas del
 estado de Adam (exp_avg *f, exp_avg_sq *f^2). Debe usarse con ObsTerm scale=f en object_position. Comprueba el resultado.
-Uso: ~/IsaacLab/isaaclab.sh -p ~/xarm6_lab/escalar_checkpoint_obs.py <corrida>/<model_N.pt> <factor>"""
+Uso: ~/IsaacLab/isaaclab.sh -p ~/xarm6_lab/herramientas/checkpoints/escalar_checkpoint_obs.py <corrida>/<model_N.pt> <factor>"""
 import copy, hashlib, os, re, sys, torch
 import torch.nn.functional as F
 

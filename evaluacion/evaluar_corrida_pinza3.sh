@@ -1,5 +1,5 @@
 #!/bin/bash
-# Uso: bash ~/xarm6_lab/evaluar_corrida_pinza3.sh <carpeta_corrida> <model_N.pt> [<model_N.pt> ...]
+# Uso: bash ~/xarm6_lab/evaluacion/evaluar_corrida_pinza3.sh <carpeta_corrida> <model_N.pt> [<model_N.pt> ...]
 # Tabla de entrenamiento (+ aumento_incl y muneca_*) y diagnosticos [K], [R], [A] sobre los checkpoints dados.
 set -u
 CARPETA=${1:?Falta la carpeta de la corrida}
@@ -21,6 +21,6 @@ MODELOS=()
 for m in "$@"; do MODELOS+=("$CARPETA/$m"); done
 for S in diagnostico_costo_aumento_incl:K diagnostico_altura_rangos:R diagnostico_altura_levantamiento:A; do
   NOM=${S%%:*}; TAG=${S##*:}
-  PYTHONPATH=$HOME/xarm6_lab ./isaaclab.sh -p ~/xarm6_lab/$NOM.py --headless --reps 2 --modelos "${MODELOS[@]}" 2>&1 \
+  PYTHONPATH=$HOME/xarm6_lab ./isaaclab.sh -p ~/xarm6_lab/diagnostico/$NOM.py --headless --reps 2 --modelos "${MODELOS[@]}" 2>&1 \
     | grep -E "^\[$TAG\]|Error|Traceback|error" | tee ~/xarm6_lab/resultados/salida_${NOM}_$CARPETA.txt
 done

@@ -19,7 +19,7 @@ parser.add_argument("--punta_z", type=float, default=0.010, help="altura del tcp
 parser.add_argument("--previo", type=float, default=0.10, help="altura extra de la pose previa al agarre (m)")
 parser.add_argument("--home_r", type=float, default=0.30, help="distancia del tcp de reposo al eje del brazo (m)")
 parser.add_argument("--home_z", type=float, default=0.25, help="altura del tcp de reposo sobre la mesa (m)")
-parser.add_argument("--salida", type=str, default="~/xarm6_lab/cinematica_pinza3.json")
+parser.add_argument("--salida", type=str, default="~/xarm6_lab/herramientas/assets_y_escena/cinematica_pinza3.json")
 AppLauncher.add_app_launcher_args(parser)
 args_cli = parser.parse_args()
 simulation_app = AppLauncher(args_cli).app

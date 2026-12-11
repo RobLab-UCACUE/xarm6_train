@@ -3,7 +3,7 @@ import argparse, json, math, os
 import numpy as np
 
 p = argparse.ArgumentParser()
-p.add_argument("--json", default="~/xarm6_lab/cinematica_pinza3.json")
+p.add_argument("--json", default="~/xarm6_lab/herramientas/assets_y_escena/cinematica_pinza3.json")
 p.add_argument("--x", type=float, default=-0.375)
 p.add_argument("--y", type=float, default=-0.080)
 p.add_argument("--z", type=float, default=0.120, help="altura del tcp al soltar (m sobre la mesa)")
