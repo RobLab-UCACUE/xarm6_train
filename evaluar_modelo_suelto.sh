@@ -4,7 +4,7 @@
 ETQ=${1:?Falta la etiqueta (p. ej. imitA_r1)}
 MOD=${2:?Falta corrida/model_N.pt}
 LAB=~/xarm6_lab
-SAL=$LAB/salida_eval_${ETQ}.txt
+SAL=$LAB/resultados/salida_eval_${ETQ}.txt
 if [ -e "$SAL" ]; then echo "Ya existe (no se sobrescribe): $SAL"; exit 1; fi
 if [ ! -e ~/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate/$MOD ]; then echo "No existe el checkpoint: $MOD"; exit 1; fi
 cd ~/IsaacLab || exit 1

@@ -6,4 +6,4 @@ export XARM_ERR_VIB_CM=$VIB
 export XARM_ERR_BIAS_CM=$BIAS
 echo "error de posicion del tomate: vibracion sigma $VIB cm, desfase sigma $BIAS cm (por eje)"
 bash ~/xarm6_lab/evaluar_modelo_suelto_semilla.sh "$ETQ" "$MOD" "$BASE"
-echo "error de posicion usado: vibracion sigma $VIB cm, desfase sigma $BIAS cm (por eje)" >> ~/xarm6_lab/salida_eval_${ETQ}.txt
+echo "error de posicion usado: vibracion sigma $VIB cm, desfase sigma $BIAS cm (por eje)" >> ~/xarm6_lab/resultados/salida_eval_${ETQ}.txt

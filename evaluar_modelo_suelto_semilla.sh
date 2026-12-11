@@ -6,7 +6,7 @@ ETQ=${1:?Falta la etiqueta}
 MOD=${2:?Falta corrida/model_N.pt}
 BASE=${3:?Falta la base de semilla (p. ej. 3000)}
 LAB=~/xarm6_lab
-SAL=$LAB/salida_eval_${ETQ}.txt
+SAL=$LAB/resultados/salida_eval_${ETQ}.txt
 if [ -e "$SAL" ]; then echo "Ya existe (no se sobrescribe): $SAL"; exit 1; fi
 if [ ! -e ~/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate/$MOD ]; then echo "No existe el checkpoint: $MOD"; exit 1; fi
 if [ "$BASE" = "1000" ]; then echo "La base 1000 es la de siempre: usa otra"; exit 1; fi

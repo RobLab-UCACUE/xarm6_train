@@ -22,5 +22,5 @@ for m in "$@"; do MODELOS+=("$CARPETA/$m"); done
 for S in diagnostico_costo_aumento_incl:K diagnostico_altura_rangos:R diagnostico_altura_levantamiento:A; do
   NOM=${S%%:*}; TAG=${S##*:}
   PYTHONPATH=$HOME/xarm6_lab ./isaaclab.sh -p ~/xarm6_lab/$NOM.py --headless --reps 2 --modelos "${MODELOS[@]}" 2>&1 \
-    | grep -E "^\[$TAG\]|Error|Traceback|error" | tee ~/xarm6_lab/salida_${NOM}_$CARPETA.txt
+    | grep -E "^\[$TAG\]|Error|Traceback|error" | tee ~/xarm6_lab/resultados/salida_${NOM}_$CARPETA.txt
 done

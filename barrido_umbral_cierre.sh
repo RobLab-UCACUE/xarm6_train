@@ -4,7 +4,7 @@
 # Al terminar (o si algo falla) deja el umbral en el valor que tenia al empezar.
 LAB=~/xarm6_lab
 CFG=$LAB/xarm6_tasks/lift_pinza3_cfg.py
-SAL=$LAB/salida_barrido_umbral_cierre.txt
+SAL=$LAB/resultados/salida_barrido_umbral_cierre.txt
 ORIG=$(grep -o "auto_incl_max_deg=[0-9.]*" "$CFG" | head -1 | cut -d= -f2)
 if [ -z "$ORIG" ]; then echo "No se encontro auto_incl_max_deg en $CFG: abortado"; exit 1; fi
 if [ $# -lt 2 ]; then echo "Uso: bash barrido_umbral_cierre.sh \"12 10 8\" <corrida/model_N.pt> ..."; exit 1; fi
