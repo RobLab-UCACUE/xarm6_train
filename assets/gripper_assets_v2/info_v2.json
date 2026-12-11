@@ -1,0 +1,34 @@
+{
+ "vol_movil_mm3": 48357.266094170285,
+ "vol_fijo_mm3": 239159.38119890256,
+ "z_corte_dedo_m": 0.141,
+ "vol_dedo_raiz_m3": 2.589907560195372e-05,
+ "vol_dedo_punta_m3": 3.417416340867282e-05,
+ "movil": {
+  "movil2": 1,
+  "LM5UU": 3,
+  "Trapezoidal lead screw Nut tr8x8-4": 1,
+  "M3_36.2": 6,
+  "tapa_movil2": 1,
+  "Tuerca M3": 13,
+  "M3_16.7": 3
+ },
+ "fijo": {
+  "17HE12-1204S": 1,
+  "SoftGripper2": 1,
+  "Tapa nema17": 1,
+  "acople 5mm": 6,
+  "barra 5 mm": 3,
+  "acople": 1,
+  "barre T8": 1,
+  "movil3": 1,
+  "7804K117_Stainless Steel Ball Bearing": 1,
+  "tapa_movil3": 1,
+  "tapa2_nema": 1,
+  "M3_36.2": 3,
+  "Tuerca M3": 27,
+  "M3_16.7": 6,
+  "M3_8.8": 20,
+  "M3_9.6": 12
+ }
+}

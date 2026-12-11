@@ -1,0 +1,23 @@
+[M] === 2026-12-04_11-31-32/model_9099.pt | vivos 128/128 | umbral movido 1.0 cm ===
+[M] NOM (m): x 0.5045, y 0.0035 | tomate inicial respecto a la base (cm): x 48.0..52.9 | y -3.6..5.3
+[M] DESPLAZAMIENTO DEL TOMATE hasta el cierre (o hasta el final si nunca cierra): n | movidos > umbral | mediana cm | media cm | hacia el centro (cm, media; + = |dy| bajo)
+[M] dy<-1.5 cierra: n 33 | movidos 33 | mediana 2.76 | media 3.14 | hacia centro +1.63
+[M] dy<-1.5 NO cierra: n 13 | movidos 13 | mediana 7.68 | media 7.23 | hacia centro +1.51
+[M] -1.5..3 cierra: n 54 | movidos 28 | mediana 1.09 | media 1.26 | hacia centro -0.07
+[M] -1.5..3 NO cierra: n 1 | movidos 1 | mediana 20.82 | media 20.82 | hacia centro -1.08
+[M] dy>3 cierra: n 26 | movidos 4 | mediana 0.01 | media 0.38 | hacia centro -0.11
+[M] dy>3 NO cierra: n 1 | movidos 1 | mediana 23.06 | media 23.06 | hacia centro -1.89
+[M] cierran con dy<-1.5 (primeros 12): dy | paso de cierre | desplazamiento cm | hacia centro cm
+[M]   -2.7 | 39 | 2.17 | +1.55
+[M]   -2.0 | 134 | 3.14 | +1.52
+[M]   -3.9 | 44 | 4.53 | +3.89
+[M]   -1.6 | 40 | 5.40 | -0.31
+[M]   -3.5 | 42 | 4.58 | +2.14
+[M]   -1.9 | 33 | 1.99 | +1.92
+[M]   -1.5 | 43 | 2.65 | +0.62
+[M]   -2.4 | 33 | 2.75 | +1.67
+[M]   -2.4 | 35 | 2.76 | +1.73
+[M]   -2.9 | 121 | 5.10 | +0.79
+[M]   -2.7 | 35 | 2.09 | +1.89
+[M]   -2.7 | 38 | 3.54 | +1.61
+[M] === fin ===

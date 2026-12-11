@@ -1,0 +1,27 @@
+[K] termino aumento_incl: peso -5.0 | params {'eje_local': (0.0, 0.0, 1.0), 'tol_deg': 3.0, 'ancho_deg': 10.0, 'tope': 3.0}
+[K] === 2026-12-02_09-55-57/model_7700.pt | vivos 127/128 | sujetan alguna vez 52 ===
+[K] sujetan alguna vez | n=52 | pasos sujeto 213.0 (187.1..218.0) | con algun costo 0.33 | costo medio por paso sujeto (puntos) 0.0 (0.0..1.0) | aumento max sobre referencia (grados) 0.8 (0.0..6.7) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=52 | pasos sujeto 213.0 (187.1..218.0) | con algun costo 0.33 | costo medio por paso sujeto (puntos) 0.0 (0.0..1.0) | aumento max sobre referencia (grados) 0.8 (0.0..6.7) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=6 | pasos sujeto 215.0 (204.0..218.0) | con algun costo 1.00 | costo medio por paso sujeto (puntos) 1.4 (0.9..2.5) | aumento max sobre referencia (grados) 6.5 (6.2..9.3) | fraccion de pasos en el tope 0.00
+[K] no se tuercen | n=46 | pasos sujeto 213.0 (185.5..218.0) | con algun costo 0.24 | costo medio por paso sujeto (puntos) 0.0 (0.0..0.2) | aumento max sobre referencia (grados) 0.3 (0.0..5.4) | fraccion de pasos en el tope 0.00
+[K] === 2026-12-02_09-55-57/model_7750.pt | vivos 128/128 | sujetan alguna vez 57 ===
+[K] sujetan alguna vez | n=57 | pasos sujeto 214.0 (190.8..218.0) | con algun costo 0.46 | costo medio por paso sujeto (puntos) 0.0 (0.0..1.1) | aumento max sobre referencia (grados) 1.8 (0.0..7.0) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=57 | pasos sujeto 214.0 (190.8..218.0) | con algun costo 0.46 | costo medio por paso sujeto (puntos) 0.0 (0.0..1.1) | aumento max sobre referencia (grados) 1.8 (0.0..7.0) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=7 | pasos sujeto 216.0 (201.6..218.0) | con algun costo 1.00 | costo medio por paso sujeto (puntos) 1.9 (1.0..2.9) | aumento max sobre referencia (grados) 7.8 (6.0..9.4) | fraccion de pasos en el tope 0.00
+[K] no se tuercen | n=50 | pasos sujeto 214.0 (190.6..218.0) | con algun costo 0.38 | costo medio por paso sujeto (puntos) 0.0 (0.0..0.4) | aumento max sobre referencia (grados) 1.0 (0.0..4.2) | fraccion de pasos en el tope 0.00
+[K] === 2026-12-02_09-55-57/model_7800.pt | vivos 128/128 | sujetan alguna vez 55 ===
+[K] sujetan alguna vez | n=55 | pasos sujeto 215.0 (201.2..218.0) | con algun costo 0.53 | costo medio por paso sujeto (puntos) 0.0 (0.0..3.0) | aumento max sobre referencia (grados) 3.5 (0.0..9.6) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=55 | pasos sujeto 215.0 (201.2..218.0) | con algun costo 0.53 | costo medio por paso sujeto (puntos) 0.0 (0.0..3.0) | aumento max sobre referencia (grados) 3.5 (0.0..9.6) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=13 | pasos sujeto 205.0 (187.8..218.0) | con algun costo 1.00 | costo medio por paso sujeto (puntos) 2.7 (1.2..4.5) | aumento max sobre referencia (grados) 9.3 (6.3..13.1) | fraccion de pasos en el tope 0.00
+[K] no se tuercen | n=42 | pasos sujeto 216.0 (205.0..218.0) | con algun costo 0.38 | costo medio por paso sujeto (puntos) 0.0 (0.0..0.4) | aumento max sobre referencia (grados) 1.6 (0.0..4.7) | fraccion de pasos en el tope 0.00
+[K] === 2026-12-02_09-55-57/model_7900.pt | vivos 127/128 | sujetan alguna vez 56 ===
+[K] sujetan alguna vez | n=56 | pasos sujeto 215.0 (174.5..218.0) | con algun costo 0.48 | costo medio por paso sujeto (puntos) 0.0 (0.0..1.7) | aumento max sobre referencia (grados) 2.9 (0.0..8.3) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=55 | pasos sujeto 215.0 (176.8..218.0) | con algun costo 0.47 | costo medio por paso sujeto (puntos) 0.0 (0.0..1.8) | aumento max sobre referencia (grados) 2.9 (0.0..8.3) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=12 | pasos sujeto 198.0 (157.1..217.0) | con algun costo 1.00 | costo medio por paso sujeto (puntos) 1.6 (1.1..2.9) | aumento max sobre referencia (grados) 7.5 (6.1..10.7) | fraccion de pasos en el tope 0.00
+[K] no se tuercen | n=44 | pasos sujeto 216.0 (183.0..218.0) | con algun costo 0.34 | costo medio por paso sujeto (puntos) 0.0 (0.0..0.2) | aumento max sobre referencia (grados) 2.0 (0.0..5.0) | fraccion de pasos en el tope 0.00
+[K] === 2026-12-02_09-55-57/model_7986.pt | vivos 126/128 | sujetan alguna vez 49 ===
+[K] sujetan alguna vez | n=49 | pasos sujeto 216.0 (166.0..217.0) | con algun costo 0.65 | costo medio por paso sujeto (puntos) 0.2 (0.0..4.3) | aumento max sobre referencia (grados) 4.7 (1.1..13.1) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=49 | pasos sujeto 216.0 (166.0..217.0) | con algun costo 0.65 | costo medio por paso sujeto (puntos) 0.2 (0.0..4.3) | aumento max sobre referencia (grados) 4.7 (1.1..13.1) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=21 | pasos sujeto 207.0 (181.0..217.0) | con algun costo 1.00 | costo medio por paso sujeto (puntos) 2.4 (1.4..5.0) | aumento max sobre referencia (grados) 9.5 (7.4..14.8) | fraccion de pasos en el tope 0.00
+[K] no se tuercen | n=28 | pasos sujeto 217.0 (166.0..217.0) | con algun costo 0.39 | costo medio por paso sujeto (puntos) 0.0 (0.0..0.3) | aumento max sobre referencia (grados) 2.6 (0.0..4.8) | fraccion de pasos en el tope 0.00
+[K] === fin ===

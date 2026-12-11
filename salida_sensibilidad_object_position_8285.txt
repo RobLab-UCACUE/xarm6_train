@@ -1,0 +1,45 @@
+[S] politica: /home/alejandr05/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate/2026-12-03_09-09-16/model_8285.pt (modificada Thu Dec  3 09:14:23 2026)
+[S] termino object_position; escala por componente (x,y,z): [10.0, 10.0, 10.0]
+[S] termino joint_pos: dims (10,) -> columnas 0..9
+[S] termino joint_vel: dims (10,) -> columnas 10..19
+[S] termino object_position: dims (3,) -> columnas 20..22
+[S] termino target_object_position: dims (7,) -> columnas 23..29
+[S] termino actions: dims (7,) -> columnas 30..36
+[S] termino objeto_menos_punta: dims (3,) -> columnas 37..39
+[S] === antes del paso 1 (ya hechos 0) ===
+[S] columnas de accion:                          0       1       2       3       4       5       6
+[S] accion nominal, media entornos:    +0.125  +1.264  -0.403  -0.094  -1.629  +0.140  +0.529
+[S] accion nominal, desv entre ent.:   +0.013  +0.022  +0.004  +0.006  +0.038  +0.003  +0.039
+[S] d accion / d x (por cm), media:  +0.000  +0.002  +0.000  +0.000  -0.004  +0.001  +0.001
+[S] d accion / d y (por cm), media:  +0.002  +0.005  -0.000  +0.001  -0.007  -0.000  -0.003
+[S] d accion / d z (por cm), media:  +0.004  +0.006  +0.001  +0.000  -0.003  -0.002  -0.003
+[S] desv real de y del termino = 2.70 cm -> cambio de accion (col y) por ese rango:  +0.006  +0.012  -0.001  +0.003  -0.018  -0.001  -0.007
+[S] cambio por rango de y / desv entre entornos:           +0.417  +0.566  +0.327  +0.427  +0.466  +0.252  +0.191
+[S] === antes del paso 11 (ya hechos 10) ===
+[S] columnas de accion:                          0       1       2       3       4       5       6
+[S] accion nominal, media entornos:    +0.281  +1.164  -0.569  +0.084  -0.905  +0.630  +0.823
+[S] accion nominal, desv entre ent.:   +0.010  +0.019  +0.002  +0.006  +0.021  +0.004  +0.029
+[S] d accion / d x (por cm), media:  -0.000  +0.001  -0.001  -0.000  -0.004  +0.001  +0.001
+[S] d accion / d y (por cm), media:  +0.001  +0.003  -0.001  +0.001  -0.005  +0.000  -0.001
+[S] d accion / d z (por cm), media:  +0.004  +0.005  -0.000  +0.000  -0.005  -0.000  -0.003
+[S] desv real de y del termino = 2.70 cm -> cambio de accion (col y) por ese rango:  +0.004  +0.009  -0.003  +0.001  -0.014  +0.001  -0.004
+[S] cambio por rango de y / desv entre entornos:           +0.385  +0.460  +1.352  +0.225  +0.674  +0.257  +0.128
+[S] === antes del paso 21 (ya hechos 20) ===
+[S] columnas de accion:                          0       1       2       3       4       5       6
+[S] accion nominal, media entornos:    +0.114  -0.176  -0.338  +0.035  +0.732  -0.307  +0.226
+[S] accion nominal, desv entre ent.:   +0.114  +0.103  +0.078  +0.029  +0.222  +0.094  +0.457
+[S] d accion / d x (por cm), media:  -0.000  +0.002  -0.001  -0.000  -0.005  +0.000  +0.001
+[S] d accion / d y (por cm), media:  +0.002  +0.005  -0.001  +0.001  -0.008  -0.001  -0.002
+[S] d accion / d z (por cm), media:  +0.004  +0.007  +0.002  -0.000  -0.003  -0.002  -0.003
+[S] desv real de y del termino = 2.51 cm -> cambio de accion (col y) por ese rango:  +0.004  +0.014  -0.003  +0.002  -0.020  -0.002  -0.006
+[S] cambio por rango de y / desv entre entornos:           +0.035  +0.132  +0.039  +0.084  +0.092  +0.019  +0.013
+[S] === antes del paso 41 (ya hechos 40) ===
+[S] columnas de accion:                          0       1       2       3       4       5       6
+[S] accion nominal, media entornos:    +0.053  -0.207  -0.075  -0.005  -0.188  -0.033  +0.716
+[S] accion nominal, desv entre ent.:   +0.335  +0.039  +0.148  +0.012  +0.312  +0.096  +0.451
+[S] d accion / d x (por cm), media:  -0.000  +0.003  +0.000  -0.000  -0.005  +0.001  +0.001
+[S] d accion / d y (por cm), media:  +0.001  +0.005  -0.000  +0.001  -0.008  -0.001  -0.001
+[S] d accion / d z (por cm), media:  +0.004  +0.006  +0.002  -0.000  -0.003  -0.002  -0.002
+[S] desv real de y del termino = 2.04 cm -> cambio de accion (col y) por ese rango:  +0.003  +0.011  -0.000  +0.001  -0.016  -0.001  -0.003
+[S] cambio por rango de y / desv entre entornos:           +0.008  +0.285  +0.001  +0.102  +0.050  +0.013  +0.006
+[S] === fin ===

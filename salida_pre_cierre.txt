@@ -1,0 +1,73 @@
+[P] nombres de articulaciones: ['joint1', 'joint2', 'joint3', 'joint4', 'joint5', 'joint6', 'placa_joint', 'dedo1_joint', 'dedo2_joint', 'dedo3_joint']
+[P] parametros de la regla de cierre: {'auto_dxy': 0.015, 'auto_dz_min': 0.0, 'auto_dz_max': 0.03} (fuente: u.cfg.actions.gripper_action)
+[P] 2026-11-24_12-19-45/model_7388.pt | episodios 128 | vivos 128 | cierran 55 | cierran y pasan por la zona 55 | usados (disparo en paso >= 10) 55
+[P] 2026-11-24_12-19-45/model_7388.pt | paso -10 | incl 3.5 (2.2..14.7) | dz -3.6 cm | dxy 5.6 cm | z punta -0.7 cm | joint1 0.2 joint2 2.8 joint3 -31.9 joint4 0.2 joint5 30.2 joint6 6.5
+[P] 2026-11-24_12-19-45/model_7388.pt | paso -8 | incl 7.4 (3.4..13.6) | dz -2.2 cm | dxy 3.3 cm | z punta -2.1 cm | joint1 0.3 joint2 9.9 joint3 -35.8 joint4 0.4 joint5 23.0 joint6 7.8
+[P] 2026-11-24_12-19-45/model_7388.pt | paso -6 | incl 7.7 (5.7..15.7) | dz -0.2 cm | dxy 2.6 cm | z punta -4.1 cm | joint1 0.4 joint2 16.9 joint3 -39.2 joint4 0.2 joint5 20.4 joint6 8.9
+[P] 2026-11-24_12-19-45/model_7388.pt | paso -4 | incl 11.8 (5.4..15.4) | dz 1.8 cm | dxy 2.6 cm | z punta -6.1 cm | joint1 0.4 joint2 22.6 joint3 -42.3 joint4 0.7 joint5 15.9 joint6 8.9
+[P] 2026-11-24_12-19-45/model_7388.pt | paso -2 | incl 15.3 (5.0..16.7) | dz 1.8 cm | dxy 1.9 cm | z punta -6.1 cm | joint1 0.4 joint2 23.3 joint3 -44.7 joint4 0.8 joint5 8.8 joint6 9.7
+[P] 2026-11-24_12-19-45/model_7388.pt | paso -1 | incl 13.7 (4.6..16.5) | dz 2.1 cm | dxy 1.6 cm | z punta -6.4 cm | joint1 0.5 joint2 23.3 joint3 -45.9 joint4 0.9 joint5 8.3 joint6 9.6
+[P] 2026-11-24_12-19-45/model_7388.pt | paso +0 | incl 11.6 (4.4..16.8) | dz 2.1 cm | dxy 1.3 cm | z punta -6.4 cm | joint1 0.5 joint2 23.6 joint3 -47.2 joint4 0.9 joint5 11.5 joint6 10.1
+[P] 2026-11-24_12-19-45/model_7388.pt | cambio de articulaciones (disparo - 10 pasos antes, mediana, grados): joint1 +0.3 joint2 +21.3 joint3 -15.3 joint4 +0.9 joint5 -8.0 joint6 +5.4
+[P] 2026-11-24_12-19-45/model_7388.pt | incl al disparo 11.6 (4.4..16.8) | > 5: 0.85 | > 10: 0.58 | > 15: 0.45
+[P] 2026-11-24_12-19-45/model_7388.pt | cambio de incl en la ventana (disparo - 10 pasos antes) 2.8 (-7.2..14.5) | incl minima en la ventana 3.5 (2.2..9.5)
+[P] 2026-11-24_12-19-45/model_7388.pt | estaba < 10 en algun paso de la ventana y dispara > 10: 0.56 | estaba < 5 en algun paso y dispara > 10: 0.47
+[P] 2026-11-24_12-19-45/model_7388.pt | pasos entre disparo y placa > 0.5 2.0 (2.0..2.0)
+[P] 2026-11-24_12-19-45/model_7388.pt | correlacion incl al disparo con: dz -0.71 | dxy -0.48 | z punta +0.71
+[P] 2026-12-01_08-49-12/model_7600.pt | episodios 128 | vivos 127 | cierran 71 | cierran y pasan por la zona 71 | usados (disparo en paso >= 10) 71
+[P] 2026-12-01_08-49-12/model_7600.pt | paso -10 | incl 3.2 (2.1..15.5) | dz -3.8 cm | dxy 12.7 cm | z punta -0.5 cm | joint1 0.1 joint2 -0.8 joint3 -29.1 joint4 0.4 joint5 26.9 joint6 5.4
+[P] 2026-12-01_08-49-12/model_7600.pt | paso -8 | incl 5.0 (2.3..15.6) | dz -2.6 cm | dxy 8.3 cm | z punta -1.7 cm | joint1 0.2 joint2 6.4 joint3 -33.3 joint4 0.5 joint5 24.7 joint6 6.6
+[P] 2026-12-01_08-49-12/model_7600.pt | paso -6 | incl 8.4 (4.8..16.0) | dz -0.9 cm | dxy 4.9 cm | z punta -3.4 cm | joint1 0.2 joint2 13.5 joint3 -37.0 joint4 0.9 joint5 19.9 joint6 6.8
+[P] 2026-12-01_08-49-12/model_7600.pt | paso -4 | incl 10.7 (5.2..17.2) | dz -0.1 cm | dxy 3.6 cm | z punta -4.2 cm | joint1 0.3 joint2 17.9 joint3 -40.6 joint4 1.1 joint5 15.8 joint6 8.2
+[P] 2026-12-01_08-49-12/model_7600.pt | paso -2 | incl 13.1 (5.0..16.2) | dz 0.8 cm | dxy 2.3 cm | z punta -5.1 cm | joint1 0.3 joint2 19.6 joint3 -43.6 joint4 1.3 joint5 12.3 joint6 8.9
+[P] 2026-12-01_08-49-12/model_7600.pt | paso -1 | incl 14.6 (4.8..16.2) | dz 1.3 cm | dxy 1.7 cm | z punta -5.6 cm | joint1 0.3 joint2 20.3 joint3 -45.1 joint4 1.3 joint5 9.0 joint6 9.4
+[P] 2026-12-01_08-49-12/model_7600.pt | paso +0 | incl 14.9 (4.8..16.9) | dz 1.5 cm | dxy 1.4 cm | z punta -5.8 cm | joint1 0.4 joint2 22.9 joint3 -45.9 joint4 1.4 joint5 7.0 joint6 9.6
+[P] 2026-12-01_08-49-12/model_7600.pt | cambio de articulaciones (disparo - 10 pasos antes, mediana, grados): joint1 +0.3 joint2 +25.2 joint3 -14.6 joint4 +1.3 joint5 -12.6 joint6 +6.8
+[P] 2026-12-01_08-49-12/model_7600.pt | incl al disparo 14.9 (4.8..16.9) | > 5: 0.86 | > 10: 0.68 | > 15: 0.49
+[P] 2026-12-01_08-49-12/model_7600.pt | cambio de incl en la ventana (disparo - 10 pasos antes) 5.7 (-7.5..14.6) | incl minima en la ventana 3.2 (2.0..10.4)
+[P] 2026-12-01_08-49-12/model_7600.pt | estaba < 10 en algun paso de la ventana y dispara > 10: 0.56 | estaba < 5 en algun paso y dispara > 10: 0.49
+[P] 2026-12-01_08-49-12/model_7600.pt | pasos entre disparo y placa > 0.5 2.0 (2.0..2.0)
+[P] 2026-12-01_08-49-12/model_7600.pt | correlacion incl al disparo con: dz -0.21 | dxy -0.38 | z punta +0.21
+[P] 2026-11-25_11-14-36/model_8100.pt | episodios 128 | vivos 123 | cierran 94 | cierran y pasan por la zona 94 | usados (disparo en paso >= 10) 94
+[P] 2026-11-25_11-14-36/model_8100.pt | paso -10 | incl 6.6 (1.8..17.1) | dz -3.5 cm | dxy 11.7 cm | z punta -0.8 cm | joint1 -0.5 joint2 -0.8 joint3 -28.5 joint4 0.5 joint5 22.8 joint6 5.3
+[P] 2026-11-25_11-14-36/model_8100.pt | paso -8 | incl 10.9 (2.0..17.1) | dz -2.4 cm | dxy 7.4 cm | z punta -1.9 cm | joint1 -0.5 joint2 6.4 joint3 -32.9 joint4 0.8 joint5 15.6 joint6 6.7
+[P] 2026-11-25_11-14-36/model_8100.pt | paso -6 | incl 13.0 (4.5..17.8) | dz -0.8 cm | dxy 4.5 cm | z punta -3.5 cm | joint1 -0.4 joint2 13.5 joint3 -36.6 joint4 1.3 joint5 10.5 joint6 7.5
+[P] 2026-11-25_11-14-36/model_8100.pt | paso -4 | incl 14.7 (8.8..19.0) | dz 0.6 cm | dxy 3.9 cm | z punta -4.9 cm | joint1 -0.3 joint2 20.3 joint3 -39.9 joint4 1.6 joint5 6.5 joint6 8.6
+[P] 2026-11-25_11-14-36/model_8100.pt | paso -2 | incl 15.9 (12.7..19.0) | dz 1.4 cm | dxy 2.6 cm | z punta -5.8 cm | joint1 -0.3 joint2 22.3 joint3 -41.6 joint4 1.7 joint5 5.3 joint6 9.0
+[P] 2026-11-25_11-14-36/model_8100.pt | paso -1 | incl 15.8 (13.3..18.2) | dz 1.6 cm | dxy 1.8 cm | z punta -5.9 cm | joint1 -0.2 joint2 22.7 joint3 -42.6 joint4 1.9 joint5 5.4 joint6 9.6
+[P] 2026-11-25_11-14-36/model_8100.pt | paso +0 | incl 16.0 (11.9..18.0) | dz 1.9 cm | dxy 1.3 cm | z punta -6.2 cm | joint1 0.3 joint2 22.9 joint3 -42.9 joint4 2.0 joint5 5.3 joint6 9.8
+[P] 2026-11-25_11-14-36/model_8100.pt | cambio de articulaciones (disparo - 10 pasos antes, mediana, grados): joint1 +0.4 joint2 +25.0 joint3 -15.5 joint4 +1.7 joint5 -17.6 joint6 +6.3
+[P] 2026-11-25_11-14-36/model_8100.pt | incl al disparo 16.0 (11.9..18.0) | > 5: 1.00 | > 10: 0.96 | > 15: 0.71
+[P] 2026-11-25_11-14-36/model_8100.pt | cambio de incl en la ventana (disparo - 10 pasos antes) 9.4 (-2.6..15.8) | incl minima en la ventana 6.6 (1.8..15.5)
+[P] 2026-11-25_11-14-36/model_8100.pt | estaba < 10 en algun paso de la ventana y dispara > 10: 0.68 | estaba < 5 en algun paso y dispara > 10: 0.46
+[P] 2026-11-25_11-14-36/model_8100.pt | pasos entre disparo y placa > 0.5 2.0 (2.0..2.0)
+[P] 2026-11-25_11-14-36/model_8100.pt | correlacion incl al disparo con: dz -0.37 | dxy -0.04 | z punta +0.37
+[P] 2026-12-01_12-06-59/model_8200.pt | episodios 128 | vivos 125 | cierran 91 | cierran y pasan por la zona 91 | usados (disparo en paso >= 10) 91
+[P] 2026-12-01_12-06-59/model_8200.pt | paso -10 | incl 6.7 (1.8..14.5) | dz -3.6 cm | dxy 12.3 cm | z punta -0.7 cm | joint1 -1.7 joint2 -0.8 joint3 -28.6 joint4 0.5 joint5 22.8 joint6 5.2
+[P] 2026-12-01_12-06-59/model_8200.pt | paso -8 | incl 10.7 (2.0..15.9) | dz -2.6 cm | dxy 7.9 cm | z punta -1.7 cm | joint1 -1.8 joint2 6.4 joint3 -33.1 joint4 0.9 joint5 15.6 joint6 6.6
+[P] 2026-12-01_12-06-59/model_8200.pt | paso -6 | incl 13.1 (4.5..17.2) | dz -0.9 cm | dxy 5.2 cm | z punta -3.4 cm | joint1 -1.7 joint2 13.5 joint3 -36.8 joint4 1.4 joint5 11.8 joint6 7.4
+[P] 2026-12-01_12-06-59/model_8200.pt | paso -4 | incl 13.0 (8.9..18.3) | dz 0.7 cm | dxy 4.1 cm | z punta -5.0 cm | joint1 -1.7 joint2 20.4 joint3 -40.3 joint4 1.8 joint5 9.4 joint6 9.0
+[P] 2026-12-01_12-06-59/model_8200.pt | paso -2 | incl 14.6 (12.5..18.5) | dz 1.2 cm | dxy 2.8 cm | z punta -5.5 cm | joint1 -1.6 joint2 22.2 joint3 -42.3 joint4 2.1 joint5 8.6 joint6 9.5
+[P] 2026-12-01_12-06-59/model_8200.pt | paso -1 | incl 14.6 (12.6..17.6) | dz 1.5 cm | dxy 1.9 cm | z punta -5.8 cm | joint1 -1.6 joint2 22.6 joint3 -43.4 joint4 2.0 joint5 8.6 joint6 9.7
+[P] 2026-12-01_12-06-59/model_8200.pt | paso +0 | incl 15.5 (10.9..16.6) | dz 1.9 cm | dxy 1.3 cm | z punta -6.2 cm | joint1 -1.2 joint2 22.9 joint3 -43.9 joint4 2.1 joint5 6.0 joint6 9.9
+[P] 2026-12-01_12-06-59/model_8200.pt | cambio de articulaciones (disparo - 10 pasos antes, mediana, grados): joint1 +0.3 joint2 +25.5 joint3 -14.9 joint4 +1.9 joint5 -16.0 joint6 +6.3
+[P] 2026-12-01_12-06-59/model_8200.pt | incl al disparo 15.5 (10.9..16.6) | > 5: 1.00 | > 10: 0.91 | > 15: 0.57
+[P] 2026-12-01_12-06-59/model_8200.pt | cambio de incl en la ventana (disparo - 10 pasos antes) 8.7 (-3.0..14.5) | incl minima en la ventana 6.7 (1.8..11.4)
+[P] 2026-12-01_12-06-59/model_8200.pt | estaba < 10 en algun paso de la ventana y dispara > 10: 0.75 | estaba < 5 en algun paso y dispara > 10: 0.47
+[P] 2026-12-01_12-06-59/model_8200.pt | pasos entre disparo y placa > 0.5 2.0 (2.0..2.0)
+[P] 2026-12-01_12-06-59/model_8200.pt | correlacion incl al disparo con: dz -0.54 | dxy -0.11 | z punta +0.54
+[P] 2026-12-01_12-06-59/model_8399.pt | episodios 128 | vivos 125 | cierran 85 | cierran y pasan por la zona 85 | usados (disparo en paso >= 10) 85
+[P] 2026-12-01_12-06-59/model_8399.pt | paso -10 | incl 1.9 (1.7..15.1) | dz -5.7 cm | dxy 15.1 cm | z punta 1.4 cm | joint1 -2.7 joint2 -11.7 joint3 -23.7 joint4 -0.0 joint5 33.5 joint6 2.7
+[P] 2026-12-01_12-06-59/model_8399.pt | paso -8 | incl 4.5 (1.9..16.4) | dz -3.9 cm | dxy 13.9 cm | z punta -0.4 cm | joint1 -3.0 joint2 -4.4 joint3 -26.3 joint4 0.1 joint5 26.3 joint6 4.4
+[P] 2026-12-01_12-06-59/model_8399.pt | paso -6 | incl 8.8 (4.4..17.8) | dz -2.9 cm | dxy 10.1 cm | z punta -1.4 cm | joint1 -2.9 joint2 2.8 joint3 -30.7 joint4 0.2 joint5 19.1 joint6 5.9
+[P] 2026-12-01_12-06-59/model_8399.pt | paso -4 | incl 12.9 (8.7..18.5) | dz -1.6 cm | dxy 6.0 cm | z punta -2.7 cm | joint1 -2.9 joint2 10.0 joint3 -34.8 joint4 0.6 joint5 11.9 joint6 7.2
+[P] 2026-12-01_12-06-59/model_8399.pt | paso -2 | incl 14.6 (12.8..19.0) | dz 0.2 cm | dxy 2.9 cm | z punta -4.5 cm | joint1 -2.9 joint2 17.0 joint3 -38.5 joint4 1.0 joint5 8.4 joint6 8.6
+[P] 2026-12-01_12-06-59/model_8399.pt | paso -1 | incl 14.7 (11.4..18.5) | dz 1.2 cm | dxy 1.8 cm | z punta -5.5 cm | joint1 -2.8 joint2 20.4 joint3 -40.4 joint4 1.2 joint5 8.4 joint6 9.4
+[P] 2026-12-01_12-06-59/model_8399.pt | paso +0 | incl 16.0 (10.3..17.7) | dz 1.4 cm | dxy 1.2 cm | z punta -5.7 cm | joint1 -2.8 joint2 21.9 joint3 -42.3 joint4 1.3 joint5 5.5 joint6 9.9
+[P] 2026-12-01_12-06-59/model_8399.pt | cambio de articulaciones (disparo - 10 pasos antes, mediana, grados): joint1 +0.3 joint2 +34.8 joint3 -15.0 joint4 +1.5 joint5 -32.0 joint6 +7.1
+[P] 2026-12-01_12-06-59/model_8399.pt | incl al disparo 16.0 (10.3..17.7) | > 5: 1.00 | > 10: 0.92 | > 15: 0.69
+[P] 2026-12-01_12-06-59/model_8399.pt | cambio de incl en la ventana (disparo - 10 pasos antes) 14.2 (-3.0..15.3) | incl minima en la ventana 1.9 (1.6..11.4)
+[P] 2026-12-01_12-06-59/model_8399.pt | estaba < 10 en algun paso de la ventana y dispara > 10: 0.74 | estaba < 5 en algun paso y dispara > 10: 0.58
+[P] 2026-12-01_12-06-59/model_8399.pt | pasos entre disparo y placa > 0.5 2.0 (2.0..2.0)
+[P] 2026-12-01_12-06-59/model_8399.pt | correlacion incl al disparo con: dz -0.40 | dxy -0.12 | z punta +0.40
+[P] === fin ===

@@ -1,0 +1,8 @@
+[I] === 2026-12-02_09-55-57/model_7986.pt | vivos 126/128 | sujetan alguna vez 49 | incl en grados desde la vertical ===
+[I] todos | sujetan alguna vez | n=49 | incl 10 pasos antes del cierre 16.2 (2.2..16.9) | incl al cierre 4.6 (2.1..6.0) | incl al final 8.6 (3.9..16.1) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | levantados | n=49 | incl 10 pasos antes del cierre 16.2 (2.2..16.9) | incl al cierre 4.6 (2.1..6.0) | incl al final 8.6 (3.9..16.1) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | cierran sin levantar | n=0: muy pocos, no se calcula
+[I] central | sujetan alguna vez | n=31 | incl 10 pasos antes del cierre 16.7 (6.7..17.0) | incl al cierre 5.2 (2.2..6.2) | incl al final 8.7 (4.4..17.1) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | levantados | n=31 | incl 10 pasos antes del cierre 16.7 (6.7..17.0) | incl al cierre 5.2 (2.2..6.2) | incl al final 8.7 (4.4..17.1) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | cierran sin levantar | n=0: muy pocos, no se calcula
+[I] === fin ===

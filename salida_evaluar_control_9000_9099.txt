@@ -1,0 +1,66 @@
+== corrida: 2026-12-08_09-36-37 (cada 50 it) ==
+it    mean_std  mean_reward  mean_episode_length  reaching_object  agarre_tomate  lifting_object  pinza_vertical  tomate_rueda  terminacion  cierre_lejos  altura_en_pinza  success_rate  object_dropping  time_out
+8800  0.02655   -0.3182      13.05                0.06048          0.001309       0               0.1877          -0.0006393    0            -0.003221     3.194e-05        0             0                0.05351
+8850  0.02637   100.4        250                  2.837            1.675          8.158           3.647           -0.009613     0            -0.01008      4.319            0             0.004028         0.996
+8900  0.02739   104.2        250                  2.974            1.835          8.816           3.714           -0.008092     0            -0.007796     4.66             0             0.01066          0.9893
+8950  0.02701   112.2        249.6                3.04             2.022          9.941           3.703           -0.006453     0            -0.00668      5.268            0             0.01074          0.9893
+9000  0.02654   105.2        250                  3.092            1.782          8.629           3.767           -0.00568      0            -0.00501      4.587            0             0.00651          0.9935
+9050  0.02657   113.7        248.8                3.117            2.012          9.783           3.796           -0.00498      -0.0002778   -0.005656     5.157            0             0.002441         0.9976
+9099  0.02637   128.7        250                  3.247            2.17           10.55           3.791           -0.005712     0            -0.004623     5.621            0             0.004883         0.9951
+it    ascenso_rampa  carga_rampa  golpe_rampa  muneca_rampa  action_rate  cierre_lejos  joint_vel   muneca_ascenso  muneca_camino  muneca_carga  muneca_golpe  muneca_joint5  pre_agarre  mean_std
+8800  -25            -12          -60          -6            -0.00021734  -0.0032208    -0.0040727  -1.8299e-05     -0.19466       -0.0043996    -0.10518      0              0.0033753   0.026546
+8850  -25            -12          -60          -6            -0.001291    -0.01008      -0.024771   -0.4791         -0.63315       -0.28114      -0.41984      0              0.65533     0.026372
+8900  -25            -12          -60          -6            -0.00094022  -0.0077963    -0.012526   -0.45104        -0.57118       -0.26925      -0.34349      0              0.75536     0.02739
+8950  -25            -12          -60          -6            -0.0010765   -0.0066801    -0.019079   -0.46756        -0.56602       -0.28058      -0.40159      0              0.84232     0.027014
+9000  -25            -12          -60          -6            -0.00074738  -0.0050096    -0.0094392  -0.39834        -0.4919        -0.2394       -0.26936      0              0.89216     0.02654
+9050  -25            -12          -60          -6            -0.00077465  -0.0056563    -0.010472   -0.46097        -0.49135       -0.2716       -0.27872      0              1.0751      0.026567
+9099  -25            -12          -60          -6            -0.00073628  -0.0046226    -0.0091997  -0.50104        -0.49048       -0.29198      -0.27508      0              1.1485      0.026369
+--- columnas extra (costo nuevo y muneca) ---
+it    aumento_incl  muneca_ascenso  muneca_camino  muneca_carga  muneca_golpe
+8800  0             -1.8299e-05     -0.19466       -0.0043996    -0.10518
+8850  -0.41898      -0.4791         -0.63315       -0.28114      -0.41984
+8900  -0.53331      -0.45104        -0.57118       -0.26925      -0.34349
+8950  -0.9638       -0.46756        -0.56602       -0.28058      -0.40159
+9000  -0.56155      -0.39834        -0.4919        -0.2394       -0.26936
+9050  -0.73153      -0.46097        -0.49135       -0.2716       -0.27872
+9099  -0.42284      -0.50104        -0.49048       -0.29198      -0.27508
+[K] termino aumento_incl: peso -5.0 | params {'eje_local': (0.0, 0.0, 1.0), 'tol_deg': 1.0, 'ancho_deg': 5.0, 'tope': 3.0}
+[K] === 2026-12-08_09-36-37/model_9000.pt | vivos 128/128 | sujetan alguna vez 97 ===
+[K] sujetan alguna vez | n=97 | pasos sujeto 218.0 (120.0..221.0) | con algun costo 0.62 | costo medio por paso sujeto (puntos) 0.0 (0.0..2.0) | aumento max sobre referencia (grados) 1.9 (0.0..6.4) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=95 | pasos sujeto 218.0 (143.6..221.0) | con algun costo 0.62 | costo medio por paso sujeto (puntos) 0.0 (0.0..1.9) | aumento max sobre referencia (grados) 1.9 (0.0..6.3) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=3: muy pocos, no se calcula
+[K] no se tuercen | n=94 | pasos sujeto 218.0 (142.7..221.0) | con algun costo 0.62 | costo medio por paso sujeto (puntos) 0.0 (0.0..1.8) | aumento max sobre referencia (grados) 1.8 (0.0..6.2) | fraccion de pasos en el tope 0.00
+[K] === 2026-12-08_09-36-37/model_9099.pt | vivos 128/128 | sujetan alguna vez 98 ===
+[K] sujetan alguna vez | n=98 | pasos sujeto 219.0 (170.8..223.3) | con algun costo 0.64 | costo medio por paso sujeto (puntos) 0.1 (0.0..2.9) | aumento max sobre referencia (grados) 2.8 (0.0..6.9) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=97 | pasos sujeto 219.0 (172.6..223.4) | con algun costo 0.64 | costo medio por paso sujeto (puntos) 0.1 (0.0..2.7) | aumento max sobre referencia (grados) 2.8 (0.0..6.8) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=10 | pasos sujeto 218.0 (160.1..220.0) | con algun costo 1.00 | costo medio por paso sujeto (puntos) 3.9 (2.6..4.8) | aumento max sobre referencia (grados) 6.6 (5.5..7.2) | fraccion de pasos en el tope 0.00
+[K] no se tuercen | n=88 | pasos sujeto 219.0 (170.8..224.0) | con algun costo 0.60 | costo medio por paso sujeto (puntos) 0.1 (0.0..1.2) | aumento max sobre referencia (grados) 2.1 (0.0..6.4) | fraccion de pasos en el tope 0.00
+[K] === fin ===
+[R] === 2026-12-08_09-36-37/model_9000.pt | vivos 128/128 | levantados 95 ===
+[R] altura final = z del tomate - z inicial (cm); cambio de incl desde el cierre (grados); zona: todos
+[R] levantado | altura final <8 cm | n=10 | cambio de incl mediana -2.0 p90 +1.1 | fraccion que se tuerce (>5 grados) 0.00
+[R] levantado | altura final 8-11 cm | n=26 | cambio de incl mediana -1.7 p90 +1.5 | fraccion que se tuerce (>5 grados) 0.04
+[R] levantado | altura final 11-14 cm | n=40 | cambio de incl mediana +0.2 p90 +2.8 | fraccion que se tuerce (>5 grados) 0.00
+[R] levantado | altura final >14 cm | n=19 | cambio de incl mediana +2.1 p90 +3.5 | fraccion que se tuerce (>5 grados) 0.00
+[R] cierra sin levantar | n=2: muy pocos, no se calcula
+[R] === 2026-12-08_09-36-37/model_9099.pt | vivos 128/128 | levantados 97 ===
+[R] altura final = z del tomate - z inicial (cm); cambio de incl desde el cierre (grados); zona: todos
+[R] levantado | altura final <8 cm | n=6 | cambio de incl mediana +0.1 p90 +2.9 | fraccion que se tuerce (>5 grados) 0.00
+[R] levantado | altura final 8-11 cm | n=24 | cambio de incl mediana -0.6 p90 +4.6 | fraccion que se tuerce (>5 grados) 0.12
+[R] levantado | altura final 11-14 cm | n=42 | cambio de incl mediana +0.4 p90 +5.0 | fraccion que se tuerce (>5 grados) 0.12
+[R] levantado | altura final >14 cm | n=25 | cambio de incl mediana -1.5 p90 +2.9 | fraccion que se tuerce (>5 grados) 0.04
+[R] cierra sin levantar | n=1: muy pocos, no se calcula
+[R] === fin ===
+[A] === 2026-12-08_09-36-37/model_9000.pt | vivos 128/128 | levantados 95 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=95 | altura final (cm) 11.9 (8.1..14.6) | altura maxima (cm) 11.9 (8.9..14.6) | corr(altura final, cambio de incl) +0.45 | cambio de incl: mitad que sube mas +0.9 / mitad que sube menos -1.5
+[A] todos | cierra sin levantar | n=2: muy pocos, no se calcula
+[A] central | levantado | n=54 | altura final (cm) 13.3 (10.5..14.9) | altura maxima (cm) 13.3 (10.5..14.9) | corr(altura final, cambio de incl) +0.38 | cambio de incl: mitad que sube mas +0.9 / mitad que sube menos +0.7
+[A] central | cierra sin levantar | n=1: muy pocos, no se calcula
+[A] === 2026-12-08_09-36-37/model_9099.pt | vivos 128/128 | levantados 97 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=97 | altura final (cm) 12.8 (9.0..15.6) | altura maxima (cm) 12.8 (9.1..15.6) | corr(altura final, cambio de incl) +0.05 | cambio de incl: mitad que sube mas +0.2 / mitad que sube menos +0.1
+[A] todos | cierra sin levantar | n=1: muy pocos, no se calcula
+[A] central | levantado | n=53 | altura final (cm) 13.8 (11.4..16.0) | altura maxima (cm) 13.8 (11.4..16.0) | corr(altura final, cambio de incl) +0.05 | cambio de incl: mitad que sube mas -1.0 / mitad que sube menos +0.2
+[A] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] === fin ===

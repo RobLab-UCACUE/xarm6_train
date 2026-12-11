@@ -1,0 +1,20 @@
+[WARNING] _isaac_sim is present but _isaac_sim/setup_conda_env.sh is missing; Isaac Sim env vars not exported.
+[WARNING] Re-extract the Isaac Sim binary zip if you intend to use the bundled binary.
+[E-A] muestras: train 61440 (antes 4633) | val 15360 (antes 1137)
+[E-A] INICIO val : MSE q1 antes 0.1638 (original 0.1638; R2 0.00) | q1 despues 0.00000 | otras cols 0.00000
+[E-A] INICIO train: MSE q1 antes 0.1507 (original 0.1507; R2 0.00) | q1 despues 0.00000 | otras cols 0.00000
+[E-A] ep 50 val  : MSE q1 antes 0.0005 (original 0.1638; R2 1.00) | q1 despues 0.00014 | otras cols 0.00005
+[E-A] ep 50 train: MSE q1 antes 0.0005 (original 0.1507; R2 1.00) | q1 despues 0.00013 | otras cols 0.00005
+[E-A] ep 100 val  : MSE q1 antes 0.0003 (original 0.1638; R2 1.00) | q1 despues 0.00011 | otras cols 0.00003
+[E-A] ep 100 train: MSE q1 antes 0.0003 (original 0.1507; R2 1.00) | q1 despues 0.00011 | otras cols 0.00003
+[E-A] ep 150 val  : MSE q1 antes 0.0004 (original 0.1638; R2 1.00) | q1 despues 0.00011 | otras cols 0.00002
+[E-A] ep 150 train: MSE q1 antes 0.0004 (original 0.1507; R2 1.00) | q1 despues 0.00011 | otras cols 0.00002
+[E-A] ep 200 val  : MSE q1 antes 0.0001 (original 0.1638; R2 1.00) | q1 despues 0.00008 | otras cols 0.00001
+[E-A] ep 200 train: MSE q1 antes 0.0001 (original 0.1507; R2 1.00) | q1 despues 0.00008 | otras cols 0.00001
+[E-A] ep 250 val  : MSE q1 antes 0.0001 (original 0.1638; R2 1.00) | q1 despues 0.00007 | otras cols 0.00001
+[E-A] ep 250 train: MSE q1 antes 0.0001 (original 0.1507; R2 1.00) | q1 despues 0.00007 | otras cols 0.00002
+[E-A] ep 300 val  : MSE q1 antes 0.0002 (original 0.1638; R2 1.00) | q1 despues 0.00006 | otras cols 0.00001
+[E-A] ep 300 train: MSE q1 antes 0.0002 (original 0.1507; R2 1.00) | q1 despues 0.00006 | otras cols 0.00001
+[E-A] cambio medio |salida nueva - original| por columna (todas las muestras): [0.0272, 0.0021, 0.0012, 0.0008, 0.0023, 0.001, 0.0017]
+[E-A] guardado: /home/alejandr05/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate/2026-12-08_11-07-39/model_9398_imitA_r1.pt | iter 9398
+[INFO] Using Python: "/home/alejandr05/IsaacLab/_isaac_sim/python.sh"

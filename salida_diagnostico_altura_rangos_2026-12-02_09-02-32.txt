@@ -1,0 +1,22 @@
+[R] === 2026-12-02_09-02-32/model_7750.pt | vivos 126/128 | levantados 11 ===
+[R] altura final = z del tomate - z inicial (cm); cambio de incl desde el cierre (grados); zona: todos
+[R] levantado | altura final <8 cm | n=10 | cambio de incl mediana +2.2 p90 +5.3 | fraccion que se tuerce (>5 grados) 0.10
+[R] levantado | altura final 8-11 cm | n=0: muy pocos, no se calcula
+[R] levantado | altura final 11-14 cm | n=1: muy pocos, no se calcula
+[R] levantado | altura final >14 cm | n=0: muy pocos, no se calcula
+[R] cierra sin levantar | n=32 | altura final (cm) 4.6 (4.2..4.9) | distancia punta-tomate final (cm) 0.7 (0.4..1.3) | cierre final 1.0 (1.0..1.0) | fraccion con tomate a <4 cm de la punta y pinza cerrada 0.97
+[R] === 2026-12-02_09-02-32/model_7850.pt | vivos 128/128 | levantados 3 ===
+[R] altura final = z del tomate - z inicial (cm); cambio de incl desde el cierre (grados); zona: todos
+[R] levantado | altura final <8 cm | n=3: muy pocos, no se calcula
+[R] levantado | altura final 8-11 cm | n=0: muy pocos, no se calcula
+[R] levantado | altura final 11-14 cm | n=0: muy pocos, no se calcula
+[R] levantado | altura final >14 cm | n=0: muy pocos, no se calcula
+[R] cierra sin levantar | n=53 | altura final (cm) 4.3 (3.5..4.7) | distancia punta-tomate final (cm) 0.9 (0.6..1.5) | cierre final 1.0 (1.0..1.0) | fraccion con tomate a <4 cm de la punta y pinza cerrada 1.00
+[R] === 2026-12-02_09-02-32/model_7950.pt | vivos 127/128 | levantados 13 ===
+[R] altura final = z del tomate - z inicial (cm); cambio de incl desde el cierre (grados); zona: todos
+[R] levantado | altura final <8 cm | n=13 | cambio de incl mediana +2.7 p90 +8.8 | fraccion que se tuerce (>5 grados) 0.31
+[R] levantado | altura final 8-11 cm | n=0: muy pocos, no se calcula
+[R] levantado | altura final 11-14 cm | n=0: muy pocos, no se calcula
+[R] levantado | altura final >14 cm | n=0: muy pocos, no se calcula
+[R] cierra sin levantar | n=42 | altura final (cm) 4.4 (3.9..4.9) | distancia punta-tomate final (cm) 0.7 (0.3..1.5) | cierre final 1.0 (1.0..1.0) | fraccion con tomate a <4 cm de la punta y pinza cerrada 0.98
+[R] === fin ===

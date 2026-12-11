@@ -1,0 +1,49 @@
+[T] === 2026-12-02_09-55-57/model_7750.pt | episodios 128 | vivos 128 | cierran 57 ===
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | n=57 | altura max 8.4 (7.0..10.2) cm | paso del max menos paso del cierre 20.0 (14.0..55.8) | altura final 6.0 (5.5..6.5) cm | baja desde el max 2.2 (1.4..4.3) cm
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | incl al cierre 5.2 (2.8..6.9) | incl en el max 6.1 (2.7..10.3) | incl al final 5.4 (1.6..11.1)
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | corr(baja desde el max, incl en el max - incl al cierre) +0.29
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | cierre +  0 pasos | altura -0.2 cm | incl 5.2 | altura > 4 cm: 0.00
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | cierre + 10 pasos | altura 7.4 cm | incl 5.1 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | cierre + 20 pasos | altura 8.2 cm | incl 5.7 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | cierre + 30 pasos | altura 8.2 cm | incl 5.7 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | cierre + 40 pasos | altura 8.2 cm | incl 5.5 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | cierre + 60 pasos | altura 8.0 cm | incl 5.3 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | cierre + 80 pasos | altura 7.8 cm | incl 5.1 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | cierre +100 pasos | altura 7.6 cm | incl 5.1 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | cierre +150 pasos | altura 6.8 cm | incl 5.0 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7750.pt | levantados (final > 5 cm) | cierre +200 pasos | altura 6.1 cm | incl 5.3 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7750.pt | suben y bajan (max > 5, final <= 5) | n=0: muy pocos, no se calcula
+[T] 2026-12-02_09-55-57/model_7750.pt | no suben (max <= 5) | n=0: muy pocos, no se calcula
+[T] === 2026-12-02_09-55-57/model_7900.pt | episodios 128 | vivos 127 | cierran 56 ===
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | n=55 | altura max 9.1 (8.3..11.0) cm | paso del max menos paso del cierre 24.0 (15.0..53.8) | altura final 7.3 (6.7..8.0) cm | baja desde el max 1.9 (1.2..3.5) cm
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | incl al cierre 4.7 (2.7..5.7) | incl en el max 6.9 (2.8..10.6) | incl al final 6.0 (2.0..10.3)
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | corr(baja desde el max, incl en el max - incl al cierre) +0.30
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | cierre +  0 pasos | altura -0.2 cm | incl 4.7 | altura > 4 cm: 0.00
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | cierre + 10 pasos | altura 7.9 cm | incl 6.0 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | cierre + 20 pasos | altura 9.1 cm | incl 6.9 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | cierre + 30 pasos | altura 9.1 cm | incl 6.5 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | cierre + 40 pasos | altura 9.1 cm | incl 6.1 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | cierre + 60 pasos | altura 8.9 cm | incl 5.9 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | cierre + 80 pasos | altura 8.7 cm | incl 5.8 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | cierre +100 pasos | altura 8.4 cm | incl 5.9 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | cierre +150 pasos | altura 7.9 cm | incl 5.8 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7900.pt | levantados (final > 5 cm) | cierre +200 pasos | altura 7.4 cm | incl 6.1 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7900.pt | suben y bajan (max > 5, final <= 5) | n=0: muy pocos, no se calcula
+[T] 2026-12-02_09-55-57/model_7900.pt | no suben (max <= 5) | n=1: muy pocos, no se calcula
+[T] === 2026-12-02_09-55-57/model_7986.pt | episodios 128 | vivos 126 | cierran 50 ===
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | n=50 | altura max 9.7 (8.1..12.3) cm | paso del max menos paso del cierre 15.0 (14.0..38.6) | altura final 6.6 (5.9..7.3) cm | baja desde el max 3.0 (1.8..5.0) cm
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | incl al cierre 4.5 (1.8..5.9) | incl en el max 8.5 (4.5..13.9) | incl al final 8.6 (3.9..15.2)
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | corr(baja desde el max, incl en el max - incl al cierre) +0.47
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | cierre +  0 pasos | altura -0.2 cm | incl 4.5 | altura > 4 cm: 0.00
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | cierre + 10 pasos | altura 8.6 cm | incl 6.5 | altura > 4 cm: 0.98
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | cierre + 20 pasos | altura 9.6 cm | incl 7.7 | altura > 4 cm: 0.98
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | cierre + 30 pasos | altura 9.5 cm | incl 7.9 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | cierre + 40 pasos | altura 9.3 cm | incl 7.8 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | cierre + 60 pasos | altura 9.0 cm | incl 7.6 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | cierre + 80 pasos | altura 8.7 cm | incl 7.6 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | cierre +100 pasos | altura 8.2 cm | incl 7.5 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | cierre +150 pasos | altura 7.2 cm | incl 7.8 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7986.pt | levantados (final > 5 cm) | cierre +200 pasos | altura 6.7 cm | incl 8.5 | altura > 4 cm: 1.00
+[T] 2026-12-02_09-55-57/model_7986.pt | suben y bajan (max > 5, final <= 5) | n=0: muy pocos, no se calcula
+[T] 2026-12-02_09-55-57/model_7986.pt | no suben (max <= 5) | n=0: muy pocos, no se calcula
+[T] === fin ===

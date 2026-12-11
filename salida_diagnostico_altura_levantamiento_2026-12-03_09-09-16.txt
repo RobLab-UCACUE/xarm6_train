@@ -1,0 +1,19 @@
+[A] === 2026-12-03_09-09-16/model_8050.pt | vivos 126/128 | levantados 54 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=54 | altura final (cm) 13.4 (11.3..14.5) | altura maxima (cm) 13.4 (11.3..14.5) | corr(altura final, cambio de incl) +0.30 | cambio de incl: mitad que sube mas +5.2 / mitad que sube menos +1.1
+[A] todos | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] central | levantado | n=40 | altura final (cm) 13.4 (12.6..14.6) | altura maxima (cm) 13.4 (12.6..14.6) | corr(altura final, cambio de incl) +0.50 | cambio de incl: mitad que sube mas +5.3 / mitad que sube menos +1.1
+[A] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] === 2026-12-03_09-09-16/model_8150.pt | vivos 128/128 | levantados 63 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=63 | altura final (cm) 13.9 (11.9..14.7) | altura maxima (cm) 13.9 (11.9..14.7) | corr(altura final, cambio de incl) +0.11 | cambio de incl: mitad que sube mas +3.3 / mitad que sube menos +1.5
+[A] todos | cierra sin levantar | n=2: muy pocos, no se calcula
+[A] central | levantado | n=42 | altura final (cm) 14.1 (13.4..14.7) | altura maxima (cm) 14.1 (13.4..14.7) | corr(altura final, cambio de incl) +0.18 | cambio de incl: mitad que sube mas +3.3 / mitad que sube menos +2.6
+[A] central | cierra sin levantar | n=1: muy pocos, no se calcula
+[A] === 2026-12-03_09-09-16/model_8285.pt | vivos 127/128 | levantados 73 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=73 | altura final (cm) 16.2 (12.8..18.1) | altura maxima (cm) 16.2 (12.8..18.1) | corr(altura final, cambio de incl) +0.32 | cambio de incl: mitad que sube mas +1.8 / mitad que sube menos -1.2
+[A] todos | cierra sin levantar | n=2: muy pocos, no se calcula
+[A] central | levantado | n=44 | altura final (cm) 16.7 (15.3..18.3) | altura maxima (cm) 16.7 (15.3..18.3) | corr(altura final, cambio de incl) +0.37 | cambio de incl: mitad que sube mas +1.6 / mitad que sube menos -0.8
+[A] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] === fin ===

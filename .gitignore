@@ -1,0 +1,11 @@
+venv_cad/
+__pycache__/
+*.pyc
+logs/
+*.pt
+!datos_guia_q1_ronda1.pt
+!checkpoints/**/*.pt
+*.pre_*
+*.bak
+*.bak*
+tmp_*

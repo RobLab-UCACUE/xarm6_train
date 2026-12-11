@@ -1,0 +1,88 @@
+[R] === 2026-11-25_11-14-36/model_8100.pt | vivos 123/128 | dy>3: fallos 11, exitosos 11 ===
+[R] pesos en este entorno: reaching_object=4, lifting_object=15, object_goal_tracking=0, object_goal_tracking_fine_grained=0, action_rate=-0.005, joint_vel=-0.001, agarre_tomate=3, pinza_vertical=4, tomate_rueda=-0.5, terminacion=-10, cierre_lejos=-1, altura_en_pinza=8, pre_agarre=4, muneca_camino=-6, muneca_golpe=-60, muneca_carga=-12, muneca_ascenso=-25, muneca_joint5=-12
+[R] valores = media de (func x peso) por paso en la ventana; negativo = castigo
+[R] ventana pasos 1..10: SUMA fallos -1.855 | exitosos -1.744 | dif -0.111
+[R]   termino | fallos | exitosos | dif (fallos-exitosos)
+[R]   reaching_object | +0.3616 | +0.4516 | -0.0900
+[R]   muneca_camino | -4.3359 | -4.3219 | -0.0140
+[R]   muneca_golpe | -1.5938 | -1.5889 | -0.0049
+[R]   pinza_vertical | +3.8658 | +3.8678 | -0.0020
+[R]   cierre_lejos | -0.0917 | -0.0917 | -0.0001
+[R]   action_rate | -0.0038 | -0.0038 | -0.0000
+[R]   joint_vel | -0.0566 | -0.0566 | -0.0000
+[R]   pre_agarre | +0.0000 | +0.0000 | -0.0000
+[R]   terminacion | +0.0000 | +0.0000 | +0.0000
+[R]   muneca_joint5 | +0.0000 | +0.0000 | +0.0000
+[R]   muneca_ascenso | +0.0000 | +0.0000 | +0.0000
+[R]   muneca_carga | +0.0000 | +0.0000 | +0.0000
+[R] ventana pasos 11..20: SUMA fallos +0.841 | exitosos +1.267 | dif -0.426
+[R]   termino | fallos | exitosos | dif (fallos-exitosos)
+[R]   reaching_object | +2.1549 | +2.6546 | -0.4997
+[R]   muneca_golpe | -1.2951 | -1.5810 | +0.2860
+[R]   muneca_carga | -0.0484 | -0.2830 | +0.2345
+[R]   agarre_tomate | +0.0310 | +0.2560 | -0.2250
+[R]   pre_agarre | +0.0171 | +0.2147 | -0.1976
+[R]   pinza_vertical | +2.7066 | +2.8449 | -0.1382
+[R]   muneca_camino | -2.4870 | -2.6091 | +0.1221
+[R]   joint_vel | -0.0364 | -0.1038 | +0.0674
+[R]   tomate_rueda | -0.1869 | -0.1199 | -0.0670
+[R]   cierre_lejos | -0.0113 | -0.0016 | -0.0097
+[R]   action_rate | -0.0035 | -0.0045 | +0.0010
+[R]   terminacion | +0.0000 | +0.0000 | +0.0000
+[R] ventana pasos 21..30: SUMA fallos +3.906 | exitosos +4.786 | dif -0.880
+[R]   termino | fallos | exitosos | dif (fallos-exitosos)
+[R]   muneca_ascenso | +0.0000 | -5.8394 | +5.8394
+[R]   lifting_object | +0.0000 | +5.4545 | -5.4545
+[R]   altura_en_pinza | +0.0000 | +3.9487 | -3.9487
+[R]   muneca_carga | -0.0133 | -3.7149 | +3.7016
+[R]   muneca_golpe | -0.1022 | -2.5980 | +2.4958
+[R]   agarre_tomate | +0.0028 | +2.2328 | -2.2300
+[R]   muneca_camino | -0.6469 | -2.0639 | +1.4170
+[R]   reaching_object | +2.0139 | +3.4133 | -1.3995
+[R]   pre_agarre | +0.0098 | +0.7883 | -0.7784
+[R]   pinza_vertical | +2.7260 | +3.3554 | -0.6294
+[R]   joint_vel | -0.0005 | -0.0738 | +0.0734
+[R]   muneca_joint5 | +0.0000 | -0.0361 | +0.0361
+[R] ventana pasos 31..60: SUMA fallos +3.124 | exitosos +22.086 | dif -18.962
+[R]   termino | fallos | exitosos | dif (fallos-exitosos)
+[R]   lifting_object | +0.0000 | +12.4091 | -12.4091
+[R]   altura_en_pinza | +0.0000 | +6.6821 | -6.6821
+[R]   muneca_ascenso | +0.0000 | -3.1743 | +3.1743
+[R]   agarre_tomate | +0.0000 | +2.5639 | -2.5639
+[R]   reaching_object | +1.5224 | +3.4911 | -1.9688
+[R]   muneca_carga | -0.0062 | -1.5982 | +1.5921
+[R]   muneca_joint5 | +0.0000 | -1.1668 | +1.1668
+[R]   pre_agarre | +0.0074 | +0.9554 | -0.9480
+[R]   pinza_vertical | +2.5411 | +3.1156 | -0.5745
+[R]   muneca_camino | -0.5872 | -0.8975 | +0.3103
+[R]   cierre_lejos | -0.0265 | +0.0000 | -0.0265
+[R]   tomate_rueda | -0.0302 | -0.0047 | -0.0255
+[R] ventana pasos 61..120: SUMA fallos +2.737 | exitosos +28.454 | dif -25.717
+[R]   termino | fallos | exitosos | dif (fallos-exitosos)
+[R]   lifting_object | +0.0000 | +14.3182 | -14.3182
+[R]   altura_en_pinza | +0.0000 | +7.6626 | -7.6626
+[R]   agarre_tomate | +0.0051 | +2.8970 | -2.8920
+[R]   reaching_object | +1.3262 | +3.5253 | -2.1991
+[R]   muneca_ascenso | +0.0000 | -1.0734 | +1.0734
+[R]   muneca_joint5 | +0.0000 | -0.8601 | +0.8601
+[R]   pre_agarre | +0.0083 | +0.7323 | -0.7240
+[R]   muneca_carga | -0.0087 | -0.5442 | +0.5355
+[R]   muneca_camino | -0.5709 | -0.3091 | -0.2618
+[R]   muneca_golpe | -0.2658 | -0.0973 | -0.1685
+[R]   pinza_vertical | +2.2905 | +2.2161 | +0.0744
+[R]   cierre_lejos | -0.0338 | +0.0000 | -0.0338
+[R] ventana pasos 121..240: SUMA fallos +1.999 | exitosos +31.309 | dif -29.310
+[R]   termino | fallos | exitosos | dif (fallos-exitosos)
+[R]   lifting_object | +0.0000 | +15.0000 | -15.0000
+[R]   altura_en_pinza | +0.0000 | +8.0000 | -8.0000
+[R]   agarre_tomate | +0.0074 | +3.0000 | -2.9926
+[R]   reaching_object | +1.2038 | +3.5312 | -2.3273
+[R]   pre_agarre | +0.0030 | +0.7434 | -0.7404
+[R]   muneca_camino | -0.5295 | -0.0839 | -0.4456
+[R]   muneca_joint5 | +0.0000 | -0.4317 | +0.4317
+[R]   pinza_vertical | +1.6412 | +2.0677 | -0.4265
+[R]   muneca_ascenso | +0.0000 | -0.3496 | +0.3496
+[R]   muneca_golpe | -0.2761 | -0.0001 | -0.2761
+[R]   muneca_carga | -0.0043 | -0.1678 | +0.1635
+[R]   cierre_lejos | -0.0334 | +0.0000 | -0.0334
+[R] === fin ===

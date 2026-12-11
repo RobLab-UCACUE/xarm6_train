@@ -1,0 +1,31 @@
+[R] politica: /home/alejandr05/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate/2026-12-02_12-28-27/model_7986.pt (modificada Wed Dec  2 12:34:15 2026)
+[R] === tras 1 pasos: error (tomate-1,7cm) - punta, marco raiz, cm; 64 entornos ===
+[R] x: media  +18.67 desv   1.42 min  +16.59 max  +21.51
+[R] y: media   +0.62 desv   2.69 min   -3.56 max   +5.41
+[R] z: media  -13.05 desv   0.01 min  -13.06 max  -13.03
+[R] norma: media  22.95 max  25.52
+[R] === tras 10 pasos: error (tomate-1,7cm) - punta, marco raiz, cm; 64 entornos ===
+[R] x: media   +5.39 desv   1.36 min   +3.37 max   +8.23
+[R] y: media   +0.33 desv   2.69 min   -3.85 max   +5.11
+[R] z: media   -4.55 desv   0.13 min   -4.82 max   -4.29
+[R] norma: media   7.59 max  10.29
+[R] === tras 20 pasos: error (tomate-1,7cm) - punta, marco raiz, cm; 64 entornos ===
+[R] x: media   -0.73 desv   1.66 min   -3.31 max   +5.32
+[R] y: media   +0.21 desv   2.41 min   -4.19 max   +4.67
+[R] z: media   +0.30 desv   0.73 min   -2.24 max   +1.41
+[R] norma: media   2.87 max   5.37
+[R] === tras 40 pasos: error (tomate-1,7cm) - punta, marco raiz, cm; 64 entornos ===
+[R] x: media   +1.87 desv   3.41 min   -3.01 max  +15.95
+[R] y: media   -0.26 desv   2.06 min   -4.81 max   +3.46
+[R] z: media   -0.77 desv   0.81 min   -2.42 max   +0.83
+[R] norma: media   3.46 max  16.04
+[R] === tras 120 pasos: error (tomate-1,7cm) - punta, marco raiz, cm; 64 entornos ===
+[R] x: media   +2.73 desv   5.01 min   -1.82 max  +23.99
+[R] y: media   -0.60 desv   2.01 min  -10.14 max   +3.42
+[R] z: media   -0.02 desv   1.30 min   -2.52 max   +2.14
+[R] norma: media   3.96 max  24.11
+[R] === valor de la ENTRADA a la red (m * escala) por escala candidata: max |componente| en cada paso | desv de y ===
+[R] escala x10: p1:  2.15 / 0.27 | p10:  0.82 / 0.27 | p20:  0.53 / 0.24 | p40:  1.60 / 0.21 | p120:  2.40 / 0.20
+[R] escala x20: p1:  4.30 / 0.54 | p10:  1.65 / 0.54 | p20:  1.06 / 0.48 | p40:  3.19 / 0.41 | p120:  4.80 / 0.40
+[R] escala x40: p1:  8.60 / 1.08 | p10:  3.29 / 1.08 | p20:  2.13 / 0.96 | p40:  6.38 / 0.83 | p120:  9.60 / 0.80
+[R] === fin ===

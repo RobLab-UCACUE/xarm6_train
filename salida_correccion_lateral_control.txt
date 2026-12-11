@@ -1,0 +1,55 @@
+2026-12-03T16:46:15Z [573ms] [Error] [omni.core.ITypeFactory] Circular dependency detected! Interface: omni::platforminfo::ICGroupCpuInfo requested. But plugin with an interface: /home/alejandr05/isaac-sim/kit/kernel/plugins/libomni.platforminfo.plugin.so is already in resolving state.
+2026-12-03T16:46:15Z [573ms] [Error] [carb] [Plugin: gpu.foundation.plugin] Dependency: [omni::platforminfo::ICGroupCpuInfo v1.0] failed to be resolved.
+[L] === 2026-12-03_09-43-22/model_8285.pt | vivos 128/128 | cierran 54 ===
+[L] ey = tomate - punta en y (cm, marco raiz). Cambios entre el paso 1 y el paso 41. Columnas de j: j1/j2/j3/j4/j5/j6 (grados, con signo). 'ang' = rumbo del tomate desde la base (grados, convencion de signo sin verificar)
+[L] dy<-1.5 | cierra | n=6 | dy -1.7 (-2.2..-1.6) | ang -1.6 (-2.1..-1.4)
+[L]   ey paso1 -1.3 (-1.8..-1.2) | paso20 -1.3 (-1.7..-1.0) | paso41 -0.7 (-1.6..-0.1) | cambio de ey +0.8 (-0.0..+1.1)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) -0.3/+47.1/-58.8/+0.2/+19.1/-5.4 | recorrido +1.2/+57.3/+56.9/+5.1/+96.4/+28.7
+[L]   al cerrar: paso 21 (mediana) | ey -1.3 (-1.4..-0.8)
+[L] dy<-1.5 | nunca cierra | n=40 | dy -2.7 (-3.9..-1.9) | ang -2.8 (-4.0..-1.8)
+[L]   ey paso1 -2.3 (-3.5..-1.5) | paso20 -2.7 (-3.8..-1.7) | paso41 -2.6 (-4.0..-0.9) | cambio de ey -0.4 (-0.9..+0.9)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) +0.5/+47.0/-28.9/+2.6/-20.2/+7.7 | recorrido +0.7/+56.1/+36.1/+4.6/+58.6/+16.8
+[L] central | cierra | n=39 | dy +0.6 (-0.7..+2.2) | ang +1.0 (-0.4..+3.0)
+[L]   ey paso1 +1.0 (-0.3..+2.7) | paso20 +0.8 (-0.3..+2.1) | paso41 +0.2 (-0.3..+1.4) | cambio de ey -0.7 (-1.8..+0.4)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) +0.1/+49.9/-57.2/+0.6/+15.1/-2.7 | recorrido +0.8/+55.9/+58.3/+4.9/+93.7/+28.3
+[L]   al cerrar: paso 22 (mediana) | ey +0.6 (-0.3..+1.4)
+[L] central | nunca cierra | n=16 | dy +1.5 (+0.0..+2.7) | ang +2.1 (+0.5..+3.4)
+[L]   ey paso1 +1.9 (+0.5..+3.2) | paso20 +1.8 (+0.4..+2.4) | paso41 +1.5 (-0.2..+2.7) | cambio de ey -0.6 (-2.8..+1.0)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) +0.5/+48.5/-28.3/+3.0/-23.5/+7.2 | recorrido +0.7/+56.1/+38.1/+4.6/+59.7/+17.5
+[L] dy>3 | cierra | n=9 | dy +3.5 (+3.1..+4.3) | ang +4.4 (+4.0..+5.3)
+[L]   ey paso1 +3.9 (+3.5..+4.7) | paso20 +3.5 (+2.7..+3.9) | paso41 +1.9 (+0.2..+2.5) | cambio de ey -2.7 (-3.6..-1.8)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) +0.7/+48.2/-28.8/+3.4/-22.8/+8.9 | recorrido +0.8/+56.1/+38.5/+4.3/+64.6/+18.2
+[L]   al cerrar: paso 54 (mediana) | ey +1.4 (+1.0..+1.4)
+[L] dy>3 | nunca cierra | n=18 | dy +4.3 (+3.7..+5.0) | ang +5.2 (+4.5..+6.0)
+[L]   ey paso1 +4.7 (+4.1..+5.4) | paso20 +3.3 (+1.8..+4.8) | paso41 +1.4 (-0.9..+2.8) | cambio de ey -3.3 (-5.8..-1.2)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) +0.7/+47.9/-28.3/+3.4/-24.6/+8.2 | recorrido +0.7/+55.1/+36.4/+4.5/+60.4/+17.3
+[L] correlacion (todos los vivos, n=128) entre el cambio de ey y el cambio de cada j: j1 -0.46 | j2 -0.05 | j3 -0.20 | j4 -0.36 | j5 +0.26 | j6 -0.27
+[L] correlacion (solo dy<-1.5, n=46): j1 -0.41 | j2 +0.37 | j3 -0.39 | j4 -0.19 | j5 +0.33 | j6 -0.38
+[L] correlacion entre el cambio de j1 en la aproximacion y el rumbo del tomate (todos los vivos): +0.28 (1 sigue, 0 ignora; signo sin verificar)
+[L] === 2026-12-03_10-44-50/model_8285.pt | vivos 124/128 | cierran 52 ===
+[L] ey = tomate - punta en y (cm, marco raiz). Cambios entre el paso 1 y el paso 41. Columnas de j: j1/j2/j3/j4/j5/j6 (grados, con signo). 'ang' = rumbo del tomate desde la base (grados, convencion de signo sin verificar)
+[L] dy<-1.5 | cierra | n=6 | dy -1.9 (-2.5..-1.6) | ang -1.9 (-2.4..-1.4)
+[L]   ey paso1 -1.5 (-2.1..-1.2) | paso20 -1.4 (-2.0..-0.9) | paso41 -1.0 (-1.2..-0.0) | cambio de ey +1.1 (+0.5..+1.4)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) -0.2/+46.9/-55.9/+3.7/+10.6/-1.2 | recorrido +1.0/+55.9/+55.6/+5.4/+90.7/+27.7
+[L]   al cerrar: paso 21 (mediana) | ey -1.0 (-1.3..-0.3)
+[L] dy<-1.5 | nunca cierra | n=40 | dy -2.7 (-3.9..-1.8) | ang -2.8 (-4.0..-1.6)
+[L]   ey paso1 -2.3 (-3.5..-1.4) | paso20 -2.7 (-3.8..-1.7) | paso41 -2.6 (-3.9..+0.1) | cambio de ey -0.6 (-1.0..+1.9)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) +0.5/+45.9/-28.9/+3.7/-18.4/+6.7 | recorrido +0.8/+56.1/+37.7/+5.4/+66.1/+19.6
+[L] central | cierra | n=38 | dy +0.6 (-0.7..+1.9) | ang +1.0 (-0.4..+2.6)
+[L]   ey paso1 +1.0 (-0.3..+2.3) | paso20 +0.7 (-0.4..+1.7) | paso41 +0.0 (-0.4..+0.6) | cambio de ey -0.8 (-2.4..+0.1)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) -0.0/+49.0/-56.5/+2.3/+13.7/-2.3 | recorrido +1.0/+55.2/+56.6/+5.7/+96.6/+30.1
+[L]   al cerrar: paso 23 (mediana) | ey +0.3 (-0.6..+1.2)
+[L] central | nunca cierra | n=14 | dy +1.9 (-0.8..+2.8) | ang +2.6 (-0.6..+3.7)
+[L]   ey paso1 +2.3 (-0.4..+3.2) | paso20 +2.0 (-0.8..+3.0) | paso41 +1.6 (-1.3..+2.7) | cambio de ey -0.8 (-1.9..+0.7)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) +0.3/+46.9/-27.6/+4.4/-21.6/+6.4 | recorrido +1.0/+56.3/+40.8/+6.0/+66.6/+20.1
+[L] dy>3 | cierra | n=8 | dy +3.5 (+3.1..+4.5) | ang +4.3 (+4.0..+5.5)
+[L]   ey paso1 +3.9 (+3.6..+4.9) | paso20 +3.2 (+2.6..+4.4) | paso41 +1.6 (+0.5..+2.9) | cambio de ey -2.4 (-3.8..-1.4)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) +0.7/+46.8/-28.8/+4.7/-20.8/+8.5 | recorrido +0.8/+54.9/+37.6/+5.5/+68.8/+20.6
+[L]   al cerrar: paso 57 (mediana) | ey +1.1 (+0.6..+1.3)
+[L] dy>3 | nunca cierra | n=18 | dy +4.2 (+3.7..+5.0) | ang +5.2 (+4.5..+5.9)
+[L]   ey paso1 +4.7 (+4.1..+5.4) | paso20 +3.2 (+0.8..+4.3) | paso41 +1.3 (-1.4..+2.5) | cambio de ey -3.7 (-6.5..-2.0)
+[L]   cambio j1/j2/j3/j4/j5/j6 (med.) +0.8/+46.5/-26.9/+5.2/-25.8/+8.9 | recorrido +0.9/+52.2/+32.4/+5.5/+62.1/+18.0
+[L] correlacion (todos los vivos, n=124) entre el cambio de ey y el cambio de cada j: j1 -0.41 | j2 +0.07 | j3 -0.09 | j4 -0.25 | j5 +0.14 | j6 -0.12
+[L] correlacion (solo dy<-1.5, n=46): j1 -0.13 | j2 +0.43 | j3 -0.11 | j4 +0.46 | j5 +0.00 | j6 -0.03
+[L] correlacion entre el cambio de j1 en la aproximacion y el rumbo del tomate (todos los vivos): +0.33 (1 sigue, 0 ignora; signo sin verificar)
+[L] === fin ===

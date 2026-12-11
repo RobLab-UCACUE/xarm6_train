@@ -1,0 +1,23 @@
+=== barrido 2026-12-04_12:05:48 umbral original 8.0 ===
+OK: auto_incl_max_deg = 0.0
+[U=0] === 2026-12-04_09-21-42/model_8800.pt | vivos 127/128 | sujetan alguna vez 94 | incl en grados desde la vertical ===
+[U=0] todos | sujetan alguna vez | n=94 | incl 10 pasos antes del cierre 4.8 (2.5..13.3) | incl al cierre 9.4 (2.0..11.5) | incl al final 2.7 (1.0..7.9) | al cierre > 10 grados 0.45 | al cierre > 15 grados 0.00
+[U=0] todos | levantados | n=91 | incl 10 pasos antes del cierre 4.8 (2.5..13.2) | incl al cierre 9.4 (2.0..11.4) | incl al final 2.7 (1.0..7.1) | al cierre > 10 grados 0.44 | al cierre > 15 grados 0.00
+[U=0] todos | cierran sin levantar | n=3: muy pocos, no se calcula
+[U=0] === 2026-12-04_11-31-32/model_9099.pt | vivos 127/128 | sujetan alguna vez 115 | incl en grados desde la vertical ===
+[U=0] todos | sujetan alguna vez | n=115 | incl 10 pasos antes del cierre 3.3 (2.5..9.0) | incl al cierre 9.4 (3.4..11.2) | incl al final 2.8 (1.1..7.6) | al cierre > 10 grados 0.38 | al cierre > 15 grados 0.00
+[U=0] todos | levantados | n=110 | incl 10 pasos antes del cierre 3.3 (2.5..8.4) | incl al cierre 9.5 (3.4..11.3) | incl al final 2.8 (1.0..7.5) | al cierre > 10 grados 0.39 | al cierre > 15 grados 0.00
+[U=0] todos | cierran sin levantar | n=5 | incl 10 pasos antes del cierre 11.6 (5.1..11.8) | incl al cierre 6.9 (4.5..9.5) | incl al final 3.6 (1.7..7.2) | al cierre > 10 grados 0.20 | al cierre > 15 grados 0.00
+[U=0] === fin ===
+OK: auto_incl_max_deg = 8.0
+[U=8] === 2026-12-04_09-21-42/model_8800.pt | vivos 125/128 | sujetan alguna vez 86 | incl en grados desde la vertical ===
+[U=8] todos | sujetan alguna vez | n=86 | incl 10 pasos antes del cierre 11.0 (4.0..13.3) | incl al cierre 3.2 (1.2..5.7) | incl al final 2.9 (1.1..5.5) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[U=8] todos | levantados | n=85 | incl 10 pasos antes del cierre 11.0 (4.0..13.3) | incl al cierre 3.2 (1.2..5.6) | incl al final 2.9 (1.1..5.4) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[U=8] todos | cierran sin levantar | n=1: muy pocos, no se calcula
+[U=8] === 2026-12-04_11-31-32/model_9099.pt | vivos 128/128 | sujetan alguna vez 113 | incl en grados desde la vertical ===
+[U=8] todos | sujetan alguna vez | n=113 | incl 10 pasos antes del cierre 10.9 (6.5..12.4) | incl al cierre 2.4 (0.7..6.2) | incl al final 2.1 (0.9..4.7) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[U=8] todos | levantados | n=108 | incl 10 pasos antes del cierre 10.7 (6.5..12.4) | incl al cierre 2.3 (0.7..6.0) | incl al final 2.1 (0.9..4.6) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[U=8] todos | cierran sin levantar | n=5 | incl 10 pasos antes del cierre 11.7 (10.3..12.0) | incl al cierre 5.0 (3.6..7.7) | incl al final 3.6 (2.0..6.3) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[U=8] === fin ===
+=== fin barrido ===
+umbral restaurado a 8.0

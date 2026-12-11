@@ -1,0 +1,19 @@
+[A] === 2026-12-01_12-06-59/model_8200.pt | vivos 125/128 | levantados 89 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=89 | altura final (cm) 8.3 (7.0..9.6) | altura maxima (cm) 8.3 (7.0..9.9) | corr(altura final, cambio de incl) -0.00 | cambio de incl: mitad que sube mas -3.8 / mitad que sube menos -0.4
+[A] todos | cierra sin levantar | n=2: muy pocos, no se calcula
+[A] central | levantado | n=47 | altura final (cm) 8.0 (6.6..9.5) | altura maxima (cm) 8.0 (6.9..9.5) | corr(altura final, cambio de incl) -0.02 | cambio de incl: mitad que sube mas +2.6 / mitad que sube menos -0.2
+[A] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] === 2026-12-01_12-06-59/model_8300.pt | vivos 124/128 | levantados 48 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=48 | altura final (cm) 6.9 (5.4..11.9) | altura maxima (cm) 7.2 (5.9..12.0) | corr(altura final, cambio de incl) +0.16 | cambio de incl: mitad que sube mas -6.5 / mitad que sube menos -3.4
+[A] todos | cierra sin levantar | n=37 | altura final (cm) 4.0 (2.6..4.8) | altura maxima (cm) 5.5 (4.8..7.4) | con maximo > 5 cm en algun paso 0.81
+[A] central | levantado | n=17 | altura final (cm) 6.4 (5.1..10.2) | altura maxima (cm) 6.9 (6.0..12.0) | corr(altura final, cambio de incl) +0.00 | cambio de incl: mitad que sube mas -4.6 / mitad que sube menos +0.3
+[A] central | cierra sin levantar | n=26 | altura final (cm) 3.9 (2.8..4.9) | altura maxima (cm) 5.7 (5.0..7.5) | con maximo > 5 cm en algun paso 0.92
+[A] === 2026-12-01_12-06-59/model_8399.pt | vivos 125/128 | levantados 41 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=41 | altura final (cm) 6.7 (5.3..14.2) | altura maxima (cm) 7.1 (5.5..14.2) | corr(altura final, cambio de incl) +0.76 | cambio de incl: mitad que sube mas -7.1 / mitad que sube menos -4.5
+[A] todos | cierra sin levantar | n=44 | altura final (cm) 3.8 (1.7..4.8) | altura maxima (cm) 5.5 (4.5..7.1) | con maximo > 5 cm en algun paso 0.75
+[A] central | levantado | n=10 | altura final (cm) 6.1 (5.5..8.8) | altura maxima (cm) 6.2 (5.7..8.8) | corr(altura final, cambio de incl) +0.05 | 
+[A] central | cierra sin levantar | n=29 | altura final (cm) 3.8 (1.6..4.6) | altura maxima (cm) 5.9 (4.8..7.4) | con maximo > 5 cm en algun paso 0.83
+[A] === fin ===

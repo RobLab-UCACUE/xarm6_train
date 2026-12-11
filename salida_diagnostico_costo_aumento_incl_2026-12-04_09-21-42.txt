@@ -1,0 +1,12 @@
+[K] termino aumento_incl: peso -5.0 | params {'eje_local': (0.0, 0.0, 1.0), 'tol_deg': 1.0, 'ancho_deg': 5.0, 'tope': 3.0}
+[K] === 2026-12-04_09-21-42/model_8700.pt | vivos 124/128 | sujetan alguna vez 81 ===
+[K] sujetan alguna vez | n=81 | pasos sujeto 217.0 (182.0..220.0) | con algun costo 0.68 | costo medio por paso sujeto (puntos) 0.4 (0.0..2.1) | aumento max sobre referencia (grados) 3.3 (0.0..7.8) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=80 | pasos sujeto 217.0 (182.0..220.0) | con algun costo 0.69 | costo medio por paso sujeto (puntos) 0.4 (0.0..2.2) | aumento max sobre referencia (grados) 3.3 (0.0..7.9) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=7 | pasos sujeto 217.0 (215.4..218.8) | con algun costo 1.00 | costo medio por paso sujeto (puntos) 2.5 (2.0..4.9) | aumento max sobre referencia (grados) 5.8 (5.4..7.6) | fraccion de pasos en el tope 0.00
+[K] no se tuercen | n=74 | pasos sujeto 217.0 (168.7..220.0) | con algun costo 0.65 | costo medio por paso sujeto (puntos) 0.2 (0.0..1.5) | aumento max sobre referencia (grados) 2.7 (0.0..7.7) | fraccion de pasos en el tope 0.00
+[K] === 2026-12-04_09-21-42/model_8800.pt | vivos 127/128 | sujetan alguna vez 87 ===
+[K] sujetan alguna vez | n=87 | pasos sujeto 217.0 (152.2..220.0) | con algun costo 0.63 | costo medio por paso sujeto (puntos) 0.2 (0.0..2.0) | aumento max sobre referencia (grados) 2.5 (0.0..7.7) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=86 | pasos sujeto 217.0 (165.5..220.0) | con algun costo 0.64 | costo medio por paso sujeto (puntos) 0.2 (0.0..2.0) | aumento max sobre referencia (grados) 2.5 (0.0..7.7) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=3: muy pocos, no se calcula
+[K] no se tuercen | n=84 | pasos sujeto 217.0 (150.1..220.0) | con algun costo 0.62 | costo medio por paso sujeto (puntos) 0.1 (0.0..1.7) | aumento max sobre referencia (grados) 2.4 (0.0..7.7) | fraccion de pasos en el tope 0.00
+[K] === fin ===

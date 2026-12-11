@@ -1,0 +1,101 @@
+[M] === 2026-11-23_12-24-54/model_6789_std.pt | vivos 127/128 ===
+[M] unidades: grados; recorrido = suma de |cambio por paso|, neto = |final - inicio| de la fase; cierre > 0.5
+[M] control: cierre max global 1.00; vivos que cierran 43; levantados 31; levantados sin cierre 0
+[M] todos | levantado | n=31
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 2.0/61.9/32.2/5.5/79.0/24.0 | j5 pasos 10->20 -5.8 (-7.8..-4.7) | incl paso 20 13.9 (13.2..15.3) | retroceso cm 0.0 (0.0..0.1)
+[M]   desde el cierre (paso 22 mediana): recorrido 2.9/13.6/8.9/8.2/36.5/21.4 | neto 2.9/11.9/6.8/6.1/30.5/19.9 | cambio de incl -5.9 (-9.7..7.1)
+[M]   ultimo tercio: incl media 5.3 (3.5..13.8) | sd incl 0.2 (0.0..0.8) | j5 medio 49.6 (43.7..59.8) | deriva q1 2.3 (2.0..3.0) | recorrido 1.1/0.3/1.0/0.9/1.2/0.3
+[M] todos | cerro sin levantar | n=12
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 1.6/62.5/30.0/4.6/82.0/26.0 | j5 pasos 10->20 -5.7 (-8.6..-5.0) | incl paso 20 14.0 (13.6..16.6) | retroceso cm 0.0 (0.0..0.0)
+[M]   desde el cierre (paso 19 mediana): recorrido 3.4/13.9/7.7/5.6/41.1/21.4 | neto 3.4/11.5/2.2/5.4/34.5/20.3 | cambio de incl -7.2 (-10.4..2.3)
+[M]   ultimo tercio: incl media 7.3 (5.4..20.9) | sd incl 0.1 (0.0..1.4) | j5 medio 44.3 (42.3..85.2) | deriva q1 2.7 (2.2..3.3) | recorrido 1.3/0.7/0.9/0.6/1.9/0.2
+[M] todos | nunca cierra | n=84
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 1.9/53.0/32.3/5.8/71.6/15.2 | j5 pasos 10->20 -5.3 (-8.8..-4.5) | incl paso 20 13.4 (12.7..15.9) | retroceso cm 0.7 (0.0..2.8)
+[M]   ultimo tercio: incl media 23.2 (22.5..24.4) | sd incl 1.5 (1.3..1.7) | j5 medio 86.8 (85.8..89.2) | deriva q1 1.7 (1.5..1.9) | recorrido 0.8/3.1/4.6/1.1/2.2/1.6
+[M] dy>3 | levantado | n=6
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 2.1/53.6/32.3/6.0/73.1/15.2 | j5 pasos 10->20 -6.0 (-8.2..-5.2) | incl paso 20 14.4 (13.6..15.9) | retroceso cm 0.0 (0.0..0.0)
+[M]   desde el cierre (paso 45 mediana): recorrido 3.5/20.1/11.6/14.4/57.5/27.3 | neto 3.4/19.8/6.8/14.2/10.1/22.5 | cambio de incl 1.4 (-3.5..8.4)
+[M]   ultimo tercio: incl media 12.3 (9.5..18.3) | sd incl 0.7 (0.5..0.8) | j5 medio 59.1 (54.8..60.6) | deriva q1 2.7 (2.5..3.8) | recorrido 1.4/0.3/3.3/1.3/7.0/1.0
+[M] dy>3 | cerro sin levantar | n=2: muy pocos, no se calcula
+[M] dy>3 | nunca cierra | n=18
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 2.1/53.2/32.3/6.1/70.2/15.1 | j5 pasos 10->20 -6.5 (-9.6..-5.5) | incl paso 20 14.2 (14.0..17.1) | retroceso cm 0.0 (0.0..0.4)
+[M]   ultimo tercio: incl media 23.1 (22.4..24.0) | sd incl 1.5 (1.4..1.6) | j5 medio 86.8 (86.3..87.2) | deriva q1 1.7 (1.7..1.8) | recorrido 0.8/3.1/4.6/1.2/2.1/1.5
+[M] central | levantado | n=24
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 1.9/62.1/32.0/5.3/79.4/24.3 | j5 pasos 10->20 -5.8 (-7.7..-4.3) | incl paso 20 13.8 (13.0..15.2) | retroceso cm 0.0 (0.0..0.1)
+[M]   desde el cierre (paso 21 mediana): recorrido 2.9/12.3/7.6/7.2/35.2/21.0 | neto 2.9/11.6/5.9/5.8/31.1/19.5 | cambio de incl -7.3 (-9.9..3.1)
+[M]   ultimo tercio: incl media 4.2 (3.4..10.9) | sd incl 0.2 (0.0..0.5) | j5 medio 48.6 (43.7..53.4) | deriva q1 2.3 (2.0..2.7) | recorrido 1.1/0.3/0.8/0.7/1.1/0.2
+[M] central | cerro sin levantar | n=8
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 1.5/62.5/30.0/4.6/82.0/26.0 | j5 pasos 10->20 -5.8 (-8.9..-4.8) | incl paso 20 14.4 (13.3..16.0) | retroceso cm 0.0 (0.0..0.0)
+[M]   desde el cierre (paso 19 mediana): recorrido 3.4/13.5/7.0/4.8/39.8/21.1 | neto 3.4/11.2/1.9/4.5/33.9/20.3 | cambio de incl -8.5 (-10.6..-0.8)
+[M]   ultimo tercio: incl media 6.3 (5.1..10.0) | sd incl 0.1 (0.0..0.1) | j5 medio 42.9 (42.1..46.0) | deriva q1 2.7 (2.5..2.9) | recorrido 1.3/0.6/0.8/0.5/1.7/0.1
+[M] central | nunca cierra | n=23
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 1.9/53.0/31.5/6.0/70.5/14.9 | j5 pasos 10->20 -5.2 (-8.3..-4.6) | incl paso 20 13.4 (12.7..15.6) | retroceso cm 1.4 (0.0..4.7)
+[M]   ultimo tercio: incl media 23.2 (22.6..23.7) | sd incl 1.5 (1.3..1.6) | j5 medio 86.6 (84.8..87.2) | deriva q1 1.8 (1.7..2.0) | recorrido 0.9/3.2/4.6/1.2/2.2/1.5
+[M] dy<-1.5 | levantado | n=1: muy pocos, no se calcula
+[M] dy<-1.5 | cerro sin levantar | n=2: muy pocos, no se calcula
+[M] dy<-1.5 | nunca cierra | n=43
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 1.9/52.8/33.0/5.5/73.1/15.7 | j5 pasos 10->20 -5.1 (-6.3..-4.3) | incl paso 20 13.2 (12.4..14.2) | retroceso cm 0.8 (0.1..2.7)
+[M]   ultimo tercio: incl media 23.5 (22.5..24.8) | sd incl 1.3 (1.3..1.7) | j5 medio 87.0 (86.0..89.9) | deriva q1 1.7 (1.4..1.8) | recorrido 0.8/3.1/4.6/0.9/2.5/1.8
+[M] === 2026-11-24_12-19-45/model_7388.pt | vivos 128/128 ===
+[M] unidades: grados; recorrido = suma de |cambio por paso|, neto = |final - inicio| de la fase; cierre > 0.5
+[M] control: cierre max global 1.00; vivos que cierran 55; levantados 54; levantados sin cierre 0
+[M] todos | levantado | n=54
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 0.7/52.0/34.5/4.8/72.7/18.4 | j5 pasos 10->20 0.0 (-2.4..2.7) | incl paso 20 10.7 (9.7..11.9) | retroceso cm 0.4 (0.0..1.1)
+[M]   desde el cierre (paso 20 mediana): recorrido 1.0/7.3/16.0/4.0/31.8/13.6 | neto 0.9/6.4/10.7/2.9/27.9/12.4 | cambio de incl -5.2 (-12.6..1.6)
+[M]   ultimo tercio: incl media 5.0 (1.7..9.3) | sd incl 0.1 (0.0..0.2) | j5 medio 43.2 (35.1..50.9) | deriva q1 0.8 (0.7..1.1) | recorrido 0.4/0.2/0.5/0.4/0.7/0.2
+[M] todos | cerro sin levantar | n=1: muy pocos, no se calcula
+[M] todos | nunca cierra | n=73
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 0.9/50.2/26.6/5.5/59.8/13.6 | j5 pasos 10->20 -2.7 (-8.6..-0.8) | incl paso 20 11.0 (9.9..15.4) | retroceso cm 1.2 (0.2..2.2)
+[M]   ultimo tercio: incl media 5.0 (4.0..6.0) | sd incl 0.2 (0.0..0.5) | j5 medio 30.3 (24.8..32.0) | deriva q1 3.2 (3.0..4.4) | recorrido 1.4/0.4/0.5/1.3/0.9/0.5
+[M] dy>3 | levantado | n=2: muy pocos, no se calcula
+[M] dy>3 | cerro sin levantar | n=1: muy pocos, no se calcula
+[M] dy>3 | nunca cierra | n=24
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 1.2/49.1/23.8/5.7/57.0/13.9 | j5 pasos 10->20 -6.9 (-8.8..-4.6) | incl paso 20 13.9 (12.0..15.9) | retroceso cm 0.2 (0.0..3.7)
+[M]   ultimo tercio: incl media 4.9 (3.8..6.0) | sd incl 0.2 (0.0..0.6) | j5 medio 29.4 (24.9..31.1) | deriva q1 3.9 (3.3..4.7) | recorrido 1.4/0.4/0.6/2.9/1.0/0.6
+[M] central | levantado | n=49
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 0.7/52.1/34.8/4.7/74.6/19.9 | j5 pasos 10->20 0.5 (-2.0..2.8) | incl paso 20 10.5 (9.7..11.6) | retroceso cm 0.5 (0.0..1.1)
+[M]   desde el cierre (paso 17 mediana): recorrido 1.0/7.2/16.5/4.0/31.9/13.6 | neto 1.0/6.7/10.9/2.7/29.9/13.0 | cambio de incl -6.3 (-12.6..1.2)
+[M]   ultimo tercio: incl media 5.0 (1.7..9.3) | sd incl 0.1 (0.0..0.2) | j5 medio 43.3 (35.3..50.9) | deriva q1 0.8 (0.7..1.1) | recorrido 0.4/0.2/0.5/0.4/0.7/0.2
+[M] central | cerro sin levantar | n=0: muy pocos, no se calcula
+[M] central | nunca cierra | n=6
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 0.8/51.2/27.5/5.6/60.6/13.9 | j5 pasos 10->20 -2.5 (-2.7..-1.3) | incl paso 20 10.6 (10.0..11.1) | retroceso cm 1.4 (1.2..3.8)
+[M]   ultimo tercio: incl media 5.2 (4.9..5.8) | sd incl 0.1 (0.1..0.2) | j5 medio 30.7 (29.5..32.3) | deriva q1 3.1 (2.9..3.4) | recorrido 1.4/0.2/0.5/0.7/0.2/0.1
+[M] dy<-1.5 | levantado | n=3: muy pocos, no se calcula
+[M] dy<-1.5 | cerro sin levantar | n=0: muy pocos, no se calcula
+[M] dy<-1.5 | nunca cierra | n=43
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 0.9/50.4/26.9/5.4/60.3/13.5 | j5 pasos 10->20 -1.7 (-7.3..-0.3) | incl paso 20 10.4 (9.7..14.6) | retroceso cm 1.2 (0.4..1.7)
+[M]   ultimo tercio: incl media 4.9 (4.0..6.1) | sd incl 0.2 (0.0..0.5) | j5 medio 30.8 (24.7..32.2) | deriva q1 3.1 (3.0..3.8) | recorrido 1.4/0.5/0.4/1.2/0.8/0.5
+[M] === 2026-11-25_09-21-40/model_7987.pt | vivos 117/128 ===
+[M] unidades: grados; recorrido = suma de |cambio por paso|, neto = |final - inicio| de la fase; cierre > 0.5
+[M] control: cierre max global 1.00; vivos que cierran 80; levantados 79; levantados sin cierre 0
+[M] todos | levantado | n=79
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 2.2/54.1/40.2/6.0/86.0/20.3 | j5 pasos 10->20 -1.2 (-7.4..3.9) | incl paso 20 12.8 (10.6..15.2) | retroceso cm 0.0 (0.0..1.3)
+[M]   desde el cierre (paso 18 mediana): recorrido 0.9/6.4/26.5/14.5/55.6/15.0 | neto 0.3/5.9/26.4/13.5/52.2/11.7 | cambio de incl 1.7 (-4.8..18.0)
+[M]   ultimo tercio: incl media 15.7 (9.0..34.3) | sd incl 0.3 (0.1..0.6) | j5 medio 65.4 (33.5..89.1) | deriva q1 -0.3 (-0.4..1.6) | recorrido 0.2/0.3/0.5/1.7/1.0/0.5
+[M] todos | cerro sin levantar | n=1: muy pocos, no se calcula
+[M] todos | nunca cierra | n=37
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 3.0/54.0/31.1/5.5/65.0/13.9 | j5 pasos 10->20 -4.4 (-14.2..0.3) | incl paso 20 13.0 (9.6..19.5) | retroceso cm 2.0 (0.4..5.0)
+[M]   ultimo tercio: incl media 12.5 (9.2..21.9) | sd incl 1.0 (0.5..2.0) | j5 medio 8.9 (-4.7..13.9) | deriva q1 6.2 (5.3..7.7) | recorrido 3.3/2.9/5.7/5.2/13.5/5.4
+[M] dy>3 | levantado | n=16
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 3.7/55.3/37.2/6.0/87.2/20.8 | j5 pasos 10->20 -7.0 (-8.5..-5.8) | incl paso 20 14.8 (12.9..16.1) | retroceso cm 0.0 (0.0..0.0)
+[M]   desde el cierre (paso 19 mediana): recorrido 1.0/9.7/24.8/15.2/72.6/17.1 | neto 0.5/9.4/24.6/14.3/69.5/16.1 | cambio de incl 7.9 (-0.2..18.8)
+[M]   ultimo tercio: incl media 21.0 (12.4..35.8) | sd incl 0.3 (0.1..0.5) | j5 medio 70.4 (54.7..91.9) | deriva q1 -0.2 (-0.4..0.1) | recorrido 0.1/0.4/0.4/1.8/1.0/0.2
+[M] dy>3 | cerro sin levantar | n=0: muy pocos, no se calcula
+[M] dy>3 | nunca cierra | n=4: muy pocos, no se calcula
+[M] central | levantado | n=49
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 1.9/54.0/41.1/6.1/86.1/19.9 | j5 pasos 10->20 -0.0 (-3.3..4.0) | incl paso 20 11.5 (10.4..14.4) | retroceso cm 0.1 (0.0..1.4)
+[M]   desde el cierre (paso 16 mediana): recorrido 0.8/6.1/28.6/14.0/53.0/14.5 | neto 0.3/5.6/28.5/12.7/49.5/11.0 | cambio de incl 0.0 (-4.8..14.6)
+[M]   ultimo tercio: incl media 14.4 (9.0..27.7) | sd incl 0.2 (0.1..0.6) | j5 medio 63.2 (29.9..79.0) | deriva q1 -0.3 (-0.4..0.0) | recorrido 0.2/0.3/0.5/1.7/1.0/0.5
+[M] central | cerro sin levantar | n=0: muy pocos, no se calcula
+[M] central | nunca cierra | n=5
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 2.7/56.2/29.8/6.8/63.3/17.5 | j5 pasos 10->20 -12.2 (-14.3..-8.1) | incl paso 20 17.3 (14.8..20.4) | retroceso cm 2.6 (0.9..5.0)
+[M]   ultimo tercio: incl media 9.9 (7.9..11.6) | sd incl 1.6 (1.3..2.0) | j5 medio 13.1 (10.7..14.9) | deriva q1 7.4 (6.1..8.6) | recorrido 3.0/6.6/17.8/8.2/30.0/9.5
+[M] dy<-1.5 | levantado | n=14
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 1.4/52.9/36.3/5.6/77.9/17.5 | j5 pasos 10->20 -1.3 (-7.9..3.1) | incl paso 20 14.0 (10.6..15.0) | retroceso cm 0.3 (0.0..0.9)
+[M]   desde el cierre (paso 16 mediana): recorrido 1.0/6.5/26.5/14.5/62.7/15.0 | neto 0.2/5.7/26.5/14.4/58.3/12.8 | cambio de incl 3.6 (-5.5..18.4)
+[M]   ultimo tercio: incl media 15.7 (10.8..33.6) | sd incl 0.3 (0.1..0.7) | j5 medio 65.7 (38.7..88.4) | deriva q1 -0.3 (-0.5..3.7) | recorrido 0.2/0.4/0.7/1.7/1.2/0.5
+[M] dy<-1.5 | cerro sin levantar | n=1: muy pocos, no se calcula
+[M] dy<-1.5 | nunca cierra | n=28
+[M]   aprox pasos 1-30: recorrido j1/j2/j3/j4/j5/j6 (grados, mediana) 3.2/53.9/31.1/5.3/65.0/13.7 | j5 pasos 10->20 -2.5 (-9.6..0.4) | incl paso 20 12.4 (9.5..17.4) | retroceso cm 1.7 (0.4..3.8)
+[M]   ultimo tercio: incl media 12.8 (9.3..21.9) | sd incl 0.9 (0.5..2.0) | j5 medio 5.9 (-4.6..12.5) | deriva q1 6.0 (5.1..7.4) | recorrido 3.2/1.5/4.1/3.7/9.2/4.2
+[M] === fin ===

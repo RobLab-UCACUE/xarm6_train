@@ -1,0 +1,23 @@
+[Q] politica: /home/alejandr05/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate/2026-12-03_09-43-22/model_8050.pt (modificada Thu Dec  3 09:44:54 2026)
+[Q] articulaciones: ['joint1', 'joint2', 'joint3', 'joint4', 'joint5', 'joint6', 'placa_joint', 'dedo1_joint', 'dedo2_joint', 'dedo3_joint']
+[Q] === 64 entornos, 240 pasos; vivos 64/64; estadisticas solo con vivos ===
+[Q] q1 inicial medio +0.00 deg | q1 final medio +2.13 deg, desv 3.00, rango -2.0..+6.3
+[Q] angulo del tomate desde la base: medio +0.61 deg, desv 3.08, rango -4.3..+6.0
+[Q] ajuste q1_final = a + b*angulo_tomate: b = +0.06 (1 = sigue, 0 = ignora), a = +2.10 deg, correlacion +0.06
+[Q] bin dy (cm) | n vivos | q1 final medio | angulo tomate medio | levantados (>5 cm)
+[Q] [-4.5,-3.0) | 8 | +4.10 | -3.85 | 1
+[Q] [-3.0,-1.5) | 14 | +2.76 | -2.22 | 4
+[Q] [-1.5,+0.0) | 11 | -0.91 | -0.22 | 10
+[Q] [+0.0,+1.5) | 10 | +0.25 | +1.58 | 7
+[Q] [+1.5,+3.0) | 9 | +2.03 | +2.85 | 4
+[Q] [+3.0,+4.5) | 7 | +3.68 | +4.68 | 3
+[Q] [+4.5,+5.5) | 5 | +5.71 | +5.80 | 0
+[Q] q1 medio por bin y tiempo: paso 20 | 30 | 60 | 120 | final (240)
+[Q] [-4.5,-3.0) | n=8 | +0.0 | +0.1 | +0.6 | +1.7 | +4.1
+[Q] [-3.0,-1.5) | n=14 | -0.0 | +0.0 | +0.4 | +1.1 | +2.8
+[Q] [-1.5,+0.0) | n=11 | +0.1 | +0.1 | -0.1 | -0.3 | -0.9
+[Q] [+0.0,+1.5) | n=10 | +0.1 | +0.1 | +0.1 | +0.1 | +0.3
+[Q] [+1.5,+3.0) | n=9 | +0.2 | +0.3 | +0.6 | +1.1 | +2.0
+[Q] [+3.0,+4.5) | n=7 | +0.5 | +0.7 | +1.2 | +2.2 | +3.7
+[Q] [+4.5,+5.5) | n=5 | +0.6 | +0.8 | +1.5 | +2.9 | +5.7
+[Q] === fin ===

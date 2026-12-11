@@ -1,0 +1,11 @@
+[P] === 2026-12-04_09-21-42/model_8800.pt | vivos 125/128 | pesos: costo -1.5, premio 2.0 (valores por paso, sin dt) ===
+[P] EJE: corr(dy, y0 guardada por el termino) = 1.000 | max |y0 guardada - y0 medida| = 0.00 cm
+[P] punta en t=0 respecto a la base (y, cm): min -0.1 | media -0.1 | max -0.0
+[P] por zona y grupo: n | pasos activos | costo acum | costo/paso activo | costo pico/paso | con costo<-0.1 | premio acum | premio/paso activo
+[P] dy<-1.5 cierra: n 15 | activos 87 | costo acum -130.0 | costo/paso -1.50 | pico -2.22 | con costo 15 | premio acum 37.0 | premio/paso 0.43
+[P] dy<-1.5 NO cierra: n 30 | activos 240 | costo acum -707.0 | costo/paso -2.95 | pico -3.72 | con costo 30 | premio acum 50.4 | premio/paso 0.21
+[P] -1.5..3 cierra: n 48 | activos 24 | costo acum -4.6 | costo/paso -0.19 | pico -0.23 | con costo 15 | premio acum 31.0 | premio/paso 1.30
+[P] -1.5..3 NO cierra: n 5 | activos 240 | costo acum -675.0 | costo/paso -2.81 | pico -3.59 | con costo 5 | premio acum 184.2 | premio/paso 0.77
+[P] dy>3 cierra: n 23 | activos 46 | costo acum -34.6 | costo/paso -0.76 | pico -0.97 | con costo 18 | premio acum 31.5 | premio/paso 0.69
+[P] dy>3 NO cierra: n 4 | activos 240 | costo acum -653.3 | costo/paso -2.72 | pico -3.42 | con costo 4 | premio acum 266.5 | premio/paso 1.11
+[P] === fin ===

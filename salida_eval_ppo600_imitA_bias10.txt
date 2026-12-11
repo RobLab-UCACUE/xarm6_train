@@ -1,0 +1,4 @@
+=== evaluacion ppo600_imitA_bias10 (2026-12-09_08-30-10/model_9997.pt) semillas 3000 y 3001 2026-12-09_12:46:23 ===
+umbral de cierre en el cfg: auto_incl_max_deg=8.0
+=== fin ppo600_imitA_bias10 ===
+error de posicion usado: vibracion sigma 0 cm, desfase sigma 10 cm (por eje)

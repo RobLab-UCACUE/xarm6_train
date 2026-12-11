@@ -1,0 +1,13 @@
+[A] === 2026-12-08_10-56-02/model_9300.pt | vivos 123/128 | levantados 111 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=111 | altura final (cm) 14.9 (10.5..19.2) | altura maxima (cm) 14.9 (10.5..19.2) | corr(altura final, cambio de incl) -0.23 | cambio de incl: mitad que sube mas -2.4 / mitad que sube menos -0.2
+[A] todos | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] central | levantado | n=52 | altura final (cm) 15.3 (12.0..20.1) | altura maxima (cm) 15.3 (12.0..20.1) | corr(altura final, cambio de incl) -0.38 | cambio de incl: mitad que sube mas -0.2 / mitad que sube menos +0.5
+[A] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] === 2026-12-08_10-56-02/model_9398.pt | vivos 128/128 | levantados 112 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=112 | altura final (cm) 15.2 (10.9..21.5) | altura maxima (cm) 15.2 (10.9..21.5) | corr(altura final, cambio de incl) -0.36 | cambio de incl: mitad que sube mas -2.3 / mitad que sube menos -0.4
+[A] todos | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] central | levantado | n=55 | altura final (cm) 16.1 (11.7..21.6) | altura maxima (cm) 16.1 (11.7..21.6) | corr(altura final, cambio de incl) -0.51 | cambio de incl: mitad que sube mas -2.2 / mitad que sube menos +0.4
+[A] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] === fin ===

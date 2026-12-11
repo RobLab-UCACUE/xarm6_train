@@ -1,0 +1,71 @@
+[S] === 2026-11-24_12-19-45/model_7388.pt | vivos 128/128 | levantados 54 ===
+[S] cambio con signo = final - paso de cierre (grados); incl = angulo de la pinza respecto a la vertical
+[S] todos | levantado | n=54 | cambio de incl desde el cierre -5.2 (-12.5..1.6) | cambio de j2+j3+j5 9.8 (-1.0..22.6)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) +1.0/-6.6/-10.9/-2.9/+27.9/-12.7
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.07 j2 -0.33 j3 +0.60 j4 -0.44 j5 -0.46 j6 -0.08 | con j2+j3+j5 -0.34
+[S]   tuercen: n=1: muy pocos
+[S]   no tuercen (incl sube > 5): n=53 | cambio de incl -5.2 (-12.5..1.1) | j1..j6 +1.0/-6.4/-10.9/-2.9/+27.9/-12.4 | j2+j3+j5 9.8 (-1.0..22.3)
+[S] todos | cierra sin levantar | n=1: muy pocos, no se calcula
+[S] central | levantado | n=49 | cambio de incl desde el cierre -6.2 (-12.6..1.2) | cambio de j2+j3+j5 11.1 (0.6..23.0)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) +1.0/-6.7/-10.9/-2.7/+30.0/-12.8
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.13 j2 -0.44 j3 +0.70 j4 -0.47 j5 -0.41 j6 -0.18 | con j2+j3+j5 -0.27
+[S]   tuercen: n=1: muy pocos
+[S]   no tuercen (incl sube > 5): n=48 | cambio de incl -6.5 (-12.7..1.0) | j1..j6 +1.0/-6.7/-11.2/-2.7/+29.9/-12.8 | j2+j3+j5 10.6 (0.5..22.5)
+[S] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[S] === 2026-12-01_08-49-12/model_7600.pt | vivos 127/128 | levantados 67 ===
+[S] cambio con signo = final - paso de cierre (grados); incl = angulo de la pinza respecto a la vertical
+[S] todos | levantado | n=67 | cambio de incl desde el cierre -2.7 (-13.0..6.9) | cambio de j2+j3+j5 9.2 (-4.7..22.9)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) +0.9/-5.5/-16.1/-4.2/+29.3/-12.2
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.28 j2 +0.28 j3 -0.08 j4 +0.07 j5 -0.55 j6 +0.28 | con j2+j3+j5 -0.52
+[S]   tuercen (incl sube > 5): n=11 | cambio de incl 7.6 (5.9..14.5) | j1..j6 +1.0/+1.5/-22.3/-1.4/+19.7/-6.3 | j2+j3+j5 -5.9 (-14.5..14.3)
+[S]   no tuercen (incl sube > 5): n=56 | cambio de incl -4.6 (-13.1..1.4) | j1..j6 +0.9/-5.7/-15.6/-4.4/+32.5/-12.9 | j2+j3+j5 10.7 (-0.1..23.0)
+[S] todos | cierra sin levantar | n=4: muy pocos, no se calcula
+[S] central | levantado | n=47 | cambio de incl desde el cierre -3.0 (-13.3..5.5) | cambio de j2+j3+j5 8.7 (-4.7..23.4)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) +0.9/-4.4/-18.1/-3.6/+28.9/-11.6
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.20 j2 +0.36 j3 -0.15 j4 +0.19 j5 -0.57 j6 +0.34 | con j2+j3+j5 -0.56
+[S]   tuercen (incl sube > 5): n=6 | cambio de incl 7.6 (5.5..14.4) | j1..j6 +0.9/+3.4/-33.6/-0.5/+13.0/-5.9 | j2+j3+j5 -8.7 (-14.3..3.1)
+[S]   no tuercen (incl sube > 5): n=41 | cambio de incl -4.6 (-13.5..2.4) | j1..j6 +0.9/-4.9/-17.8/-3.7/+34.1/-11.7 | j2+j3+j5 9.4 (-1.1..23.5)
+[S] central | cierra sin levantar | n=1: muy pocos, no se calcula
+[S] === 2026-12-01_08-49-12/model_7687.pt | vivos 125/128 | levantados 12 ===
+[S] cambio con signo = final - paso de cierre (grados); incl = angulo de la pinza respecto a la vertical
+[S] todos | levantado | n=12 | cambio de incl desde el cierre -0.5 (-2.5..18.4) | cambio de j2+j3+j5 0.5 (-18.4..29.4)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) +0.9/+3.5/-21.2/-1.2/+17.7/-7.6
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.20 j2 +0.72 j3 -0.73 j4 +0.68 j5 -0.78 j6 +0.49 | con j2+j3+j5 -0.80
+[S]   tuercen: n=4: muy pocos
+[S]   no tuercen (incl sube > 5): n=8 | cambio de incl -1.1 (-3.1..3.5) | j1..j6 +0.8/+1.4/-20.1/-2.3/+20.0/-8.8 | j2+j3+j5 2.2 (-0.8..31.1)
+[S] todos | cierra sin levantar | n=42 | paso de cierre 18.0 (14.0..25.0) | dist ee-tomate al cerrar (cm) 2.2 (1.7..2.6) | dist final (cm) 1.8 (0.8..2.3) | cierre final 1.0 (1.0..1.0) | con cierre final > umbral 1.00 | fraccion de pasos cerrada 0.9 (0.9..0.9)
+[S] central | levantado | n=11 | cambio de incl desde el cierre -0.5 (-2.5..19.6) | cambio de j2+j3+j5 0.5 (-19.6..29.9)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) +0.9/+5.3/-21.2/-1.0/+17.7/-7.2
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.35 j2 +0.78 j3 -0.81 j4 +0.76 j5 -0.81 j6 +0.51 | con j2+j3+j5 -0.83
+[S]   tuercen: n=4: muy pocos
+[S]   no tuercen (incl sube > 5): n=7 | cambio de incl -1.1 (-3.3..1.3) | j1..j6 +0.8/+2.6/-20.1/-1.2/+20.0/-7.6 | j2+j3+j5 2.2 (-1.2..31.5)
+[S] central | cierra sin levantar | n=32 | paso de cierre 14.0 (14.0..25.0) | dist ee-tomate al cerrar (cm) 2.2 (1.7..2.6) | dist final (cm) 1.9 (0.8..2.3) | cierre final 1.0 (1.0..1.0) | con cierre final > umbral 1.00 | fraccion de pasos cerrada 0.9 (0.9..0.9)
+[S] === 2026-11-25_09-21-40/model_7987.pt | vivos 118/128 | levantados 81 ===
+[S] cambio con signo = final - paso de cierre (grados); incl = angulo de la pinza respecto a la vertical
+[S] todos | levantado | n=81 | cambio de incl desde el cierre 1.7 (-4.7..17.8) | cambio de j2+j3+j5 22.1 (2.4..45.6)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) -0.0/-5.4/-26.5/-13.5/+52.9/-11.7
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.56 j2 -0.37 j3 +0.37 j4 -0.15 j5 +0.41 j6 -0.55 | con j2+j3+j5 +0.46
+[S]   tuercen (incl sube > 5): n=35 | cambio de incl 11.7 (7.4..20.4) | j1..j6 +0.5/-9.4/-24.7/-14.5/+67.0/-16.0 | j2+j3+j5 34.6 (-9.0..50.1)
+[S]   no tuercen (incl sube > 5): n=46 | cambio de incl -1.4 (-6.6..1.9) | j1..j6 -0.1/-4.2/-28.9/-13.3/+49.4/-10.8 | j2+j3+j5 18.9 (4.8..29.0)
+[S] todos | cierra sin levantar | n=1: muy pocos, no se calcula
+[S] central | levantado | n=50 | cambio de incl desde el cierre 0.0 (-4.7..14.5) | cambio de j2+j3+j5 18.9 (-1.2..32.2)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) -0.1/-5.0/-28.6/-13.1/+49.4/-11.0
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.38 j2 -0.08 j3 +0.21 j4 -0.07 j5 +0.02 j6 -0.22 | con j2+j3+j5 +0.07
+[S]   tuercen (incl sube > 5): n=16 | cambio de incl 9.3 (6.8..20.3) | j1..j6 -0.2/-8.5/-26.1/-12.7/+49.5/-14.5 | j2+j3+j5 20.3 (-12.0..41.5)
+[S]   no tuercen (incl sube > 5): n=34 | cambio de incl -1.6 (-5.9..1.7) | j1..j6 -0.1/-4.3/-29.5/-13.2/+48.9/-10.8 | j2+j3+j5 18.8 (7.2..29.2)
+[S] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[S] === 2026-11-25_11-14-36/model_8100.pt | vivos 123/128 | levantados 93 ===
+[S] cambio con signo = final - paso de cierre (grados); incl = angulo de la pinza respecto a la vertical
+[S] todos | levantado | n=93 | cambio de incl desde el cierre 2.5 (-5.9..15.2) | cambio de j2+j3+j5 29.4 (2.2..41.0)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) +2.4/-4.4/-28.7/-10.9/+64.2/-10.6
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.59 j2 -0.47 j3 +0.53 j4 +0.06 j5 +0.41 j6 -0.61 | con j2+j3+j5 +0.48
+[S]   tuercen (incl sube > 5): n=35 | cambio de incl 11.8 (6.5..29.1) | j1..j6 +2.9/-7.7/-24.1/-10.4/+67.6/-13.0 | j2+j3+j5 35.0 (2.9..52.7)
+[S]   no tuercen (incl sube > 5): n=58 | cambio de incl -1.5 (-7.2..3.4) | j1..j6 +2.0/-2.9/-31.1/-11.0/+61.6/-9.4 | j2+j3+j5 28.2 (3.0..33.1)
+[S] todos | cierra sin levantar | n=1: muy pocos, no se calcula
+[S] central | levantado | n=51 | cambio de incl desde el cierre 2.6 (-4.1..14.2) | cambio de j2+j3+j5 28.3 (1.8..35.9)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) +2.4/-4.3/-29.2/-10.2/+61.9/-9.4
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.34 j2 -0.52 j3 +0.61 j4 -0.05 j5 +0.30 j6 -0.57 | con j2+j3+j5 +0.40
+[S]   tuercen (incl sube > 5): n=16 | cambio de incl 10.6 (6.3..16.5) | j1..j6 +2.6/-7.7/-23.6/-10.2/+64.0/-12.2 | j2+j3+j5 31.1 (23.7..38.8)
+[S]   no tuercen (incl sube > 5): n=35 | cambio de incl -1.0 (-7.0..3.9) | j1..j6 +2.3/-2.4/-31.1/-10.2/+60.5/-7.9 | j2+j3+j5 25.4 (-0.3..33.4)
+[S] central | cierra sin levantar | n=1: muy pocos, no se calcula
+[S] === fin ===

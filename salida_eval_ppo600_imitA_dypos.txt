@@ -1,0 +1,66 @@
+=== evaluacion ppo600_imitA_dypos (2026-12-09_08-30-10/model_9997.pt) semillas 3000 y 3001 2026-12-09_11:30:57 ===
+umbral de cierre en el cfg: auto_incl_max_deg=8.0
+[K] termino aumento_incl: peso -5.0 | params {'eje_local': (0.0, 0.0, 1.0), 'tol_deg': 1.0, 'ancho_deg': 5.0, 'tope': 3.0}
+[K] === 2026-12-09_08-30-10/model_9997.pt | vivos 126/128 | sujetan alguna vez 121 ===
+[K] sujetan alguna vez | n=121 | pasos sujeto 224.0 (184.0..224.0) | con algun costo 0.69 | costo medio por paso sujeto (puntos) 0.2 (0.0..1.2) | aumento max sobre referencia (grados) 1.5 (0.0..3.2) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=111 | pasos sujeto 224.0 (223.0..224.0) | con algun costo 0.66 | costo medio por paso sujeto (puntos) 0.1 (0.0..1.2) | aumento max sobre referencia (grados) 1.4 (0.0..3.2) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=6 | pasos sujeto 178.0 (5.0..188.0) | con algun costo 1.00 | costo medio por paso sujeto (puntos) 0.4 (0.3..5.1) | aumento max sobre referencia (grados) 3.1 (1.8..13.7) | fraccion de pasos en el tope 0.00
+[K] no se tuercen | n=115 | pasos sujeto 224.0 (201.4..224.0) | con algun costo 0.67 | costo medio por paso sujeto (puntos) 0.1 (0.0..1.1) | aumento max sobre referencia (grados) 1.4 (0.0..3.1) | fraccion de pasos en el tope 0.00
+[K] === fin ===
+[R] === 2026-12-09_08-30-10/model_9997.pt | vivos 126/128 | levantados 111 ===
+[R] altura final = z del tomate - z inicial (cm); cambio de incl desde el cierre (grados); zona: todos
+[R] levantado | altura final <8 cm | n=19 | cambio de incl mediana +2.5 p90 +6.8 | fraccion que se tuerce (>5 grados) 0.16
+[R] levantado | altura final 8-11 cm | n=85 | cambio de incl mediana +1.2 p90 +2.7 | fraccion que se tuerce (>5 grados) 0.00
+[R] levantado | altura final 11-14 cm | n=6 | cambio de incl mediana +0.3 p90 +1.2 | fraccion que se tuerce (>5 grados) 0.00
+[R] levantado | altura final >14 cm | n=1: muy pocos, no se calcula
+[R] cierra sin levantar | n=10 | altura final (cm) -0.2 (-0.2..3.7) | distancia punta-tomate final (cm) 3.5 (2.2..3.8) | cierre final 0.1 (0.1..1.0) | fraccion con tomate a <4 cm de la punta y pinza cerrada 0.30
+[R] === fin ===
+[A] === 2026-12-09_08-30-10/model_9997.pt | vivos 126/128 | levantados 111 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=111 | altura final (cm) 9.1 (7.3..10.6) | altura maxima (cm) 9.1 (7.3..10.6) | corr(altura final, cambio de incl) +0.66 | cambio de incl: mitad que sube mas +0.7 / mitad que sube menos +2.1
+[A] todos | cierra sin levantar | n=10 | altura final (cm) -0.2 (-0.2..3.7) | altura maxima (cm) 0.8 (0.5..4.4) | con maximo > 5 cm en algun paso 0.00
+[A] central | levantado | n=0: muy pocos, no se calcula
+[A] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] === fin ===
+[P] === 2026-12-09_08-30-10/model_9997.pt | vivos 126/128 | pesos: costo -1.5, premio 2.0 (valores por paso, sin dt) ===
+[P] EJE: corr(dy, y0 guardada por el termino) = 1.000 | max |y0 guardada - y0 medida| = 0.00 cm
+[P] punta en t=0 respecto a la base (y, cm): min 1.6 | media 1.6 | max 1.6
+[P] por zona y grupo: n | pasos activos | costo acum | costo/paso activo | costo pico/paso | con costo<-0.1 | premio acum | premio/paso activo
+[P] dy<-1.5 cierra: 0
+[P] dy<-1.5 NO cierra: 0
+[P] -1.5..3 cierra: 0
+[P] -1.5..3 NO cierra: 0
+[P] dy>3 cierra: n 121 | activos 19 | costo acum -5.0 | costo/paso -0.27 | pico -0.22 | con costo 6 | premio acum 20.2 | premio/paso 1.08
+[P] dy>3 NO cierra: n 5 | activos 240 | costo acum -904.4 | costo/paso -3.77 | pico -4.50 | con costo 5 | premio acum 61.7 | premio/paso 0.26
+[P] === fin ===
+[S] === 2026-12-09_08-30-10/model_9997.pt | vivos 126/128 | levantados 111 ===
+[S] cambio con signo = final - paso de cierre (grados); incl = angulo de la pinza respecto a la vertical
+[S] todos | levantado | n=111 | cambio de incl desde el cierre 1.4 (-1.0..2.9) | cambio de j2+j3+j5 -0.5 (-2.2..2.7)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) -1.6/-5.9/-10.5/-2.8/+16.4/-5.3
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.07 j2 +0.46 j3 -0.75 j4 +0.54 j5 -0.31 j6 -0.48 | con j2+j3+j5 -0.87
+[S]   tuercen: n=4: muy pocos
+[S]   no tuercen (incl sube > 5): n=107 | cambio de incl 1.3 (-1.0..2.7) | j1..j6 -1.6/-6.0/-10.4/-2.8/+16.4/-5.3 | j2+j3+j5 -0.3 (-2.0..2.8)
+[S] todos | cierra sin levantar | n=10 | paso de cierre 18.0 (18.0..53.2) | dist ee-tomate al cerrar (cm) 1.8 (1.6..3.0) | dist final (cm) 3.5 (2.2..3.8) | cierre final 0.1 (0.1..1.0) | con cierre final > umbral 0.30 | fraccion de pasos cerrada 0.0 (0.0..0.8)
+[S] central | levantado | n=0: muy pocos, no se calcula
+[S] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[S] === fin ===
+[M] === 2026-12-09_08-30-10/model_9997.pt | vivos 126/128 | umbral movido 1.0 cm ===
+[M] NOM (m): x 0.5045, y 0.0035 | tomate inicial respecto a la base (cm): x 48.0..52.9 | y 5.4..8.3
+[M] DESPLAZAMIENTO DEL TOMATE hasta el cierre (o hasta el final si nunca cierra): n | movidos > umbral | mediana cm | media cm | hacia el centro (cm, media; + = |dy| bajo)
+[M] dy<-1.5 cierra: 0
+[M] dy<-1.5 NO cierra: 0
+[M] -1.5..3 cierra: 0
+[M] -1.5..3 NO cierra: 0
+[M] dy>3 cierra: n 121 | movidos 6 | mediana 0.00 | media 0.49 | hacia centro -0.28
+[M] dy>3 NO cierra: n 5 | movidos 5 | mediana 12.07 | media 11.21 | hacia centro -6.50
+[M] cierran con dy<-1.5 (primeros 12): dy | paso de cierre | desplazamiento cm | hacia centro cm
+[M] === fin ===
+[I] === 2026-12-09_08-30-10/model_9997.pt | vivos 126/128 | sujetan alguna vez 121 | incl en grados desde la vertical ===
+[I] todos | sujetan alguna vez | n=121 | incl 10 pasos antes del cierre 6.9 (6.3..7.6) | incl al cierre 1.9 (0.4..3.2) | incl al final 3.0 (2.0..5.9) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | levantados | n=111 | incl 10 pasos antes del cierre 6.9 (6.3..7.6) | incl al cierre 1.8 (0.3..3.2) | incl al final 2.9 (2.0..4.2) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | cierran sin levantar | n=10 | incl 10 pasos antes del cierre 7.5 (6.5..7.6) | incl al cierre 2.0 (1.8..6.8) | incl al final 5.6 (4.5..15.0) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | sujetan alguna vez | n=0: muy pocos, no se calcula
+[I] central | levantados | n=0: muy pocos, no se calcula
+[I] central | cierran sin levantar | n=0: muy pocos, no se calcula
+[I] === fin ===
+=== fin ppo600_imitA_dypos ===

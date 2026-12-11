@@ -1,0 +1,7 @@
+[K] termino aumento_incl: peso -5.0 | params {'eje_local': (0.0, 0.0, 1.0), 'tol_deg': 3.0, 'ancho_deg': 10.0, 'tope': 3.0}
+[K] === 2026-12-03_11-52-21/model_8550.pt | vivos 128/128 | sujetan alguna vez 83 ===
+[K] sujetan alguna vez | n=83 | pasos sujeto 214.0 (141.2..219.0) | con algun costo 0.66 | costo medio por paso sujeto (puntos) 0.0 (0.0..0.4) | aumento max sobre referencia (grados) 3.9 (0.0..8.2) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=82 | pasos sujeto 214.0 (146.1..219.0) | con algun costo 0.67 | costo medio por paso sujeto (puntos) 0.0 (0.0..0.4) | aumento max sobre referencia (grados) 3.9 (0.0..8.2) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=12 | pasos sujeto 215.0 (141.9..219.7) | con algun costo 0.92 | costo medio por paso sujeto (puntos) 0.4 (0.3..1.4) | aumento max sobre referencia (grados) 6.0 (5.2..9.2) | fraccion de pasos en el tope 0.00
+[K] no se tuercen | n=71 | pasos sujeto 214.0 (146.0..219.0) | con algun costo 0.62 | costo medio por paso sujeto (puntos) 0.0 (0.0..0.3) | aumento max sobre referencia (grados) 3.7 (0.0..8.0) | fraccion de pasos en el tope 0.00
+[K] === fin ===

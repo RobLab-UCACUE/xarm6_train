@@ -1,0 +1,22 @@
+[R] === 2026-12-03_10-24-51/model_8050.pt | vivos 127/128 | levantados 56 ===
+[R] altura final = z del tomate - z inicial (cm); cambio de incl desde el cierre (grados); zona: todos
+[R] levantado | altura final <8 cm | n=0: muy pocos, no se calcula
+[R] levantado | altura final 8-11 cm | n=8 | cambio de incl mediana +1.6 p90 +10.1 | fraccion que se tuerce (>5 grados) 0.38
+[R] levantado | altura final 11-14 cm | n=47 | cambio de incl mediana +0.5 p90 +6.5 | fraccion que se tuerce (>5 grados) 0.21
+[R] levantado | altura final >14 cm | n=1: muy pocos, no se calcula
+[R] cierra sin levantar | n=2: muy pocos, no se calcula
+[R] === 2026-12-03_10-24-51/model_8150.pt | vivos 128/128 | levantados 66 ===
+[R] altura final = z del tomate - z inicial (cm); cambio de incl desde el cierre (grados); zona: todos
+[R] levantado | altura final <8 cm | n=1: muy pocos, no se calcula
+[R] levantado | altura final 8-11 cm | n=20 | cambio de incl mediana -2.5 p90 +3.7 | fraccion que se tuerce (>5 grados) 0.05
+[R] levantado | altura final 11-14 cm | n=44 | cambio de incl mediana -1.6 p90 +4.7 | fraccion que se tuerce (>5 grados) 0.09
+[R] levantado | altura final >14 cm | n=1: muy pocos, no se calcula
+[R] cierra sin levantar | n=0: muy pocos, no se calcula
+[R] === 2026-12-03_10-24-51/model_8285.pt | vivos 128/128 | levantados 63 ===
+[R] altura final = z del tomate - z inicial (cm); cambio de incl desde el cierre (grados); zona: todos
+[R] levantado | altura final <8 cm | n=0: muy pocos, no se calcula
+[R] levantado | altura final 8-11 cm | n=1: muy pocos, no se calcula
+[R] levantado | altura final 11-14 cm | n=6 | cambio de incl mediana +3.9 p90 +7.5 | fraccion que se tuerce (>5 grados) 0.33
+[R] levantado | altura final >14 cm | n=56 | cambio de incl mediana -0.8 p90 +4.1 | fraccion que se tuerce (>5 grados) 0.09
+[R] cierra sin levantar | n=2: muy pocos, no se calcula
+[R] === fin ===

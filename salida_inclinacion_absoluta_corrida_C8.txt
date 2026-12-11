@@ -1,0 +1,29 @@
+[I] === 2026-12-02_09-02-32/model_7700.pt | vivos 127/128 | sujetan alguna vez 49 | incl en grados desde la vertical ===
+[I] todos | sujetan alguna vez | n=49 | incl 10 pasos antes del cierre 8.6 (4.6..15.9) | incl al cierre 5.8 (4.1..7.7) | incl al final 4.3 (1.1..9.8) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | levantados | n=49 | incl 10 pasos antes del cierre 8.6 (4.6..15.9) | incl al cierre 5.8 (4.1..7.7) | incl al final 4.3 (1.1..9.8) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | cierran sin levantar | n=0: muy pocos, no se calcula
+[I] central | sujetan alguna vez | n=35 | incl 10 pasos antes del cierre 15.4 (6.7..15.9) | incl al cierre 6.0 (4.8..7.6) | incl al final 4.3 (1.1..9.2) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | levantados | n=35 | incl 10 pasos antes del cierre 15.4 (6.7..15.9) | incl al cierre 6.0 (4.8..7.6) | incl al final 4.3 (1.1..9.2) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | cierran sin levantar | n=0: muy pocos, no se calcula
+[I] === 2026-12-02_09-02-32/model_7800.pt | vivos 128/128 | sujetan alguna vez 57 | incl en grados desde la vertical ===
+[I] todos | sujetan alguna vez | n=57 | incl 10 pasos antes del cierre 15.8 (4.4..16.3) | incl al cierre 5.9 (3.1..7.0) | incl al final 5.8 (1.9..12.2) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | levantados | n=9 | incl 10 pasos antes del cierre 15.9 (4.9..16.2) | incl al cierre 4.8 (2.8..6.8) | incl al final 8.3 (3.1..20.4) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | cierran sin levantar | n=48 | incl 10 pasos antes del cierre 15.6 (3.9..16.3) | incl al cierre 6.0 (3.4..7.0) | incl al final 3.9 (1.9..11.2) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | sujetan alguna vez | n=43 | incl 10 pasos antes del cierre 16.0 (6.0..16.4) | incl al cierre 6.1 (3.6..7.0) | incl al final 5.1 (2.0..11.6) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | levantados | n=7 | incl 10 pasos antes del cierre 15.9 (12.4..16.4) | incl al cierre 5.5 (2.4..6.8) | incl al final 8.3 (2.6..22.0) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | cierran sin levantar | n=36 | incl 10 pasos antes del cierre 16.0 (5.9..16.4) | incl al cierre 6.1 (4.0..7.0) | incl al final 3.9 (2.0..10.2) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] === 2026-12-02_09-02-32/model_7900.pt | vivos 128/128 | sujetan alguna vez 50 | incl en grados desde la vertical ===
+[I] todos | sujetan alguna vez | n=50 | incl 10 pasos antes del cierre 15.7 (3.7..16.5) | incl al cierre 5.1 (2.4..6.7) | incl al final 6.9 (2.9..14.3) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | levantados | n=12 | incl 10 pasos antes del cierre 15.9 (4.1..16.5) | incl al cierre 4.4 (2.5..7.1) | incl al final 11.5 (4.6..20.0) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | cierran sin levantar | n=38 | incl 10 pasos antes del cierre 12.2 (3.6..16.5) | incl al cierre 5.1 (2.2..6.5) | incl al final 6.3 (2.1..12.3) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | sujetan alguna vez | n=35 | incl 10 pasos antes del cierre 16.2 (6.4..16.6) | incl al cierre 6.0 (3.8..6.9) | incl al final 7.9 (2.4..13.5) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | levantados | n=8 | incl 10 pasos antes del cierre 16.2 (12.6..16.5) | incl al cierre 6.4 (3.7..7.1) | incl al final 11.5 (7.8..22.6) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | cierran sin levantar | n=27 | incl 10 pasos antes del cierre 16.2 (6.6..16.7) | incl al cierre 5.9 (3.8..6.7) | incl al final 6.3 (2.0..12.1) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] === 2026-12-02_09-02-32/model_7986.pt | vivos 127/128 | sujetan alguna vez 67 | incl en grados desde la vertical ===
+[I] todos | sujetan alguna vez | n=67 | incl 10 pasos antes del cierre 14.6 (2.1..15.7) | incl al cierre 3.7 (1.7..5.5) | incl al final 5.8 (1.3..10.3) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | levantados | n=21 | incl 10 pasos antes del cierre 14.9 (2.6..15.6) | incl al cierre 3.3 (1.6..5.3) | incl al final 7.0 (2.3..11.6) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | cierran sin levantar | n=46 | incl 10 pasos antes del cierre 14.4 (2.1..15.7) | incl al cierre 3.9 (1.8..5.5) | incl al final 5.1 (1.3..10.0) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | sujetan alguna vez | n=42 | incl 10 pasos antes del cierre 14.8 (5.9..15.8) | incl al cierre 3.6 (2.3..5.5) | incl al final 5.7 (1.6..10.1) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | levantados | n=14 | incl 10 pasos antes del cierre 15.0 (5.8..15.7) | incl al cierre 3.2 (2.0..5.2) | incl al final 6.1 (2.5..9.9) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | cierran sin levantar | n=28 | incl 10 pasos antes del cierre 14.6 (7.2..15.8) | incl al cierre 4.2 (2.5..5.5) | incl al final 4.8 (1.6..9.9) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] === fin ===

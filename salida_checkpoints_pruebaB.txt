@@ -1,0 +1,9 @@
+[C] columnas: vivos | levantados | b, corr de q1 vs angulo | q1 final | inclinacion y joint5 (levantados) pasos 60 y 240 | levantados/vivos por zona de dy (cm); 2 repeticiones x 64 entornos
+[C] 2026-12-01_08-49-12/model_7400.pt | vivos 128/128 | lev 53 | b -0.00 corr -0.00 | q1fin +3.9 | incl60 5.6 incl240 6.1 | j5_60 39.0 j5_240 42.0 | lev/vivos dy<-1.5: 3/46 ; -1.5..3: 46/55 ; >3: 4/27
+[C] 2026-12-01_08-49-12/model_7450.pt | vivos 125/128 | lev 63 | b -0.07 corr -0.11 | q1fin +3.2 | incl60 6.8 incl240 6.7 | j5_60 47.8 j5_240 46.7 | lev/vivos dy<-1.5: 7/45 ; -1.5..3: 49/54 ; >3: 7/26
+[C] 2026-12-01_08-49-12/model_7500.pt | vivos 124/128 | lev 58 | b -0.13 corr -0.17 | q1fin +3.6 | incl60 10.0 incl240 10.9 | j5_60 46.1 j5_240 44.6 | lev/vivos dy<-1.5: 5/45 ; -1.5..3: 45/55 ; >3: 8/24
+[C] 2026-12-01_08-49-12/model_7550.pt | vivos 127/128 | lev 57 | b -0.14 corr -0.19 | q1fin +3.6 | incl60 9.8 incl240 11.1 | j5_60 43.4 j5_240 41.7 | lev/vivos dy<-1.5: 3/46 ; -1.5..3: 45/54 ; >3: 9/27
+[C] 2026-12-01_08-49-12/model_7600.pt | vivos 127/128 | lev 67 | b -0.10 corr -0.15 | q1fin +3.2 | incl60 8.0 incl240 8.6 | j5_60 43.5 j5_240 42.9 | lev/vivos dy<-1.5: 7/46 ; -1.5..3: 47/55 ; >3: 13/26
+[C] 2026-12-01_08-49-12/model_7650.pt | vivos 121/128 | lev 51 | b -0.17 corr -0.22 | q1fin +3.8 | incl60 10.5 incl240 11.6 | j5_60 38.3 j5_240 38.9 | lev/vivos dy<-1.5: 5/44 ; -1.5..3: 38/53 ; >3: 8/24
+[C] 2026-12-01_08-49-12/model_7687.pt | vivos 125/128 | lev 13 | b -0.11 corr -0.14 | q1fin +4.1 | incl60 21.7 incl240 21.3 | j5_60 25.9 j5_240 24.3 | lev/vivos dy<-1.5: 0/46 ; -1.5..3: 12/55 ; >3: 1/24
+[C] === fin ===

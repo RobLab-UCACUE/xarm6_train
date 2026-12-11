@@ -1,0 +1,26 @@
+# xarm6_train
+
+Entrenamiento por refuerzo (PPO, rsl_rl) de un xArm6 con la pinza "Pinza3" para levantar un tomate, en Isaac Lab. Tarea registrada: `Xarm6-Pinza3-Tomate-v0`.
+
+## Entorno
+- Isaac Lab v3.0.0-beta2, Isaac Sim 6.0.0 (Kubuntu, RTX 3050 4 GB). Se ejecuta con `~/IsaacLab/isaaclab.sh -p`.
+- Código de la tarea en `xarm6_tasks/`; modelos 3D de la pinza (USD/STL) en `assets/`.
+
+## Uso (desde esta carpeta)
+- Entrenar: `bash ./entrenar_semilla.sh <semilla> <iteraciones> <carpeta> <model_N.pt>`
+- Evaluar un checkpoint: `bash ./evaluar_modelo_suelto.sh <etiqueta> <corrida/model_N.pt>`
+- Con otra base de semilla: `bash ./evaluar_modelo_suelto_semilla.sh <etiqueta> <corrida/model_N.pt> <base>`
+- Con error de posición del tomate en las observaciones: `bash ./evaluar_error_posicion.sh <etiqueta> <corrida/model_N.pt> <vibracion_cm> <desfase_cm> <base>`
+- Ver en Newton: `bash ./visualizar_iteracion_newton.sh <carpeta> <model_N.pt>`
+Los checkpoints se leen de `~/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate/`; los de `checkpoints/` se copian allí para usarlos.
+
+## Contenido
+- `salida_*.txt`: salidas de las evaluaciones (128 episodios por evaluación).
+- `datos_guia_q1_ronda1.pt`: datos usados para la imitación de la guía de q1.
+- `checkpoints/`: política editada + PPO (`2026-12-09_08-30-10`), su control sin editar (`2026-12-09_09-35-47`) y los puntos de partida (`2026-12-08_11-07-39`).
+
+## Estado (11-dic-2026)
+Trabajo en curso; solo simulación, una sola semilla de entrenamiento, no probado en el robot real.
+Observaciones abiertas, para quien ayude con el análisis:
+- Tras agarrar, el brazo deriva lentamente en un solo sentido (j3 y j5 compensándose, sin inclinar el tomate); es unas 3 veces mayor en la política editada que en el control. Sin corregir ni explicar la causa.
+- La política es sensible a un desfase fijo del tomate en la entrada (≈1 cm ya baja los que sujetan) y poco a la vibración de 1 cm.

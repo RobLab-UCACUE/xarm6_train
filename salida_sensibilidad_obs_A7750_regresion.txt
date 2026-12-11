@@ -1,0 +1,53 @@
+[S] politica: /home/alejandr05/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate/2026-12-02_12-28-27/model_7750.pt (modificada Wed Dec  2 12:29:59 2026)
+[S] escala de object_position en el cfg: 10.0
+[S] termino joint_pos: dims (10,) -> columnas 0..9
+[S] termino joint_vel: dims (10,) -> columnas 10..19
+[S] termino object_position: dims (3,) -> columnas 20..22
+[S] termino target_object_position: dims (7,) -> columnas 23..29
+[S] termino actions: dims (7,) -> columnas 30..36
+[S] total columnas de la observacion: 37
+[S] === antes del paso 1 (ya hechos 0) | comprobacion obs/escala vs mundo-raiz: diferencia max 0.00 cm (esperado ~0 si la base no esta rotada) ===
+[S] columnas de accion:                    0       1       2       3       4       5       6
+[S] accion nominal, media entornos:   +0.129  +1.277  -0.408  -0.083  -1.598  +0.181  +0.592
+[S] accion nominal, desv entre ent.:  +0.004  +0.009  +0.004  +0.004  +0.014  +0.006  +0.018
+[S] d accion / d x (por cm), media:  +0.000  +0.001  +0.000  +0.000  -0.004  +0.001  +0.001
+[S] d accion / d x (por cm), desv:   +0.000  +0.000  +0.000  +0.000  +0.000  +0.000  +0.000
+[S] d accion / d y (por cm), media:  +0.001  +0.003  -0.000  +0.001  -0.000  -0.002  +0.001
+[S] d accion / d y (por cm), desv:   +0.000  +0.000  +0.000  +0.000  +0.000  +0.000  +0.000
+[S] d accion / d z (por cm), media:  +0.003  +0.006  +0.001  +0.001  -0.001  -0.003  -0.002
+[S] d accion / d z (por cm), desv:   +0.000  +0.000  +0.000  +0.000  +0.000  +0.000  +0.000
+[S] desv de dy del tomate = 2.70 cm -> cambio de accion (col y) por ese rango:  +0.003  +0.007  -0.000  +0.002  -0.001  -0.004  +0.004
+[S] === antes del paso 11 (ya hechos 10) | comprobacion obs/escala vs mundo-raiz: diferencia max 0.00 cm (esperado ~0 si la base no esta rotada) ===
+[S] columnas de accion:                    0       1       2       3       4       5       6
+[S] accion nominal, media entornos:   +0.250  +1.144  -0.518  +0.066  -1.022  +0.651  +0.759
+[S] accion nominal, desv entre ent.:  +0.002  +0.009  +0.002  +0.004  +0.005  +0.004  +0.017
+[S] d accion / d x (por cm), media:  +0.000  +0.001  -0.001  -0.000  -0.004  +0.001  +0.001
+[S] d accion / d x (por cm), desv:   +0.000  +0.000  +0.000  +0.000  +0.000  +0.000  +0.000
+[S] d accion / d y (por cm), media:  +0.001  +0.002  -0.001  +0.000  -0.001  -0.001  +0.001
+[S] d accion / d y (por cm), desv:   +0.000  +0.000  +0.000  +0.000  +0.000  +0.000  +0.000
+[S] d accion / d z (por cm), media:  +0.003  +0.005  -0.000  +0.001  -0.003  -0.001  -0.002
+[S] d accion / d z (por cm), desv:   +0.000  +0.000  +0.000  +0.000  +0.000  +0.000  +0.000
+[S] desv de dy del tomate = 2.70 cm -> cambio de accion (col y) por ese rango:  +0.002  +0.004  -0.003  +0.001  -0.003  -0.002  +0.003
+[S] === antes del paso 21 (ya hechos 20) | comprobacion obs/escala vs mundo-raiz: diferencia max 0.00 cm (esperado ~0 si la base no esta rotada) ===
+[S] columnas de accion:                    0       1       2       3       4       5       6
+[S] accion nominal, media entornos:   +0.167  -0.083  -0.315  +0.084  +0.684  -0.300  +0.160
+[S] accion nominal, desv entre ent.:  +0.119  +0.121  +0.067  +0.051  +0.258  +0.114  +0.348
+[S] d accion / d x (por cm), media:  +0.000  +0.002  -0.000  -0.000  -0.004  +0.001  +0.001
+[S] d accion / d x (por cm), desv:   +0.000  +0.000  +0.000  +0.000  +0.001  +0.000  +0.000
+[S] d accion / d y (por cm), media:  +0.001  +0.003  -0.001  +0.001  -0.003  -0.002  +0.002
+[S] d accion / d y (por cm), desv:   +0.000  +0.001  +0.000  +0.000  +0.001  +0.000  +0.000
+[S] d accion / d z (por cm), media:  +0.003  +0.007  +0.002  +0.000  -0.001  -0.003  -0.002
+[S] d accion / d z (por cm), desv:   +0.001  +0.001  +0.000  +0.000  +0.001  +0.001  +0.000
+[S] desv de dy del tomate = 2.38 cm -> cambio de accion (col y) por ese rango:  +0.003  +0.008  -0.003  +0.002  -0.007  -0.005  +0.005
+[S] === antes del paso 41 (ya hechos 40) | comprobacion obs/escala vs mundo-raiz: diferencia max 0.00 cm (esperado ~0 si la base no esta rotada) ===
+[S] columnas de accion:                    0       1       2       3       4       5       6
+[S] accion nominal, media entornos:   +0.157  -0.269  -0.082  +0.010  +0.002  -0.068  +0.738
+[S] accion nominal, desv entre ent.:  +0.164  +0.040  +0.140  +0.037  +0.260  +0.129  +0.446
+[S] d accion / d x (por cm), media:  +0.000  +0.002  +0.000  -0.000  -0.004  +0.001  +0.001
+[S] d accion / d x (por cm), desv:   +0.000  +0.000  +0.000  +0.000  +0.001  +0.000  +0.000
+[S] d accion / d y (por cm), media:  +0.001  +0.003  -0.000  +0.001  -0.002  -0.002  +0.003
+[S] d accion / d y (por cm), desv:   +0.000  +0.001  +0.000  +0.000  +0.001  +0.000  +0.000
+[S] d accion / d z (por cm), media:  +0.003  +0.006  +0.002  +0.000  -0.000  -0.003  -0.002
+[S] d accion / d z (por cm), desv:   +0.001  +0.001  +0.000  +0.000  +0.001  +0.001  +0.000
+[S] desv de dy del tomate = 1.79 cm -> cambio de accion (col y) por ese rango:  +0.002  +0.006  -0.000  +0.001  -0.003  -0.004  +0.005
+[S] === fin ===

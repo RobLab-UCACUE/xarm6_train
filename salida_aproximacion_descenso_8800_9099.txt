@@ -1,0 +1,35 @@
+[V] === 2026-12-04_09-21-42/model_8800.pt | vivos 125/128 | llegada: punta <= 5.0 cm sobre el centro del tomate; alineado: error horizontal <= 2.0 cm; contacto: tomate movido > 0.5 cm ===
+[V] dy<-1.5 cierra: n 15 | LLEGADA arriba 15 | paso 5 | error horiz cm med 14.6 p90 15.5 | |ex| med 14.5 | |ey| med 2.0 | desalineados 15
+[V] dy<-1.5 cierra: CONTACTO (tomate movido antes del cierre) 15 de 15 | paso 16 | altura punta sobre el centro cm med -2.8 | error horiz cm med 2.4 | vel horiz cm/paso med 0.46 | vel vertical cm/paso med -0.48 (negativo = bajando)
+[V] dy<-1.5 NO cierra: n 30 | LLEGADA arriba 30 | paso 5 | error horiz cm med 14.0 p90 16.7 | |ex| med 13.9 | |ey| med 2.7 | desalineados 30
+[V] dy<-1.5 NO cierra: CONTACTO (tomate movido antes del cierre) 30 de 30 | paso 15 | altura punta sobre el centro cm med -1.9 | error horiz cm med 3.6 | vel horiz cm/paso med 0.84 | vel vertical cm/paso med -0.70 (negativo = bajando)
+[V] -1.5..3 cierra: n 48 | LLEGADA arriba 48 | paso 5 | error horiz cm med 14.6 p90 16.4 | |ex| med 14.6 | |ey| med 1.1 | desalineados 48
+[V] -1.5..3 cierra: CONTACTO (tomate movido antes del cierre) 17 de 48 | paso 19 | altura punta sobre el centro cm med -2.4 | error horiz cm med 1.8 | vel horiz cm/paso med 0.22 | vel vertical cm/paso med +0.19 (negativo = bajando)
+[V] -1.5..3 NO cierra: n 5 | LLEGADA arriba 5 | paso 5 | error horiz cm med 12.8 p90 13.9 | |ex| med 12.5 | |ey| med 2.2 | desalineados 5
+[V] -1.5..3 NO cierra: CONTACTO (tomate movido antes del cierre) 5 de 5 | paso 17 | altura punta sobre el centro cm med -2.6 | error horiz cm med 2.9 | vel horiz cm/paso med 0.45 | vel vertical cm/paso med -0.05 (negativo = bajando)
+[V] dy>3 cierra: n 23 | LLEGADA arriba 23 | paso 5 | error horiz cm med 14.7 p90 17.0 | |ex| med 14.1 | |ey| med 4.1 | desalineados 23
+[V] dy>3 cierra: CONTACTO (tomate movido antes del cierre) 19 de 23 | paso 16 | altura punta sobre el centro cm med -2.5 | error horiz cm med 2.6 | vel horiz cm/paso med 0.66 | vel vertical cm/paso med -0.43 (negativo = bajando)
+[V] dy>3 NO cierra: n 4 | LLEGADA arriba 4 | paso 5 | error horiz cm med 14.4 p90 15.2 | |ex| med 14.0 | |ey| med 4.3 | desalineados 4
+[V] dy>3 NO cierra: CONTACTO (tomate movido antes del cierre) 4 de 4 | paso 15 | altura punta sobre el centro cm med -2.5 | error horiz cm med 2.6 | vel horiz cm/paso med 1.01 | vel vertical cm/paso med -0.72 (negativo = bajando)
+[V] todos cierra: n 86 | LLEGADA arriba 86 | paso 5 | error horiz cm med 14.7 p90 16.6 | |ex| med 14.3 | |ey| med 1.7 | desalineados 86
+[V] todos cierra: CONTACTO (tomate movido antes del cierre) 51 de 86 | paso 17 | altura punta sobre el centro cm med -2.5 | error horiz cm med 2.3 | vel horiz cm/paso med 0.45 | vel vertical cm/paso med -0.13 (negativo = bajando)
+[V] todos NO cierra: n 39 | LLEGADA arriba 39 | paso 5 | error horiz cm med 14.0 p90 16.4 | |ex| med 13.9 | |ey| med 2.8 | desalineados 39
+[V] todos NO cierra: CONTACTO (tomate movido antes del cierre) 39 de 39 | paso 16 | altura punta sobre el centro cm med -2.3 | error horiz cm med 3.2 | vel horiz cm/paso med 0.77 | vel vertical cm/paso med -0.51 (negativo = bajando)
+[V] === 2026-12-04_11-31-32/model_9099.pt | vivos 128/128 | llegada: punta <= 5.0 cm sobre el centro del tomate; alineado: error horizontal <= 2.0 cm; contacto: tomate movido > 0.5 cm ===
+[V] dy<-1.5 cierra: n 33 | LLEGADA arriba 33 | paso 5 | error horiz cm med 14.3 p90 15.4 | |ex| med 14.2 | |ey| med 2.1 | desalineados 33
+[V] dy<-1.5 cierra: CONTACTO (tomate movido antes del cierre) 33 de 33 | paso 18 | altura punta sobre el centro cm med -1.9 | error horiz cm med 2.6 | vel horiz cm/paso med 0.39 | vel vertical cm/paso med +0.11 (negativo = bajando)
+[V] dy<-1.5 NO cierra: n 13 | LLEGADA arriba 13 | paso 5 | error horiz cm med 13.6 p90 14.5 | |ex| med 13.2 | |ey| med 3.3 | desalineados 13
+[V] dy<-1.5 NO cierra: CONTACTO (tomate movido antes del cierre) 13 de 13 | paso 21 | altura punta sobre el centro cm med -0.7 | error horiz cm med 3.5 | vel horiz cm/paso med 0.62 | vel vertical cm/paso med +0.33 (negativo = bajando)
+[V] -1.5..3 cierra: n 54 | LLEGADA arriba 54 | paso 5 | error horiz cm med 14.2 p90 16.4 | |ex| med 14.1 | |ey| med 1.0 | desalineados 54
+[V] -1.5..3 cierra: CONTACTO (tomate movido antes del cierre) 33 de 54 | paso 16 | altura punta sobre el centro cm med -3.0 | error horiz cm med 2.0 | vel horiz cm/paso med 0.62 | vel vertical cm/paso med -0.42 (negativo = bajando)
+[V] -1.5..3 NO cierra: n 1 | LLEGADA arriba 1 | paso 5 | error horiz cm med 15.2 p90 15.2 | |ex| med 15.1 | |ey| med 2.2 | desalineados 1
+[V] -1.5..3 NO cierra: CONTACTO (tomate movido antes del cierre) 1 de 1 | paso 19 | altura punta sobre el centro cm med -3.2 | error horiz cm med 1.7 | vel horiz cm/paso med 0.02 | vel vertical cm/paso med -0.09 (negativo = bajando)
+[V] dy>3 cierra: n 26 | LLEGADA arriba 26 | paso 5 | error horiz cm med 14.8 p90 17.1 | |ex| med 14.3 | |ey| med 3.8 | desalineados 26
+[V] dy>3 cierra: CONTACTO (tomate movido antes del cierre) 6 de 26 | paso 19 | altura punta sobre el centro cm med -2.7 | error horiz cm med 1.9 | vel horiz cm/paso med 0.19 | vel vertical cm/paso med +0.00 (negativo = bajando)
+[V] dy>3 NO cierra: n 1 | LLEGADA arriba 1 | paso 5 | error horiz cm med 13.2 p90 13.2 | |ex| med 12.6 | |ey| med 3.8 | desalineados 1
+[V] dy>3 NO cierra: CONTACTO (tomate movido antes del cierre) 1 de 1 | paso 15 | altura punta sobre el centro cm med -3.1 | error horiz cm med 1.7 | vel horiz cm/paso med 0.97 | vel vertical cm/paso med -0.76 (negativo = bajando)
+[V] todos cierra: n 113 | LLEGADA arriba 113 | paso 5 | error horiz cm med 14.6 p90 16.5 | |ex| med 14.3 | |ey| med 2.0 | desalineados 113
+[V] todos cierra: CONTACTO (tomate movido antes del cierre) 72 de 113 | paso 17 | altura punta sobre el centro cm med -2.7 | error horiz cm med 2.1 | vel horiz cm/paso med 0.47 | vel vertical cm/paso med -0.18 (negativo = bajando)
+[V] todos NO cierra: n 15 | LLEGADA arriba 15 | paso 5 | error horiz cm med 13.6 p90 15.0 | |ex| med 13.2 | |ey| med 3.3 | desalineados 15
+[V] todos NO cierra: CONTACTO (tomate movido antes del cierre) 15 de 15 | paso 20 | altura punta sobre el centro cm med -0.8 | error horiz cm med 3.4 | vel horiz cm/paso med 0.62 | vel vertical cm/paso med +0.24 (negativo = bajando)
+[V] === fin ===

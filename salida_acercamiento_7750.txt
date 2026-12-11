@@ -1,0 +1,314 @@
+[WARNING] _isaac_sim is present but _isaac_sim/setup_conda_env.sh is missing; Isaac Sim env vars not exported.
+[WARNING] Re-extract the Isaac Sim binary zip if you intend to use the bundled binary.
+The '--headless' CLI argument is deprecated. Omit '--viz' for default headless. If config visualizers are enabled and you want to force headless, use '--viz none'.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1796228842.829366  183026 descriptor_database.cc:633] File already exists in database: grpc/health/v1/health.proto
+W0000 00:00:1796228842.829581  183026 message.cc:301] Protobuf GeneratedMessageFactory: File is already registered: grpc/health/v1/health.proto
+[ISAACLAB] AppLauncher initialization complete
+[xarm6_tasks] registrados Xarm6-Prueba-Mecanismo-v0, Xarm6-Lift-Cubo-v0 y Xarm6-Pinza3-Tomate-v0
+[INFO]: Parsing configuration from: xarm6_tasks.lift_pinza3_cfg:Pinza3TomateEnvCfg
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : None
+	Physics step-size     : 0.01
+	Rendering step-size   : 0.02
+	Environment step-size : 0.02
+[INFO]: Registered backend 'physx' for factory Articulation.
+[INFO]: Registered backend 'physx' for factory RigidObject.
+[INFO]: Registered backend 'physx' for factory FrameView.
+[INFO]: Registered backend 'physx' for factory FrameTransformer.
+[INFO]: Physics scene prim path: /physicsScene
+Loading user config located at: '/home/alejandr05/isaac-sim/kit/data/Kit/IsaacLab/3.0/user.config.json'
+2026-12-02T16:27:22Z [0ms] [Warning] [omni.ext.plugin] [ext: isaaclab_visualizers] Extensions config 'extension.toml' doesn't exist '/home/alejandr05/IsaacLab/source/isaaclab_visualizers' or '/home/alejandr05/IsaacLab/source/isaaclab_visualizers/config'
+2026-12-02T16:27:23Z [688ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-12-02T16:27:24Z [2,019ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+2026-12-02T16:27:24Z [2,019ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+2026-12-02T16:27:29Z [6,832ms] [Warning] [isaaclab.envs.manager_based_env] Seed not set for the environment. The environment creation may not be deterministic.
+2026-12-02T16:27:29Z [6,871ms] [Warning] [isaaclab_physx.physics.physx_manager] TGS solver with enable_external_forces_every_iteration=False may cause noisy velocities.
+2026-12-02T16:27:33Z [10,461ms] [Warning] [usdrt.population.plugin] Last global time was not created. Did you call setEnableUsdNoticeHandling?
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_0/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_1/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_2/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_3/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_4/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_5/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_6/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_7/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_8/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_9/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_10/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_11/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_12/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_13/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,523ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_14/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_15/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_16/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_17/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_18/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_19/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_20/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_21/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_22/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_23/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_24/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_25/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_26/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_27/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_28/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_29/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_30/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_31/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_32/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_33/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_34/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_35/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_36/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_37/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_38/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_39/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_40/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_41/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_42/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,524ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_43/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_44/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_45/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_46/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_47/Robot/gripper/root_joint'
+[INFO]: Time taken for scene creation Last: 2.286351 s, Mean: 2.286351 s, Std: 0.000000 s, N: 1
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 64
+	Environment spacing   : 2.5
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Simulation parameters for joints in /World/envs/env_.*/Robot:
++------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                Simulation Joint Information (Prim path: /World/envs/env_.*/Robot)                                                |
++-------+-------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+| Index | Name        | Stiffness | Damping | Armature | Static Friction | Dynamic Friction | Viscous Friction | Position Limits | Velocity Limits | Effort Limits |
++-------+-------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+|   0   | joint1      |  4.2e+03  |  1.680  |  0.000   |      0.000      |      0.000       |      0.000       | [-6.283, 6.283] |      3.140      |    5.0e+03    |
+|   1   | joint2      |  6.6e+03  |  2.620  |  0.000   |      0.000      |      0.000       |      0.000       | [-2.059, 2.094] |      3.140      |    5.0e+03    |
+|   2   | joint3      |  5.5e+03  |  2.184  |  0.000   |      0.000      |      0.000       |      0.000       | [-3.927, 0.192] |      3.140      |    3.2e+03    |
+|   3   | joint4      |  1.6e+04  |  6.487  |  0.000   |      0.000      |      0.000       |      0.000       | [-6.283, 6.283] |      3.140      |    3.2e+03    |
+|   4   | joint5      |  559.410  |  0.224  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.693, 3.142] |      3.140      |    3.2e+03    |
+|   5   | joint6      |  119.070  |  0.048  |  0.000   |      0.000      |      0.000       |      0.000       | [-6.283, 6.283] |      3.140      |    2.0e+03    |
+|   6   | placa_joint |  700.000  |  20.000 |  0.000   |      0.000      |      0.000       |      0.000       | [-0.025, 0.020] |     3.4e+38     |     30.000    |
+|   7   | dedo1_joint |   5.000   |  0.100  |  0.000   |      0.000      |      0.000       |      0.000       | [-0.456, 0.570] |     5.9e+36     |     0.250     |
+|   8   | dedo2_joint |   5.000   |  0.100  |  0.000   |      0.000      |      0.000       |      0.000       | [-0.456, 0.570] |     5.9e+36     |     0.250     |
+|   9   | dedo3_joint |   5.000   |  0.100  |  0.000   |      0.000      |      0.000       |      0.000       | [-0.456, 0.570] |     5.9e+36     |     0.250     |
++-------+-------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+[INFO]: Offsets application needed from '/World/envs/env_.*/Robot/world' to the following target frames: ['end_effector']
+[INFO]: Time taken for simulation start Last: 1.538829 s, Mean: 1.538829 s, Std: 0.000000 s, N: 1
+[INFO] Command Manager:  <CommandManager> contains 1 active terms.
++------------------------------------------+
+|           Active Command Terms           |
++-------+-------------+--------------------+
+| Index | Name        |        Type        |
++-------+-------------+--------------------+
+|   0   | object_pose | UniformPoseCommand |
++-------+-------------+--------------------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++---------------------------------------+
+|  Active Event Terms in Mode: 'reset'  |
++--------+------------------------------+
+| Index  | Name                         |
++--------+------------------------------+
+|   0    | reset_all                    |
+|   1    | reset_object_position        |
+|   2    | empezar_en_previo            |
+|   3    | empezar_en_agarre_abierta    |
+|   4    | empezar_en_agarre            |
++--------+------------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++---------------------+
+| Active Recorder Terms |
++-----------+---------+
+|   Index   | Name    |
++-----------+---------+
++-----------+---------+
+
+[INFO]: Resolved joint names for the action term RelativeJointPositionAction: ['joint1', 'joint2', 'joint3', 'joint4', 'joint5', 'joint6'] [[0, 1, 2, 3, 4, 5]]
+[INFO] Action Manager:  <ActionManager> contains 2 active terms.
++------------------------------------+
+|   Active Action Terms (shape: 7)   |
++-------+----------------+-----------+
+| Index | Name           | Dimension |
++-------+----------------+-----------+
+|   0   | arm_action     |         6 |
+|   1   | gripper_action |         1 |
++-------+----------------+-----------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (37,)) |
++----------+-------------------------------------+----------+
+|  Index   | Name                                |  Shape   |
++----------+-------------------------------------+----------+
+|    0     | joint_pos                           |  (10,)   |
+|    1     | joint_vel                           |  (10,)   |
+|    2     | object_position                     |   (3,)   |
+|    3     | target_object_position              |   (7,)   |
+|    4     | actions                             |   (7,)   |
++----------+-------------------------------------+----------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 3 active terms.
++------------------------------------+
+|      Active Termination Terms      |
++-------+-----------------+----------+
+| Index | Name            | Time Out |
++-------+-----------------+----------+
+|   0   | time_out        |   True   |
+|   1   | object_dropping |  False   |
+|   2   | joint4_giro     |  False   |
++-------+-----------------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 20 active terms.
++----------------------------------------------------+
+|                Active Reward Terms                 |
++-------+-----------------------------------+--------+
+| Index | Name                              | Weight |
++-------+-----------------------------------+--------+
+|   0   | reaching_object                   |    4.0 |
+|   1   | lifting_object                    |   15.0 |
+|   2   | object_goal_tracking              |    0.0 |
+|   3   | object_goal_tracking_fine_grained |    0.0 |
+|   4   | action_rate                       | -0.005 |
+|   5   | joint_vel                         | -0.001 |
+|   6   | agarre_tomate                     |    3.0 |
+|   7   | pinza_vertical                    |    4.0 |
+|   8   | tomate_rueda                      |   -0.5 |
+|   9   | terminacion                       |  -10.0 |
+|   10  | cierre_lejos                      |   -1.0 |
+|   11  | altura_en_pinza                   |    8.0 |
+|   12  | pre_agarre                        |    4.0 |
+|   13  | muneca_camino                     |   -6.0 |
+|   14  | muneca_golpe                      |  -60.0 |
+|   15  | muneca_carga                      |   -2.0 |
+|   16  | muneca_ascenso                    |  -25.0 |
+|   17  | muneca_joint5                     |    0.0 |
+|   18  | aumento_incl                      |   -5.0 |
+|   19  | descenso_sujeto                   |   -3.0 |
++-------+-----------------------------------+--------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 4 active terms.
++--------------------------+
+| Active Curriculum Terms  |
++--------+-----------------+
+| Index  | Name            |
++--------+-----------------+
+|   0    | muneca_rampa    |
+|   1    | golpe_rampa     |
+|   2    | carga_rampa     |
+|   3    | ascenso_rampa   |
++--------+-----------------+
+
+[INFO]: Completed setting up the environment...
+[D] === 2026-12-02_08-36-55/model_7687.pt | vivos 127/128 ===
+[D] MAYOR ACERCAMIENTO: n | cerro | paso | ey | ex | ez (cm, tomate-pinza) | dist min | incl | cierre max | a_pinza | incl final | camino pinza total / desde paso 120 (cm)
+[D] dy<-1.5 levantados: 0
+[D] dy<-1.5 NO levantados: n 46 | cerro 0 | paso 17 | ey -2.55 | ex +0.31 | ez +0.19 | dmin 2.79 | incl 14.7 | cierre max 0.33 | a_pinza +0.90 | incl fin 5.4 | camino 35.5/2.9
+[D] -1.5..3 levantados: n 40 | cerro 40 | paso 51 | ey +0.04 | ex -0.30 | ez +0.17 | dmin 0.78 | incl 6.8 | cierre max 1.00 | a_pinza +0.89 | incl fin 4.7 | camino 43.9/1.9
+[D] -1.5..3 NO levantados: n 14 | cerro 0 | paso 23 | ey +0.42 | ex +0.54 | ez +0.66 | dmin 1.94 | incl 12.5 | cierre max 0.33 | a_pinza +0.69 | incl fin 4.1 | camino 38.1/4.2
+[D] dy>3 levantados: n 15 | cerro 15 | paso 77 | ey -0.03 | ex -0.15 | ez +0.38 | dmin 0.67 | incl 5.8 | cierre max 1.00 | a_pinza +0.80 | incl fin 6.0 | camino 47.2/4.2
+[D] dy>3 NO levantados: n 12 | cerro 0 | paso 32 | ey +1.77 | ex +1.29 | ez +1.09 | dmin 2.99 | incl 13.3 | cierre max 0.33 | a_pinza +0.59 | incl fin 4.8 | camino 38.6/4.8
+[D] MOVIMIENTO TARDIO (desde el paso 120), grados recorridos: j1 | j2 | j3 | j4 | j5 | j6
+[D] dy<-1.5 NO levantados: n 46 | 2.1 | 1.4 | 2.2 | 2.8 | 3.5 | 1.5
+[D] -1.5..3 levantados: n 40 | 0.2 | 0.5 | 2.5 | 0.8 | 2.7 | 0.3
+[D] -1.5..3 NO levantados: n 14 | 2.1 | 1.7 | 4.7 | 4.9 | 8.1 | 3.0
+[D] dy>3 levantados: n 15 | 0.2 | 0.9 | 5.7 | 3.1 | 8.3 | 1.6
+[D] dy>3 NO levantados: n 12 | 2.2 | 1.8 | 4.9 | 5.1 | 8.0 | 3.4
+[D] fallos con dy>3 (primeros 14): dy | paso mayor acercamiento | ey | ex | ez | dist min | cierre max | a_pinza | incl final | camino pinza desde paso 120 (cm)
+[D]   +5.0 | 16 | +3.10 | +1.47 | -0.10 | 3.44 | 0.33 | +0.55 | 5.4 | 5.3
+[D]   +5.0 | 37 | +0.65 | +2.20 | -0.13 | 2.30 | 0.33 | +0.33 | 8.1 | 4.0
+[D]   +3.4 | 16 | +2.75 | +0.22 | +1.55 | 3.16 | 0.33 | +1.44 | 3.5 | 3.9
+[D]   +4.9 | 77 | +1.70 | +0.55 | +0.52 | 1.86 | 0.33 | +0.40 | 6.4 | 3.9
+[D]   +3.8 | 16 | +1.51 | +1.95 | +2.17 | 3.28 | 0.33 | +0.17 | 4.5 | 2.8
+[D]   +4.7 | 15 | +1.09 | +2.87 | +1.67 | 3.49 | 0.33 | +1.39 | 3.8 | 6.2
+[D]   +4.3 | 17 | +1.10 | +2.04 | +2.07 | 3.10 | 0.33 | +0.34 | 4.3 | 5.6
+[D]   +4.9 | 17 | +2.34 | +2.50 | +0.51 | 3.47 | 0.33 | +0.07 | 4.1 | 7.6
+[D]   +4.6 | 15 | +2.83 | +1.64 | +0.96 | 3.40 | 0.33 | +1.41 | 4.2 | 7.7
+[D]   +4.1 | 94 | +2.22 | +0.17 | +1.34 | 2.60 | 0.33 | +0.41 | 4.5 | 3.2
+[D]   +4.2 | 23 | +0.67 | +2.33 | +1.29 | 2.74 | 0.33 | +0.17 | 4.7 | 5.1
+[D]   +4.1 | 42 | +1.26 | -2.45 | +1.26 | 3.03 | 0.33 | +0.44 | 4.0 | 2.4
+[D] === 2026-12-02_09-55-57/model_7750.pt | vivos 128/128 ===
+[D] MAYOR ACERCAMIENTO: n | cerro | paso | ey | ex | ez (cm, tomate-pinza) | dist min | incl | cierre max | a_pinza | incl final | camino pinza total / desde paso 120 (cm)
+[D] dy<-1.5 levantados: n 5 | cerro 5 | paso 71 | ey -0.82 | ex -0.15 | ez +0.92 | dmin 1.34 | incl 3.1 | cierre max 1.00 | a_pinza +0.85 | incl fin 4.3 | camino 43.3/1.9
+[D] dy<-1.5 NO levantados: n 41 | cerro 0 | paso 20 | ey -2.61 | ex +0.37 | ez +0.31 | dmin 2.88 | incl 13.6 | cierre max 0.33 | a_pinza +0.86 | incl fin 5.6 | camino 36.9/3.0
+[D] -1.5..3 levantados: n 41 | cerro 41 | paso 42 | ey +0.02 | ex -0.24 | ez +0.30 | dmin 0.78 | incl 6.3 | cierre max 1.00 | a_pinza +0.86 | incl fin 5.9 | camino 43.6/2.0
+[D] -1.5..3 NO levantados: n 14 | cerro 0 | paso 21 | ey +0.90 | ex +0.49 | ez +0.86 | dmin 2.06 | incl 9.5 | cierre max 0.33 | a_pinza +0.56 | incl fin 3.8 | camino 39.6/4.4
+[D] dy>3 levantados: n 11 | cerro 11 | paso 63 | ey -0.01 | ex -0.12 | ez +0.65 | dmin 0.81 | incl 5.3 | cierre max 1.00 | a_pinza +0.75 | incl fin 6.2 | camino 45.9/1.8
+[D] dy>3 NO levantados: n 16 | cerro 0 | paso 31 | ey +1.73 | ex +1.28 | ez +1.13 | dmin 2.94 | incl 11.6 | cierre max 0.33 | a_pinza +0.58 | incl fin 5.1 | camino 38.9/4.7
+[D] MOVIMIENTO TARDIO (desde el paso 120), grados recorridos: j1 | j2 | j3 | j4 | j5 | j6
+[D] dy<-1.5 levantados: n 5 | 0.1 | 0.6 | 2.4 | 1.3 | 3.0 | 0.4
+[D] dy<-1.5 NO levantados: n 41 | 2.3 | 1.5 | 3.2 | 3.7 | 5.3 | 1.9
+[D] -1.5..3 levantados: n 41 | 0.1 | 0.6 | 2.5 | 1.0 | 2.5 | 0.3
+[D] -1.5..3 NO levantados: n 14 | 2.2 | 1.7 | 6.1 | 6.2 | 11.1 | 3.6
+[D] dy>3 levantados: n 11 | 0.1 | 0.7 | 2.1 | 1.4 | 2.8 | 0.2
+[D] dy>3 NO levantados: n 16 | 2.3 | 1.9 | 5.8 | 6.2 | 10.3 | 4.6
+[D] fallos con dy>3 (primeros 14): dy | paso mayor acercamiento | ey | ex | ez | dist min | cierre max | a_pinza | incl final | camino pinza desde paso 120 (cm)
+[D]   +4.5 | 61 | +0.91 | +1.86 | +1.82 | 2.76 | 0.33 | +0.40 | 3.0 | 4.3
+[D]   +5.0 | 17 | +2.47 | +2.35 | -0.11 | 3.41 | 0.33 | +0.05 | 5.3 | 5.7
+[D]   +5.0 | 36 | +0.83 | +2.29 | -0.23 | 2.45 | 0.33 | +0.33 | 7.7 | 4.2
+[D]   +3.4 | 16 | +2.72 | +0.31 | +1.59 | 3.17 | 0.33 | +1.45 | 3.1 | 6.2
+[D]   +3.5 | 39 | +0.73 | -1.78 | +1.36 | 2.35 | 0.33 | +0.20 | 3.9 | 2.2
+[D]   +4.9 | 63 | +2.73 | +1.22 | +0.78 | 3.09 | 0.33 | +0.39 | 6.2 | 3.9
+[D]   +3.8 | 16 | +1.59 | +1.60 | +2.11 | 3.09 | 0.33 | -0.20 | 4.5 | 4.3
+[D]   +4.5 | 33 | +2.38 | +0.93 | +0.56 | 2.61 | 0.33 | +0.28 | 3.7 | 3.6
+[D]   +4.7 | 14 | +2.94 | +3.05 | +1.26 | 4.42 | 0.33 | +1.01 | 5.0 | 6.5
+[D]   +4.3 | 16 | +1.73 | +2.57 | +2.13 | 3.76 | 0.33 | +1.76 | 3.7 | 5.3
+[D]   +4.8 | 66 | +1.66 | +0.50 | +0.86 | 1.94 | 0.33 | +0.40 | 4.6 | 8.2
+[D]   +4.9 | 16 | +1.94 | +1.96 | +0.87 | 2.90 | 0.33 | +0.93 | 4.7 | 5.6
+[D]   +4.6 | 15 | +2.68 | +1.76 | +1.01 | 3.37 | 0.33 | +1.40 | 4.4 | 5.2
+[D]   +4.2 | 23 | +0.75 | +2.28 | +1.18 | 2.67 | 0.33 | +0.19 | 6.1 | 6.1
+[D] === 2026-12-02_10-47-32/model_7750.pt | vivos 126/128 ===
+[D] MAYOR ACERCAMIENTO: n | cerro | paso | ey | ex | ez (cm, tomate-pinza) | dist min | incl | cierre max | a_pinza | incl final | camino pinza total / desde paso 120 (cm)
+[D] dy<-1.5 levantados: n 4 | cerro 4 | paso 32 | ey -0.42 | ex +0.42 | ez -0.06 | dmin 1.09 | incl 6.4 | cierre max 1.00 | a_pinza +0.62 | incl fin 11.3 | camino 49.8/2.2
+[D] dy<-1.5 NO levantados: n 41 | cerro 0 | paso 24 | ey -2.46 | ex +0.22 | ez +0.41 | dmin 2.80 | incl 12.7 | cierre max 0.33 | a_pinza +0.72 | incl fin 5.6 | camino 37.9/3.1
+[D] -1.5..3 levantados: n 34 | cerro 34 | paso 45 | ey +0.03 | ex -0.33 | ez +0.06 | dmin 0.74 | incl 6.8 | cierre max 1.00 | a_pinza +0.83 | incl fin 5.8 | camino 46.2/2.2
+[D] -1.5..3 NO levantados: n 20 | cerro 0 | paso 19 | ey +1.38 | ex +0.40 | ez +0.40 | dmin 2.07 | incl 11.5 | cierre max 0.33 | a_pinza +0.62 | incl fin 4.0 | camino 40.9/4.4
+[D] dy>3 levantados: n 10 | cerro 10 | paso 82 | ey +0.09 | ex -0.14 | ez +0.36 | dmin 0.82 | incl 5.7 | cierre max 1.00 | a_pinza +0.77 | incl fin 9.1 | camino 50.1/2.4
+[D] dy>3 NO levantados: n 17 | cerro 0 | paso 43 | ey +2.30 | ex +1.09 | ez +0.86 | dmin 3.00 | incl 9.4 | cierre max 0.33 | a_pinza +0.49 | incl fin 5.1 | camino 40.0/4.7
+[D] MOVIMIENTO TARDIO (desde el paso 120), grados recorridos: j1 | j2 | j3 | j4 | j5 | j6
+[D] dy<-1.5 levantados: n 4 | 0.2 | 0.5 | 3.1 | 1.3 | 3.3 | 0.4
+[D] dy<-1.5 NO levantados: n 41 | 2.3 | 1.4 | 3.4 | 3.6 | 5.3 | 2.2
+[D] -1.5..3 levantados: n 34 | 0.1 | 0.5 | 3.1 | 0.7 | 3.0 | 0.3
+[D] -1.5..3 NO levantados: n 20 | 2.2 | 1.6 | 5.8 | 6.3 | 10.2 | 3.8
+[D] dy>3 levantados: n 10 | 0.2 | 0.8 | 3.0 | 1.7 | 3.8 | 0.4
+[D] dy>3 NO levantados: n 17 | 2.4 | 1.7 | 5.4 | 5.6 | 9.4 | 3.8
+[D] fallos con dy>3 (primeros 14): dy | paso mayor acercamiento | ey | ex | ez | dist min | cierre max | a_pinza | incl final | camino pinza desde paso 120 (cm)
+[D]   +4.5 | 70 | +2.15 | +1.29 | +1.51 | 2.93 | 0.33 | +0.38 | 3.8 | 5.0
+[D]   +5.0 | 22 | +1.58 | +2.67 | -0.03 | 3.10 | 0.33 | +0.20 | 6.1 | 4.9
+[D]   +3.9 | 44 | +1.85 | -0.91 | -0.08 | 2.07 | 0.33 | +0.40 | 5.3 | 2.6
+[D]   +3.2 | 33 | +2.13 | +0.82 | +1.08 | 2.52 | 0.33 | +0.21 | 3.9 | 5.7
+[D]   +5.0 | 29 | +2.94 | +1.94 | -0.34 | 3.54 | 0.33 | +0.24 | 5.6 | 5.3
+[D]   +4.2 | 85 | +2.30 | +0.76 | +1.63 | 2.92 | 0.33 | +0.36 | 5.6 | 3.4
+[D]   +4.9 | 83 | +3.23 | +1.14 | +0.96 | 3.56 | 0.33 | +0.42 | 5.3 | 5.0
+[D]   +3.8 | 25 | +0.60 | +2.09 | +1.45 | 2.61 | 0.33 | +0.24 | 4.5 | 4.8
+[D]   +4.5 | 77 | +2.78 | +1.03 | +1.44 | 3.29 | 0.33 | +0.52 | 5.5 | 3.6
+[D]   +4.7 | 16 | +2.96 | +1.86 | +0.71 | 3.57 | 0.33 | +0.96 | 3.4 | 6.8
+[D]   +4.3 | 16 | +3.05 | +0.73 | +1.01 | 3.30 | 0.33 | +1.23 | 4.1 | 5.0
+[D]   +4.8 | 35 | +2.26 | -1.92 | +0.46 | 3.00 | 0.33 | +0.19 | 4.2 | 3.7
+[D]   +4.9 | 16 | +2.64 | +1.77 | +0.46 | 3.22 | 0.33 | +0.94 | 5.8 | 5.5
+[D]   +4.6 | 16 | +3.40 | +1.49 | +0.52 | 3.75 | 0.33 | +0.95 | 3.4 | 6.4
+[D] === fin ===
+[INFO]: SimulationContext cleared
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_48/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_49/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_50/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_51/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_52/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_53/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_54/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_55/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_56/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_57/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_58/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_59/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_60/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_61/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_62/Robot/gripper/root_joint'
+2026-12-02T16:27:33Z [10,525ms] [Warning] [omni.physx.tensors.plugin] Failed to find articulation at '/World/envs/env_63/Robot/gripper/root_joint'
+[INFO] Using Python: "/home/alejandr05/IsaacLab/_isaac_sim/python.sh"

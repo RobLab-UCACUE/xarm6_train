@@ -1,0 +1,218 @@
+[WARNING] _isaac_sim is present but _isaac_sim/setup_conda_env.sh is missing; Isaac Sim env vars not exported.
+[WARNING] Re-extract the Isaac Sim binary zip if you intend to use the bundled binary.
+The '--headless' CLI argument is deprecated. Omit '--viz' for default headless. If config visualizers are enabled and you want to force headless, use '--viz none'.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1796317823.432808  403450 descriptor_database.cc:633] File already exists in database: grpc/health/v1/health.proto
+W0000 00:00:1796317823.433032  403450 message.cc:301] Protobuf GeneratedMessageFactory: File is already registered: grpc/health/v1/health.proto
+[ISAACLAB] AppLauncher initialization complete
+[xarm6_tasks] registrados Xarm6-Prueba-Mecanismo-v0, Xarm6-Lift-Cubo-v0 y Xarm6-Pinza3-Tomate-v0
+[INFO]: Parsing configuration from: xarm6_tasks.lift_pinza3_cfg:Pinza3TomateEnvCfg
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : None
+	Physics step-size     : 0.01
+	Rendering step-size   : 0.02
+	Environment step-size : 0.02
+[INFO]: Registered backend 'physx' for factory Articulation.
+[INFO]: Registered backend 'physx' for factory RigidObject.
+[INFO]: Registered backend 'physx' for factory FrameView.
+[INFO]: Registered backend 'physx' for factory FrameTransformer.
+[INFO]: Physics scene prim path: /physicsScene
+Loading user config located at: '/home/alejandr05/isaac-sim/kit/data/Kit/IsaacLab/3.0/user.config.json'
+2026-12-03T17:10:23Z [0ms] [Warning] [omni.ext.plugin] [ext: isaaclab_visualizers] Extensions config 'extension.toml' doesn't exist '/home/alejandr05/IsaacLab/source/isaaclab_visualizers' or '/home/alejandr05/IsaacLab/source/isaaclab_visualizers/config'
+2026-12-03T17:10:23Z [586ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-12-03T17:10:24Z [1,730ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+2026-12-03T17:10:24Z [1,731ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+2026-12-03T17:10:27Z [4,714ms] [Warning] [isaaclab.envs.manager_based_env] Seed not set for the environment. The environment creation may not be deterministic.
+2026-12-03T17:10:27Z [4,743ms] [Warning] [isaaclab_physx.physics.physx_manager] TGS solver with enable_external_forces_every_iteration=False may cause noisy velocities.
+2026-12-03T17:10:31Z [7,924ms] [Warning] [usdrt.population.plugin] Last global time was not created. Did you call setEnableUsdNoticeHandling?
+[INFO]: Time taken for scene creation Last: 1.988372 s, Mean: 1.988372 s, Std: 0.000000 s, N: 1
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 64
+	Environment spacing   : 2.5
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Simulation parameters for joints in /World/envs/env_.*/Robot:
++------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                Simulation Joint Information (Prim path: /World/envs/env_.*/Robot)                                                |
++-------+-------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+| Index | Name        | Stiffness | Damping | Armature | Static Friction | Dynamic Friction | Viscous Friction | Position Limits | Velocity Limits | Effort Limits |
++-------+-------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+|   0   | joint1      |  4.2e+03  |  1.680  |  0.000   |      0.000      |      0.000       |      0.000       | [-6.283, 6.283] |      3.140      |    5.0e+03    |
+|   1   | joint2      |  6.6e+03  |  2.620  |  0.000   |      0.000      |      0.000       |      0.000       | [-2.059, 2.094] |      3.140      |    5.0e+03    |
+|   2   | joint3      |  5.5e+03  |  2.184  |  0.000   |      0.000      |      0.000       |      0.000       | [-3.927, 0.192] |      3.140      |    3.2e+03    |
+|   3   | joint4      |  1.6e+04  |  6.487  |  0.000   |      0.000      |      0.000       |      0.000       | [-6.283, 6.283] |      3.140      |    3.2e+03    |
+|   4   | joint5      |  559.410  |  0.224  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.693, 3.142] |      3.140      |    3.2e+03    |
+|   5   | joint6      |  119.070  |  0.048  |  0.000   |      0.000      |      0.000       |      0.000       | [-6.283, 6.283] |      3.140      |    2.0e+03    |
+|   6   | placa_joint |  700.000  |  20.000 |  0.000   |      0.000      |      0.000       |      0.000       | [-0.025, 0.020] |     3.4e+38     |     30.000    |
+|   7   | dedo1_joint |   5.000   |  0.100  |  0.000   |      0.000      |      0.000       |      0.000       | [-0.456, 0.570] |     5.9e+36     |     0.250     |
+|   8   | dedo2_joint |   5.000   |  0.100  |  0.000   |      0.000      |      0.000       |      0.000       | [-0.456, 0.570] |     5.9e+36     |     0.250     |
+|   9   | dedo3_joint |   5.000   |  0.100  |  0.000   |      0.000      |      0.000       |      0.000       | [-0.456, 0.570] |     5.9e+36     |     0.250     |
++-------+-------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+[INFO]: Offsets application needed from '/World/envs/env_.*/Robot/world' to the following target frames: ['end_effector']
+[INFO]: Time taken for simulation start Last: 1.419655 s, Mean: 1.419655 s, Std: 0.000000 s, N: 1
+[INFO] Command Manager:  <CommandManager> contains 1 active terms.
++------------------------------------------+
+|           Active Command Terms           |
++-------+-------------+--------------------+
+| Index | Name        |        Type        |
++-------+-------------+--------------------+
+|   0   | object_pose | UniformPoseCommand |
++-------+-------------+--------------------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++---------------------------------------+
+|  Active Event Terms in Mode: 'reset'  |
++--------+------------------------------+
+| Index  | Name                         |
++--------+------------------------------+
+|   0    | reset_all                    |
+|   1    | reset_object_position        |
+|   2    | empezar_en_previo            |
+|   3    | empezar_en_agarre_abierta    |
+|   4    | empezar_en_agarre            |
++--------+------------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++---------------------+
+| Active Recorder Terms |
++-----------+---------+
+|   Index   | Name    |
++-----------+---------+
++-----------+---------+
+
+[INFO]: Resolved joint names for the action term RelativeJointPositionAction: ['joint1', 'joint2', 'joint3', 'joint4', 'joint5', 'joint6'] [[0, 1, 2, 3, 4, 5]]
+[INFO] Action Manager:  <ActionManager> contains 2 active terms.
++------------------------------------+
+|   Active Action Terms (shape: 7)   |
++-------+----------------+-----------+
+| Index | Name           | Dimension |
++-------+----------------+-----------+
+|   0   | arm_action     |         6 |
+|   1   | gripper_action |         1 |
++-------+----------------+-----------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (40,)) |
++----------+-------------------------------------+----------+
+|  Index   | Name                                |  Shape   |
++----------+-------------------------------------+----------+
+|    0     | joint_pos                           |  (10,)   |
+|    1     | joint_vel                           |  (10,)   |
+|    2     | object_position                     |   (3,)   |
+|    3     | target_object_position              |   (7,)   |
+|    4     | actions                             |   (7,)   |
+|    5     | objeto_menos_punta                  |   (3,)   |
++----------+-------------------------------------+----------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 3 active terms.
++------------------------------------+
+|      Active Termination Terms      |
++-------+-----------------+----------+
+| Index | Name            | Time Out |
++-------+-----------------+----------+
+|   0   | time_out        |   True   |
+|   1   | object_dropping |  False   |
+|   2   | joint4_giro     |  False   |
++-------+-----------------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 20 active terms.
++----------------------------------------------------+
+|                Active Reward Terms                 |
++-------+-----------------------------------+--------+
+| Index | Name                              | Weight |
++-------+-----------------------------------+--------+
+|   0   | reaching_object                   |    4.0 |
+|   1   | lifting_object                    |   15.0 |
+|   2   | object_goal_tracking              |    0.0 |
+|   3   | object_goal_tracking_fine_grained |    0.0 |
+|   4   | action_rate                       | -0.005 |
+|   5   | joint_vel                         | -0.001 |
+|   6   | agarre_tomate                     |    3.0 |
+|   7   | pinza_vertical                    |    4.0 |
+|   8   | tomate_rueda                      |   -0.5 |
+|   9   | terminacion                       |  -10.0 |
+|   10  | cierre_lejos                      |   -1.0 |
+|   11  | altura_en_pinza                   |    8.0 |
+|   12  | pre_agarre                        |    4.0 |
+|   13  | muneca_camino                     |   -6.0 |
+|   14  | muneca_golpe                      |  -60.0 |
+|   15  | muneca_carga                      |   -2.0 |
+|   16  | muneca_ascenso                    |  -25.0 |
+|   17  | muneca_joint5                     |    0.0 |
+|   18  | aumento_incl                      |   -5.0 |
+|   19  | descenso_sujeto                   |    0.0 |
++-------+-----------------------------------+--------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 4 active terms.
++--------------------------+
+| Active Curriculum Terms  |
++--------+-----------------+
+| Index  | Name            |
++--------+-----------------+
+|   0    | muneca_rampa    |
+|   1    | golpe_rampa     |
+|   2    | carga_rampa     |
+|   3    | ascenso_rampa   |
++--------+-----------------+
+
+[INFO]: Completed setting up the environment...
+[D] === 2026-12-03_11-52-21/model_8400.pt | vivos 128/128 ===
+[D] MAYOR ACERCAMIENTO: n | cerro | paso | ey | ex | ez (cm, tomate-pinza) | dist min | incl | cierre max | a_pinza | incl final | camino pinza total / desde paso 120 (cm)
+[D] dy<-1.5 levantados: n 15 | cerro 15 | paso 150 | ey -0.29 | ex -0.29 | ez +1.32 | dmin 1.49 | incl 4.0 | cierre max 1.00 | a_pinza +1.17 | incl fin 3.2 | camino 55.8/4.6
+[D] dy<-1.5 NO levantados: n 31 | cerro 0 | paso 28 | ey -2.77 | ex +0.78 | ez +0.24 | dmin 3.08 | incl 9.9 | cierre max 0.33 | a_pinza +0.83 | incl fin 8.3 | camino 39.0/4.5
+[D] -1.5..3 levantados: n 49 | cerro 49 | paso 106 | ey +0.07 | ex -0.31 | ez +0.45 | dmin 0.86 | incl 6.3 | cierre max 1.00 | a_pinza +1.16 | incl fin 4.6 | camino 52.7/3.4
+[D] -1.5..3 NO levantados: n 6 | cerro 0 | paso 20 | ey +1.70 | ex +0.63 | ez +1.29 | dmin 2.47 | incl 8.1 | cierre max 0.33 | a_pinza +0.86 | incl fin 11.4 | camino 53.6/12.2
+[D] dy>3 levantados: n 12 | cerro 12 | paso 144 | ey +0.08 | ex -0.30 | ez +1.03 | dmin 1.43 | incl 6.5 | cierre max 1.00 | a_pinza +1.58 | incl fin 6.4 | camino 55.5/5.7
+[D] dy>3 NO levantados: n 15 | cerro 0 | paso 23 | ey +1.26 | ex +1.33 | ez +1.09 | dmin 2.52 | incl 10.5 | cierre max 0.33 | a_pinza +0.46 | incl fin 12.4 | camino 45.3/8.7
+[D] MOVIMIENTO TARDIO (desde el paso 120), grados recorridos: j1 | j2 | j3 | j4 | j5 | j6
+[D] dy<-1.5 levantados: n 15 | 1.5 | 2.3 | 8.0 | 2.1 | 4.8 | 1.7
+[D] dy<-1.5 NO levantados: n 31 | 2.6 | 1.8 | 8.9 | 4.5 | 14.8 | 4.9
+[D] -1.5..3 levantados: n 49 | 1.5 | 1.3 | 5.4 | 2.1 | 2.6 | 0.8
+[D] -1.5..3 NO levantados: n 6 | 3.2 | 6.2 | 29.4 | 8.8 | 44.2 | 12.8
+[D] dy>3 levantados: n 12 | 1.6 | 3.0 | 9.9 | 2.6 | 7.2 | 2.0
+[D] dy>3 NO levantados: n 15 | 3.0 | 3.9 | 18.8 | 9.2 | 32.2 | 11.1
+[D] fallos con dy>3 (primeros 14): dy | paso mayor acercamiento | ey | ex | ez | dist min | cierre max | a_pinza | incl final | camino pinza desde paso 120 (cm)
+[D]   +5.0 | 23 | +1.41 | +1.37 | -0.54 | 2.04 | 0.33 | +0.18 | 15.5 | 12.7
+[D]   +5.0 | 15 | +1.68 | +2.76 | +2.13 | 3.87 | 0.33 | +1.11 | 17.6 | 5.5
+[D]   +3.5 | 41 | +0.81 | -1.50 | +1.01 | 1.98 | 0.33 | +0.46 | 7.7 | 3.1
+[D]   +4.2 | 30 | +1.53 | +0.14 | +0.22 | 1.56 | 0.33 | +0.13 | 10.0 | 5.8
+[D]   +4.9 | 27 | +1.47 | +0.67 | +0.05 | 1.62 | 0.33 | +0.22 | 8.5 | 13.3
+[D]   +3.8 | 15 | +1.90 | +1.77 | +2.24 | 3.43 | 0.33 | +0.81 | 18.2 | 12.7
+[D]   +4.5 | 29 | +1.95 | +0.48 | +0.25 | 2.02 | 0.33 | +0.13 | 8.6 | 9.4
+[D]   +4.7 | 15 | +1.77 | +3.04 | +2.47 | 4.30 | 0.33 | +1.26 | 12.6 | 6.6
+[D]   +4.3 | 16 | +0.85 | +2.12 | +2.48 | 3.37 | 0.33 | +0.10 | 11.9 | 8.2
+[D]   +4.1 | 24 | +0.74 | +0.90 | +0.38 | 1.23 | 0.33 | +0.25 | 12.3 | 2.7
+[D]   +4.9 | 15 | +1.97 | +2.66 | +2.34 | 4.05 | 0.33 | +1.16 | 15.2 | 11.0
+[D]   +4.6 | 20 | -0.65 | +2.59 | +1.57 | 3.10 | 0.33 | +0.54 | 9.3 | 12.7
+[D]   +4.2 | 22 | +1.10 | +1.52 | +0.62 | 1.98 | 0.33 | +0.12 | 15.0 | 16.3
+[D]   +4.4 | 23 | +0.52 | +0.92 | +0.56 | 1.19 | 0.33 | +0.21 | 12.8 | 2.2
+[D] === 2026-12-03_11-52-21/model_8584.pt | vivos 126/128 ===
+[D] MAYOR ACERCAMIENTO: n | cerro | paso | ey | ex | ez (cm, tomate-pinza) | dist min | incl | cierre max | a_pinza | incl final | camino pinza total / desde paso 120 (cm)
+[D] dy<-1.5 levantados: n 23 | cerro 23 | paso 88 | ey -0.69 | ex -0.05 | ez +0.92 | dmin 1.41 | incl 6.9 | cierre max 1.00 | a_pinza +1.00 | incl fin 4.8 | camino 58.2/7.9
+[D] dy<-1.5 NO levantados: n 22 | cerro 1 | paso 53 | ey -2.45 | ex +0.76 | ez +0.47 | dmin 3.16 | incl 6.9 | cierre max 0.36 | a_pinza +0.61 | incl fin 6.9 | camino 40.2/3.2
+[D] -1.5..3 levantados: n 50 | cerro 50 | paso 53 | ey +0.03 | ex -0.24 | ez +0.51 | dmin 0.93 | incl 7.5 | cierre max 1.00 | a_pinza +1.08 | incl fin 6.7 | camino 54.3/4.2
+[D] -1.5..3 NO levantados: n 4 | cerro 0 | paso 17 | ey +0.82 | ex +0.87 | ez +0.71 | dmin 2.22 | incl 11.4 | cierre max 0.33 | a_pinza +0.84 | incl fin 14.5 | camino 60.4/12.3
+[D] dy>3 levantados: n 19 | cerro 19 | paso 93 | ey +0.22 | ex -0.23 | ez +1.07 | dmin 1.38 | incl 4.0 | cierre max 1.00 | a_pinza +1.06 | incl fin 4.3 | camino 55.4/5.7
+[D] dy>3 NO levantados: n 8 | cerro 0 | paso 39 | ey +0.64 | ex +1.39 | ez +1.33 | dmin 2.33 | incl 9.0 | cierre max 0.33 | a_pinza +0.26 | incl fin 16.1 | camino 49.1/9.7
+[D] MOVIMIENTO TARDIO (desde el paso 120), grados recorridos: j1 | j2 | j3 | j4 | j5 | j6
+[D] dy<-1.5 levantados: n 23 | 1.6 | 3.5 | 12.4 | 2.4 | 9.6 | 3.5
+[D] dy<-1.5 NO levantados: n 22 | 2.1 | 1.3 | 5.8 | 2.7 | 10.0 | 2.3
+[D] -1.5..3 levantados: n 50 | 1.4 | 2.3 | 6.7 | 1.6 | 1.6 | 0.6
+[D] -1.5..3 NO levantados: n 4 | 2.9 | 6.1 | 21.9 | 10.2 | 33.6 | 9.6
+[D] dy>3 levantados: n 19 | 1.5 | 3.7 | 11.2 | 2.2 | 9.2 | 2.4
+[D] dy>3 NO levantados: n 8 | 3.7 | 4.8 | 21.8 | 11.7 | 35.4 | 11.4
+[D] fallos con dy>3 (primeros 14): dy | paso mayor acercamiento | ey | ex | ez | dist min | cierre max | a_pinza | incl final | camino pinza desde paso 120 (cm)
+[D]   +5.0 | 24 | +0.72 | +1.44 | +0.95 | 1.87 | 0.33 | +0.22 | 13.3 | 9.0
+[D]   +5.0 | 24 | +0.86 | +1.66 | +0.95 | 2.10 | 0.33 | +0.14 | 15.0 | 15.8
+[D]   +3.8 | 25 | -1.20 | +1.94 | +1.62 | 2.80 | 0.33 | +0.24 | 8.4 | 3.2
+[D]   +4.7 | 16 | +1.96 | +1.00 | +2.13 | 3.06 | 0.33 | +0.65 | 21.2 | 7.3
+[D]   +4.8 | 26 | +2.13 | +0.47 | +0.76 | 2.31 | 0.33 | +0.15 | 29.4 | 8.2
+[D]   +3.5 | 149 | -0.03 | +1.18 | +2.05 | 2.36 | 0.33 | +0.20 | 13.2 | 8.4
+[D]   +4.9 | 25 | +0.44 | +1.60 | +0.96 | 1.91 | 0.33 | +0.24 | 16.4 | 13.3
+[D]   +4.6 | 25 | +0.23 | +1.82 | +1.25 | 2.22 | 0.33 | +0.22 | 11.5 | 12.0
+[D] === fin ===
+[INFO]: SimulationContext cleared
+[INFO] Using Python: "/home/alejandr05/IsaacLab/_isaac_sim/python.sh"

@@ -1,0 +1,19 @@
+[A] === 2026-12-02_09-02-32/model_7750.pt | vivos 126/128 | levantados 11 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=11 | altura final (cm) 5.7 (5.2..7.9) | altura maxima (cm) 9.1 (8.1..12.0) | corr(altura final, cambio de incl) +0.88 | cambio de incl: mitad que sube mas +4.2 / mitad que sube menos +1.6
+[A] todos | cierra sin levantar | n=32 | altura final (cm) 4.6 (4.2..4.9) | altura maxima (cm) 8.2 (6.8..10.7) | con maximo > 5 cm en algun paso 0.97
+[A] central | levantado | n=7 | altura final (cm) 5.4 (5.2..8.1) | altura maxima (cm) 10.2 (8.4..13.4) | corr(altura final, cambio de incl) +0.99 | 
+[A] central | cierra sin levantar | n=25 | altura final (cm) 4.6 (4.1..4.9) | altura maxima (cm) 8.3 (6.8..10.6) | con maximo > 5 cm en algun paso 0.96
+[A] === 2026-12-02_09-02-32/model_7850.pt | vivos 128/128 | levantados 3 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=3: muy pocos, no se calcula
+[A] todos | cierra sin levantar | n=53 | altura final (cm) 4.3 (3.5..4.7) | altura maxima (cm) 7.9 (6.9..10.7) | con maximo > 5 cm en algun paso 1.00
+[A] central | levantado | n=0: muy pocos, no se calcula
+[A] central | cierra sin levantar | n=40 | altura final (cm) 4.3 (3.5..4.8) | altura maxima (cm) 8.0 (7.0..10.9) | con maximo > 5 cm en algun paso 1.00
+[A] === 2026-12-02_09-02-32/model_7950.pt | vivos 127/128 | levantados 13 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=13 | altura final (cm) 5.4 (5.1..6.7) | altura maxima (cm) 8.8 (8.0..11.5) | corr(altura final, cambio de incl) +0.05 | cambio de incl: mitad que sube mas +5.6 / mitad que sube menos +1.5
+[A] todos | cierra sin levantar | n=42 | altura final (cm) 4.4 (3.9..4.9) | altura maxima (cm) 8.4 (7.3..11.1) | con maximo > 5 cm en algun paso 0.98
+[A] central | levantado | n=9 | altura final (cm) 5.4 (5.2..5.6) | altura maxima (cm) 8.8 (8.3..12.0) | corr(altura final, cambio de incl) +0.58 | 
+[A] central | cierra sin levantar | n=26 | altura final (cm) 4.4 (3.9..4.9) | altura maxima (cm) 8.4 (7.1..11.4) | con maximo > 5 cm en algun paso 0.96
+[A] === fin ===

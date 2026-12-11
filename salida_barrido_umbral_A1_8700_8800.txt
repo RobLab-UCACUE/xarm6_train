@@ -1,0 +1,23 @@
+=== barrido 2026-12-04_11:00:27 umbral original 8.0 ===
+OK: auto_incl_max_deg = 0.0
+[U=0] === 2026-12-04_09-21-42/model_8700.pt | vivos 128/128 | sujetan alguna vez 95 | incl en grados desde la vertical ===
+[U=0] todos | sujetan alguna vez | n=95 | incl 10 pasos antes del cierre 4.9 (2.5..14.0) | incl al cierre 9.5 (1.7..12.0) | incl al final 3.9 (1.2..8.9) | al cierre > 10 grados 0.44 | al cierre > 15 grados 0.00
+[U=0] todos | levantados | n=94 | incl 10 pasos antes del cierre 4.9 (2.5..14.0) | incl al cierre 9.5 (1.7..12.0) | incl al final 3.8 (1.2..9.0) | al cierre > 10 grados 0.44 | al cierre > 15 grados 0.00
+[U=0] todos | cierran sin levantar | n=1: muy pocos, no se calcula
+[U=0] === 2026-12-04_09-21-42/model_8800.pt | vivos 127/128 | sujetan alguna vez 95 | incl en grados desde la vertical ===
+[U=0] todos | sujetan alguna vez | n=95 | incl 10 pasos antes del cierre 4.8 (2.5..13.3) | incl al cierre 9.4 (2.1..11.5) | incl al final 2.9 (1.0..7.7) | al cierre > 10 grados 0.44 | al cierre > 15 grados 0.00
+[U=0] todos | levantados | n=91 | incl 10 pasos antes del cierre 4.8 (2.5..13.2) | incl al cierre 8.3 (2.0..11.4) | incl al final 2.7 (1.0..7.1) | al cierre > 10 grados 0.43 | al cierre > 15 grados 0.00
+[U=0] todos | cierran sin levantar | n=4: muy pocos, no se calcula
+[U=0] === fin ===
+OK: auto_incl_max_deg = 8.0
+[U=8] === 2026-12-04_09-21-42/model_8700.pt | vivos 124/128 | sujetan alguna vez 81 | incl en grados desde la vertical ===
+[U=8] todos | sujetan alguna vez | n=81 | incl 10 pasos antes del cierre 11.6 (4.8..14.0) | incl al cierre 3.3 (1.0..5.6) | incl al final 4.1 (1.2..7.6) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[U=8] todos | levantados | n=80 | incl 10 pasos antes del cierre 11.6 (4.8..14.0) | incl al cierre 3.3 (1.0..5.6) | incl al final 4.1 (1.2..7.5) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[U=8] todos | cierran sin levantar | n=1: muy pocos, no se calcula
+[U=8] === 2026-12-04_09-21-42/model_8800.pt | vivos 127/128 | sujetan alguna vez 87 | incl en grados desde la vertical ===
+[U=8] todos | sujetan alguna vez | n=87 | incl 10 pasos antes del cierre 11.0 (4.1..13.3) | incl al cierre 3.2 (1.2..5.7) | incl al final 3.0 (1.2..5.8) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[U=8] todos | levantados | n=86 | incl 10 pasos antes del cierre 11.0 (4.0..13.3) | incl al cierre 3.2 (1.2..5.6) | incl al final 2.9 (1.2..5.7) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[U=8] todos | cierran sin levantar | n=1: muy pocos, no se calcula
+[U=8] === fin ===
+=== fin barrido ===
+umbral restaurado a 8.0
