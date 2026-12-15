@@ -56,6 +56,12 @@ _a = _os.environ.get('XARM_ANILLO')
 ANILLO_TOMATE = tuple(float(v) for v in _a.split(',')) if _a else None  # 11-dic: 'r_min,r_max,ang_min,ang_max' (m, m, grados, grados); None = rectangulo de pose_range
 INVERSO_PROB = float(_os.environ.get('XARM_INVERSO_PROB', '0'))  # 11-dic: fraccion de episodios que empiezan sobre el tomate; 0 = apagado
 
+ALTURAS = _os.environ.get('XARM_ALTURAS', '0') == '1'  # 15-dic alturas: 1 = mesa plana + banda alta, el tomate se apoya en la banda o en la mesa segun donde caiga
+MARGEN_BANDA = 0.06  # 15-dic alturas: m; PROVISIONAL (radio del tomate 0,035 + 2,5 cm de holgura para los dedos junto a la pared de la banda)
+if ALTURAS and ANILLO_TOMATE is None:
+    raise RuntimeError('XARM_ALTURAS=1 necesita XARM_ANILLO (el sector de anillo es lo que coloca el tomate)')
+_PARAMS_ALTURAS = dict(banda_x=BANDA_X, banda_y=BANDA_Y, z_banda=BANDA_Z + R_TOMATE, z_mesa=R_TOMATE, margen=MARGEN_BANDA) if ALTURAS else {}
+
 # --- Efector: altura de la punta en el marco de pinza3/base_link (PROVISIONAL; medir)
 OFFSET_EFECTOR = 0.214
 
@@ -137,7 +143,7 @@ class Pinza3TomateEnvCfg(LiftEnvCfg):
             ("PlataformaB", (BANDA_X[0], PLATAFORMA_X[1]), (PLATAFORMA_Y[0], BANDA_Y[0])),
             ("PlataformaC", (BANDA_X[0], PLATAFORMA_X[1]), (BANDA_Y[1], PLATAFORMA_Y[1])),
         )
-        for nom, (x0, x1), (y0, y1) in trozos:
+        for nom, (x0, x1), (y0, y1) in (() if ALTURAS else trozos):  # 15-dic alturas: sin plataformas
             setattr(self.scene, nom.lower(), _caja(nom, (x1 - x0, y1 - y0, BANDA_Z), (0.5 * (x0 + x1), 0.5 * (y0 + y1), BANDA_Z / 2), (0.60, 0.43, 0.30)))
         for i, cy in enumerate(BANDEJA_Y):
             setattr(self.scene, f"bandeja{i}_fondo", _caja(f"Bandeja{i}_fondo", (0.25, 0.25, BANDEJA_FONDO), (BANDEJA_X, cy, BANDEJA_FONDO / 2), GRIS))
@@ -195,6 +201,9 @@ class Pinza3TomateEnvCfg(LiftEnvCfg):
         self.rewards.object_goal_tracking.params["minimal_height"] = ALTURA_LEVANTADO
         self.rewards.object_goal_tracking_fine_grained.params["minimal_height"] = ALTURA_LEVANTADO
         self.terminations.object_dropping.params["minimum_height"] = ALTURA_CAIDA
+        if ALTURAS:  # 15-dic alturas: caida relativa al reposo de cada tomate (sobre la mesa, el umbral absoluto 0,06 m terminaria el episodio en el paso 0)
+            from xarm6_tasks.recompensas_pinza3 import tomate_cayo
+            self.terminations.object_dropping = DoneTerm(func=tomate_cayo, params={"minimum_height": ALTURA_CAIDA, "caida_rel": Z_TOMATE_REPOSO - ALTURA_CAIDA})
 
         # Recompensas (v2.1): la senal de acercamiento era muy debil (peso 1) y no habia premio por agarrar.
         self.rewards.reaching_object.weight = 4.0  # antes 1.0
@@ -237,7 +246,7 @@ class Pinza3TomateEnvCfg(LiftEnvCfg):
         self.events.empezar_en_agarre_abierta = EventTerm(func=empezar_en_previo, mode="reset", params={"prob": 0.0, "q": Q_AGARRE_ABIERTA_T0})  # 19-nov: L5 quitada (antes 0.5)  # L5 19-nov: curriculo inverso
         self.events.empezar_en_agarre = EventTerm(func=empezar_en_previo, mode="reset", params={"prob": 0.0, "q": Q_AGARRE_T0, "cerrar": True})
         if ANILLO_TOMATE is not None:  # 11-dic: tomate en sector de anillo; va DESPUES de reset_object_position
-            self.events.reset_tomate_anillo = EventTerm(func=reset_tomate_anillo, mode='reset', params={'r_min': ANILLO_TOMATE[0], 'r_max': ANILLO_TOMATE[1], 'ang_deg': (ANILLO_TOMATE[2], ANILLO_TOMATE[3])})
+            self.events.reset_tomate_anillo = EventTerm(func=reset_tomate_anillo, mode='reset', params={'r_min': ANILLO_TOMATE[0], 'r_max': ANILLO_TOMATE[1], 'ang_deg': (ANILLO_TOMATE[2], ANILLO_TOMATE[3]), **_PARAMS_ALTURAS})
         if INVERSO_PROB > 0:  # 11-dic: curriculo inverso por posicion (arranca sobre el tomate); va DESPUES del anillo
             self.events.empezar_sobre_tomate = EventTerm(func=empezar_sobre_tomate, mode='reset', params={'prob': INVERSO_PROB, 'tabla': '~/xarm6_lab/xarm6_tasks/tabla_previo_pinza3.json'})
         self.rewards.action_rate.weight = -5e-3  # EMA: vuelve a -5e-3

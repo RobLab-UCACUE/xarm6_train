@@ -38,19 +38,45 @@ def muestrear_anillo(n: int, r_min: float, r_max: float, ang_deg, device):
     return r * torch.cos(a), r * torch.sin(a)
 
 
-def reset_tomate_anillo(env, env_ids: torch.Tensor, r_min: float, r_max: float, ang_deg, asset_cfg: SceneEntityCfg = SceneEntityCfg("object")):
+def reset_tomate_anillo(env, env_ids: torch.Tensor, r_min: float, r_max: float, ang_deg, asset_cfg: SceneEntityCfg = SceneEntityCfg("object"),
+                       banda_x=None, banda_y=None, z_banda=None, z_mesa=None, margen: float = 0.06):
     """11-dic: coloca el tomate en un sector de anillo (radio y angulo respecto a la base) en vez del rectangulo de pose_range.
-    Conserva la altura por defecto (sobre la banda) y suma el origen del entorno. Debe ir DESPUES de reset_object_position
-    (que deja velocidad por defecto); aqui solo se sobrescribe la pose."""
+    Debe ir DESPUES de reset_object_position (que deja velocidad por defecto); aqui solo se sobrescribe la pose.
+    Sin banda_x (por defecto): conserva la altura por defecto (sobre la banda) y suma el origen del entorno, como siempre.
+    15-dic alturas (XARM_ALTURAS=1, con banda_x/banda_y/z_banda/z_mesa): el tomate se apoya en la banda si su centro cae dentro de la banda
+    recortada en `margen`, y en la mesa si cae fuera de la banda ensanchada en `margen`; la franja intermedia se vuelve a sortear.
+    Guarda en env._z0_tomate la z de reposo (centro, apoyado) de cada entorno y en env._z_banda_ref la de la banda."""
     asset = env.scene[asset_cfg.name]
     if env_ids is None:
         env_ids = torch.arange(env.num_envs, device=env.device)
     pose = asset.data.default_root_pose.torch[env_ids].clone()
     x, y = muestrear_anillo(len(env_ids), r_min, r_max, ang_deg, pose.device)
     org = env.scene.env_origins[env_ids]
+    if banda_x is None:
+        pose[:, 2] = pose[:, 2] + org[:, 2]
+    else:
+        def clasifica(xx, yy):
+            dentro = (xx > banda_x[0] + margen) & (xx < banda_x[1] - margen) & (yy > banda_y[0] + margen) & (yy < banda_y[1] - margen)
+            fuera = (xx < banda_x[0] - margen) | (xx > banda_x[1] + margen) | (yy < banda_y[0] - margen) | (yy > banda_y[1] + margen)
+            return dentro, fuera
+
+        dentro, fuera = clasifica(x, y)
+        for _ in range(50):
+            mal = ~(dentro | fuera)
+            if not bool(mal.any()):
+                break
+            xn, yn = muestrear_anillo(int(mal.sum()), r_min, r_max, ang_deg, pose.device)
+            x[mal] = xn
+            y[mal] = yn
+            dentro, fuera = clasifica(x, y)
+        z_rep = torch.where(dentro, torch.full_like(x, z_banda), torch.full_like(x, z_mesa))  # lo que quedara en la franja tras 50 intentos cuenta como mesa
+        pose[:, 2] = z_rep + 0.002 + org[:, 2]  # nace 2 mm sobre su apoyo, como el tomate sobre la banda
+        if not hasattr(env, "_z0_tomate"):
+            env._z0_tomate = torch.full((env.num_envs,), float(z_banda), device=env.device)
+        env._z0_tomate[env_ids] = z_rep
+        env._z_banda_ref = float(z_banda)
     pose[:, 0] = org[:, 0] + x
     pose[:, 1] = org[:, 1] + y
-    pose[:, 2] = pose[:, 2] + org[:, 2]
     if not hasattr(env, "_tomate_xy"):
         env._tomate_xy = torch.zeros(env.num_envs, 2, device=env.device)
     env._tomate_xy[env_ids, 0] = x

@@ -1,0 +1,82 @@
+=== evaluacion alturas_cero_disparos_13292 (2026-12-15_10-05-54/model_13292.pt) semillas 3000 y 3001 2026-12-15_12:13:43 ===
+umbral de cierre en el cfg: auto_incl_max_deg=8.0
+[K] termino aumento_incl: peso -5.0 | params {'eje_local': (0.0, 0.0, 1.0), 'tol_deg': 1.0, 'ancho_deg': 5.0, 'tope': 3.0}
+[K] === 2026-12-15_10-05-54/model_13292.pt | vivos 123/128 | sujetan alguna vez 102 ===
+[K] sujetan alguna vez | n=102 | pasos sujeto 221.0 (205.2..227.0) | con algun costo 0.60 | costo medio por paso sujeto (puntos) 0.0 (0.0..0.7) | aumento max sobre referencia (grados) 1.4 (0.0..3.0) | fraccion de pasos en el tope 0.00
+[K] levantados (>5 cm) | n=98 | pasos sujeto 222.0 (210.7..227.0) | con algun costo 0.58 | costo medio por paso sujeto (puntos) 0.0 (0.0..0.7) | aumento max sobre referencia (grados) 1.4 (0.0..3.0) | fraccion de pasos en el tope 0.00
+[K] se tuercen (incl final - incl al primer paso sujeto > 5 grados) | n=2: muy pocos, no se calcula
+[K] no se tuercen | n=100 | pasos sujeto 222.0 (207.9..227.0) | con algun costo 0.59 | costo medio por paso sujeto (puntos) 0.0 (0.0..0.7) | aumento max sobre referencia (grados) 1.4 (0.0..3.0) | fraccion de pasos en el tope 0.00
+[K] === fin ===
+[R] === 2026-12-15_10-05-54/model_13292.pt | vivos 123/128 | levantados 98 ===
+[R] altura final = z del tomate - z inicial (cm); cambio de incl desde el cierre (grados); zona: todos
+[R] levantado | altura final <8 cm | n=4: muy pocos, no se calcula
+[R] levantado | altura final 8-11 cm | n=15 | cambio de incl mediana +0.4 p90 +1.8 | fraccion que se tuerce (>5 grados) 0.00
+[R] levantado | altura final 11-14 cm | n=33 | cambio de incl mediana +0.9 p90 +2.7 | fraccion que se tuerce (>5 grados) 0.00
+[R] levantado | altura final >14 cm | n=46 | cambio de incl mediana -1.9 p90 +1.8 | fraccion que se tuerce (>5 grados) 0.02
+[R] cierra sin levantar | n=4: muy pocos, no se calcula
+[R] === fin ===
+[A] === 2026-12-15_10-05-54/model_13292.pt | vivos 123/128 | levantados 98 ===
+[A] altura = z del tomate - z inicial (cm); umbral de 'levantado' = 5 cm al final; cambio de incl desde el cierre
+[A] todos | levantado | n=98 | altura final (cm) 13.4 (8.8..30.2) | altura maxima (cm) 16.5 (10.7..30.8) | corr(altura final, cambio de incl) -0.06 | cambio de incl: mitad que sube mas -1.2 / mitad que sube menos +0.7
+[A] todos | cierra sin levantar | n=4: muy pocos, no se calcula
+[A] central | levantado | n=5 | altura final (cm) 7.6 (6.8..17.9) | altura maxima (cm) 9.6 (8.0..17.9) | corr(altura final, cambio de incl) +0.32 | 
+[A] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[A] === fin ===
+[P] === 2026-12-15_10-05-54/model_13292.pt | vivos 123/128 | pesos: costo -1.5, premio 2.0 (valores por paso, sin dt) ===
+[P] EJE: corr(dy, y0 guardada por el termino) = 1.000 | max |y0 guardada - y0 medida| = 0.00 cm
+[P] punta en t=0 respecto a la base (y, cm): min -1.5 | media 0.2 | max 1.7
+[P] por zona y grupo: n | pasos activos | costo acum | costo/paso activo | costo pico/paso | con costo<-0.1 | premio acum | premio/paso activo
+[P] dy<-1.5 cierra: n 50 | activos 23 | costo acum -0.2 | costo/paso -0.01 | pico -0.08 | con costo 3 | premio acum 19.6 | premio/paso 0.86
+[P] dy<-1.5 NO cierra: n 10 | activos 240 | costo acum -192.8 | costo/paso -0.80 | pico -1.04 | con costo 3 | premio acum 164.4 | premio/paso 0.69
+[P] -1.5..3 cierra: n 5 | activos 14 | costo acum 0.0 | costo/paso 0.00 | pico 0.00 | con costo 0 | premio acum 23.9 | premio/paso 1.68
+[P] -1.5..3 NO cierra: 0
+[P] dy>3 cierra: n 47 | activos 19 | costo acum 0.0 | costo/paso 0.00 | pico 0.00 | con costo 0 | premio acum 15.3 | premio/paso 0.82
+[P] dy>3 NO cierra: n 11 | activos 240 | costo acum -378.8 | costo/paso -1.58 | pico -3.00 | con costo 10 | premio acum 257.4 | premio/paso 1.07
+[P] === fin ===
+[S] === 2026-12-15_10-05-54/model_13292.pt | vivos 123/128 | levantados 98 ===
+[S] cambio con signo = final - paso de cierre (grados); incl = angulo de la pinza respecto a la vertical
+[S] todos | levantado | n=98 | cambio de incl desde el cierre -0.1 (-3.7..2.2) | cambio de j2+j3+j5 0.6 (-4.0..4.4)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) -10.6/-30.1/+7.8/-1.9/+19.1/-0.0
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 +0.50 j2 +0.22 j3 -0.05 j4 -0.05 j5 -0.27 j6 +0.48 | con j2+j3+j5 -0.57
+[S]   tuercen: n=1: muy pocos
+[S]   no tuercen (incl sube > 5): n=97 | cambio de incl -0.1 (-3.7..2.1) | j1..j6 -10.6/-30.1/+8.0/-1.9/+19.1/-0.0 | j2+j3+j5 0.6 (-4.0..4.4)
+[S] todos | cierra sin levantar | n=4: muy pocos, no se calcula
+[S] central | levantado | n=5 | cambio de incl desde el cierre -1.0 (-1.9..0.7) | cambio de j2+j3+j5 -2.2 (-2.9..2.4)
+[S]   cambio CON SIGNO desde el cierre j1/j2/j3/j4/j5/j6 (grados, mediana) -16.7/-19.1/+7.8/-1.3/+9.1/+0.4
+[S]   correlacion (cambio de incl, cambio de cada articulacion): j1 -0.18 j2 -0.33 j3 +0.32 j4 -0.90 j5 +0.25 j6 -0.00 | con j2+j3+j5 +0.04
+[S]   tuercen: n=0: muy pocos
+[S]   no tuercen (incl sube > 5): n=5 | cambio de incl -1.0 (-1.9..0.7) | j1..j6 -16.7/-19.1/+7.8/-1.3/+9.1/+0.4 | j2+j3+j5 -2.2 (-2.9..2.4)
+[S] central | cierra sin levantar | n=0: muy pocos, no se calcula
+[S] === fin ===
+[M] === 2026-12-15_10-05-54/model_13292.pt | vivos 123/128 | umbral movido 1.0 cm ===
+[M] NOM (m): x 0.5045, y 0.0035 | tomate inicial respecto a la base (cm): x 5.0..62.6 | y -63.5..61.2
+[M] DESPLAZAMIENTO DEL TOMATE hasta el cierre (o hasta el final si nunca cierra): n | movidos > umbral | mediana cm | media cm | hacia el centro (cm, media; + = |dy| bajo)
+[M] dy<-1.5 cierra: n 50 | movidos 2 | mediana 0.00 | media 0.20 | hacia centro +0.01
+[M] dy<-1.5 NO cierra: n 10 | movidos 3 | mediana 0.00 | media 3.65 | hacia centro +0.62
+[M] -1.5..3 cierra: n 5 | movidos 0 | mediana 0.00 | media 0.00 | hacia centro +0.00
+[M] -1.5..3 NO cierra: 0
+[M] dy>3 cierra: n 47 | movidos 0 | mediana 0.00 | media 0.03 | hacia centro +0.03
+[M] dy>3 NO cierra: n 11 | movidos 9 | mediana 6.01 | media 6.14 | hacia centro +2.29
+[M] cierran con dy<-1.5 (primeros 12): dy | paso de cierre | desplazamiento cm | hacia centro cm
+[M]   -35.6 | 24 | 0.00 | +0.00
+[M]   -17.7 | 33 | 0.00 | +0.00
+[M]   -8.7 | 12 | 0.00 | +0.00
+[M]   -21.4 | 17 | 0.00 | +0.00
+[M]   -47.7 | 29 | 0.00 | +0.00
+[M]   -23.4 | 18 | 0.00 | +0.00
+[M]   -17.7 | 32 | 0.00 | +0.00
+[M]   -15.5 | 18 | 0.00 | +0.00
+[M]   -48.5 | 31 | 0.00 | +0.00
+[M]   -16.9 | 28 | 0.17 | -0.16
+[M]   -2.7 | 16 | 0.00 | +0.00
+[M]   -40.8 | 21 | 0.00 | +0.00
+[M] === fin ===
+[I] === 2026-12-15_10-05-54/model_13292.pt | vivos 123/128 | sujetan alguna vez 102 | incl en grados desde la vertical ===
+[I] todos | sujetan alguna vez | n=102 | incl 10 pasos antes del cierre 11.4 (1.8..24.2) | incl al cierre 4.3 (1.6..6.3) | incl al final 3.6 (1.2..6.4) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | levantados | n=98 | incl 10 pasos antes del cierre 11.4 (1.6..24.2) | incl al cierre 4.3 (1.5..6.3) | incl al final 3.4 (1.2..6.1) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] todos | cierran sin levantar | n=4: muy pocos, no se calcula
+[I] central | sujetan alguna vez | n=5 | incl 10 pasos antes del cierre 1.4 (0.7..16.5) | incl al cierre 2.7 (1.6..4.5) | incl al final 1.6 (1.0..4.1) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | levantados | n=5 | incl 10 pasos antes del cierre 1.4 (0.7..16.5) | incl al cierre 2.7 (1.6..4.5) | incl al final 1.6 (1.0..4.1) | al cierre > 10 grados 0.00 | al cierre > 15 grados 0.00
+[I] central | cierran sin levantar | n=0: muy pocos, no se calcula
+[I] === fin ===
+=== fin alturas_cero_disparos_13292 ===

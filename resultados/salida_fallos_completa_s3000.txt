@@ -1,0 +1,9 @@
+[F] === 2026-12-15_10-05-54/model_13292.pt | vivos 128/128 | ventana de cierre: dxy<1.50 cm, 0.00<ez<3.00 cm, incl<8.0 deg ===
+[F] levantados 126 | cierran alguna vez 127 | cierran sin levantar 1 | nunca cierran 1
+[F] TODOS los vivos, r0 (cm): p10 41.0 | mediana 52.9 | p90 63.3
+[F] TODOS los vivos, |ang| (deg): p10 12.4 | mediana 42.4 | p90 75.0
+[F] TODOS los vivos, dy (cm): p10 -50.8 | mediana -8.9 | p90 43.6
+[F] POR EPISODIO NO levantados (2): dy | ang | r0 | paso cierre (-1 nunca) | incl 10 antes | incl cierre | desp tomate hasta cierre o final (cm) | desp max (cm) | alt final (cm) | alt max (cm) | dist min (cm) | er | et | ez | A B P C
+[F]   -38.4 | -72 | 39.9 | 35 | 8.3 | 7.8 | 0.13 | 24.50 | 4.18 | 19.65 | 2.16 | -0.72 | -0.66 | +1.93 | 1111
+[F]   +48.6 | +51 | 63.2 | -1 | 2.0 | 2.0 | 12.15 | 12.15 | -0.20 | -0.20 | 0.98 | +0.52 | +0.73 | +0.40 | 1110
+[F] === fin ===

@@ -54,6 +54,19 @@ def _cierre(env, robot_cfg):
     return torch.clamp((placa - PLACA_ABRE) / (PLACA_CIERRA - PLACA_ABRE), 0.0, 1.0)
 
 
+# ---------------- 15-dic alturas (XARM_ALTURAS): umbrales relativos al reposo de cada tomate ----------------
+def _zrep(env, z_default):
+    """z de reposo del tomate de cada entorno: la que guarda reset_tomate_anillo con XARM_ALTURAS=1 (env._z0_tomate) o, si no existe, la fija de siempre."""
+    z0 = getattr(env, "_z0_tomate", None)
+    return z_default if z0 is None else z0
+
+
+def _umbral(env, minimal_height):
+    """Umbral absoluto -> relativo al reposo de cada tomate, con el mismo desfase que sobre la banda (minimal_height - z de reposo en la banda)."""
+    z0 = getattr(env, "_z0_tomate", None)
+    return minimal_height if z0 is None else z0 + (minimal_height - env._z_banda_ref)
+
+
 def levantado_en_pinza(
     env,
     minimal_height: float,
@@ -65,7 +78,7 @@ def levantado_en_pinza(
 ) -> torch.Tensor:
     """1 solo si el tomate esta alto Y cerca de la punta Y la placa cerrada. Un tomate despedido no cobra."""
     z = _tensor(env.scene[object_cfg.name].data.root_pos_w)[:, 2]
-    ok = (z > minimal_height) & (_dist_ee_tomate(env, object_cfg, ee_frame_cfg) < max_dist) & (_cierre(env, robot_cfg) > cierre_min)
+    ok = (z > _umbral(env, minimal_height)) & (_dist_ee_tomate(env, object_cfg, ee_frame_cfg) < max_dist) & (_cierre(env, robot_cfg) > cierre_min)
     return ok.float()
 
 
@@ -90,7 +103,7 @@ def tomate_rueda(
     obj = env.scene[object_cfg.name]
     vxy = torch.linalg.norm(_tensor(obj.data.root_lin_vel_w)[:, :2], dim=1)
     z = _tensor(obj.data.root_pos_w)[:, 2]
-    return torch.where(z < minimal_height, vxy, torch.zeros_like(vxy))
+    return torch.where(z < _umbral(env, minimal_height), vxy, torch.zeros_like(vxy))
 
 
 # ---------------- etapa 1c (17-nov) ----------------
@@ -131,7 +144,7 @@ def altura_en_pinza(
     """0..1 gradual: cuanto ha subido el tomate (0 en reposo, 1 a +levante) SOLO si esta en la pinza cerrada."""
     z = _tensor(env.scene[object_cfg.name].data.root_pos_w)[:, 2]
     en_pinza = (_dist_ee_tomate(env, object_cfg, ee_frame_cfg) < max_dist) & (_cierre(env, robot_cfg) > cierre_min)
-    return torch.clamp((z - z_reposo) / levante, 0.0, 1.0) * en_pinza.float()
+    return torch.clamp((z - _zrep(env, z_reposo)) / levante, 0.0, 1.0) * en_pinza.float()
 
 
 # ---------------- B1+ (17-nov) ----------------
@@ -238,7 +251,7 @@ def accion_joint5_levantado(
     """Camino de joint5 (sum |accion|) con el tomate sujeto Y ya levantado: factor 0 hasta +h_ini sobre z_reposo,
     lineal hasta 1 en +h_fin. Deja libre el giro util de joint5 (pasos 20-50) y cobra el vaiven posterior."""
     z = _tensor(env.scene[object_cfg.name].data.root_pos_w)[:, 2]
-    f = torch.clamp((z - z_reposo - h_ini) / (h_fin - h_ini), 0.0, 1.0)
+    f = torch.clamp((z - _zrep(env, z_reposo) - h_ini) / (h_fin - h_ini), 0.0, 1.0)
     base = accion_muneca_en_pinza(env, cols=cols, max_dist=max_dist, object_cfg=object_cfg,
                                   ee_frame_cfg=ee_frame_cfg, robot_cfg=robot_cfg)
     return base * f
@@ -387,3 +400,11 @@ def bajar_sin_alinear_antes_agarre(
     s = torch.clamp((h_ref - h) / banda, min=0.0, max=1.0)
     ey = torch.abs(tip[:, 1] - xy0[:, 1])
     return torch.clamp(torch.clamp(ey - tol, min=0.0) / ancho, max=tope) * s * antes.float()
+
+
+# ---------------- 15-dic alturas (XARM_ALTURAS): terminacion por caida relativa ----------------
+def tomate_cayo(env, minimum_height: float, caida_rel: float, asset_cfg: SceneEntityCfg = SceneEntityCfg("object")) -> torch.Tensor:
+    """Con alturas variables: z < reposo de ese tomate - caida_rel. Sin ellas (no hay env._z0_tomate): z < minimum_height, igual que root_height_below_minimum."""
+    z = _tensor(env.scene[asset_cfg.name].data.root_pos_w)[:, 2]
+    z0 = getattr(env, "_z0_tomate", None)
+    return z < (minimum_height if z0 is None else z0 - caida_rel)
