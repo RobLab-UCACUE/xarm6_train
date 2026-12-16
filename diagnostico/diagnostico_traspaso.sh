@@ -1,5 +1,5 @@
 #!/bin/bash
-# Uso: bash ~/xarm6_lab/diagnostico/traspaso.sh <corrida/model_N.pt> [semilla_base=3000]
+# Uso: bash ~/xarm6_lab/diagnostico/diagnostico_traspaso.sh <corrida/model_N.pt> [semilla_base=3000]
 # Mide el traspaso (politica 1 -> 2) con alturas y anillo completo. Solo lectura.
 MODELO="$1"
 SEMILLA="${2:-3000}"

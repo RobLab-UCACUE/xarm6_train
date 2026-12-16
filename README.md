@@ -21,7 +21,7 @@ Plan por etapas: quitar el cierre automático (L3), escalera en lugar de la band
 - Ver en Newton: `bash ./visualizar_iteracion_newton.sh <carpeta> <model_N.pt>`
 - Etapas con alturas (16-dic): `XARM_ALTURAS=1 bash ./etapa.sh entrenar completa 0 <carpeta> <model_N.pt> <iteraciones>` (reanuda; las iteraciones son adicionales) y `XARM_ALTURAS=1 bash ./etapa.sh evaluar completa <etiqueta> <corrida/model_N.pt> [semilla]`.
 - Traspaso como fin de episodio: añadir `XARM_TRASPASO=1` (y `XARM_TRASPASO_BONO=<premio>`, 50 por defecto) SOLO al entrenar; no usarlo al evaluar ni al diagnosticar.
-- Diagnóstico del traspaso: `bash ./diagnostico/traspaso.sh <corrida/model_N.pt> [semilla] [opciones]` y `bash ./diagnostico/generar_estados.sh <corrida/model_N.pt>` (guarda los estados en `estados_traspaso/`).
+- Diagnóstico del traspaso: `bash ./diagnostico/diagnostico_traspaso.sh <corrida/model_N.pt> [semilla] [opciones]` y `bash ./herramientas/estados/generar_estados.sh <corrida/model_N.pt>` (guarda los estados en `estados_traspaso/`).
 Los checkpoints se leen de `~/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate/`; los de `checkpoints/` se copian allí para usarlos.
 
 ## Contenido
@@ -31,7 +31,7 @@ Los checkpoints se leen de `~/IsaacLab/logs/rsl_rl/xarm6_pinza3_tomate/`; los de
 - En la raíz quedan solo `entrenar.sh`, `entrenar_semilla.sh`, `etapa.sh`, `tabla_resultados_entrenamiento.sh`, `tabla_tensorboard.py` y `visualizar_iteracion_newton.sh`.
 - `imitacion/`: recoger datos de la guía de q1, editar el actor y los datos usados (`datos_guia_q1_ronda1.pt`).
 - `evaluacion/`: scripts `evaluar_*`, el barrido de umbral de cierre y `aplicar_cierre_con_inclinacion.py`.
-- `diagnostico/`: los `diagnostico_*` que llaman los scripts de evaluación (o se lanzan a mano con `PYTHONPATH=$HOME/xarm6_lab`), y los del traspaso (`traspaso.sh`, `generar_estados.sh`).
+- `diagnostico/`: los `diagnostico_*` que llaman los scripts de evaluación (o se lanzan a mano con `PYTHONPATH=$HOME/xarm6_lab`), y los del traspaso (`diagnostico_traspaso.sh`, `diagnostico_titubeo.sh`).
 - `estados_traspaso/`: estados reales de traspaso guardados por `generar_estados.sh` (archivos `.pt`).
 - `checkpoints/`: política editada + PPO (`2026-12-09_08-30-10`), su control sin editar (`2026-12-09_09-35-47`) y los puntos de partida (`2026-12-08_11-07-39`).
 

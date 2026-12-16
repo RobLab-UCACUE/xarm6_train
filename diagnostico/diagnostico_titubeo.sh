@@ -1,5 +1,5 @@
 #!/bin/bash
-# Uso: bash ~/xarm6_lab/diagnostico/titubeo.sh <corrida> <N1> [<N2> ...]     (ej.: titubeo.sh 2026-12-16_12-29-22 15700 16500 17687)
+# Uso: bash ~/xarm6_lab/diagnostico/diagnostico_titubeo.sh <corrida> <N1> [<N2> ...]     (ej.: diagnostico_titubeo.sh 2026-12-16_12-29-22 15700 16500 17687)
 # Mide el titubeo de cada checkpoint model_<N>.pt de la corrida. Por defecto XARM_SIN_L3=1 (se puede pasar otro valor por delante).
 if [ $# -lt 2 ]; then echo "falta <corrida> y al menos un <N>"; exit 1; fi
 CORRIDA="$1"

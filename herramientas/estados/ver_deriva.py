@@ -1,5 +1,5 @@
 """16-dic: ¿cuanto gira joint1 la politica 1 entre el inicio y el traspaso, y cuando? Solo lee el archivo de estados e imprime.
-Uso: ~/IsaacLab/isaaclab.sh -p ~/xarm6_lab/diagnostico/ver_deriva.py <archivo.pt>   Etiqueta [W]."""
+Uso: ~/IsaacLab/isaaclab.sh -p ~/xarm6_lab/herramientas/estados/ver_deriva.py <archivo.pt>   Etiqueta [W]."""
 import sys
 import torch
 

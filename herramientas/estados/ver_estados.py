@@ -1,5 +1,5 @@
 """16-dic: lectura del archivo de estados de traspaso (solo imprime, no usa Isaac Sim ni modifica nada).
-Uso: ~/IsaacLab/isaaclab.sh -p ~/xarm6_lab/diagnostico/ver_estados.py <archivo.pt>
+Uso: ~/IsaacLab/isaaclab.sh -p ~/xarm6_lab/herramientas/estados/ver_estados.py <archivo.pt>
 Comprueba: (1) simetria de la posicion inicial del tomate (angulo, radio), (2) que joint1 y la posicion del tomate en el traspaso
 sean coherentes con el angulo inicial, (3) valores ABSOLUTOS de placa y dedos (el rango 0,000 del diagnostico era sospechoso),
 (4) velocidad por articulacion. Etiqueta [V]."""
