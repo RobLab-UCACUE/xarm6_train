@@ -1,0 +1,22 @@
+[F] === 2026-12-16_12-29-22/model_17687.pt | vivos 123/128 | ventana de cierre: dxy<1.50 cm, 0.00<ez<3.00 cm, incl<8.0 deg ===
+[F] levantados 116 | cierran alguna vez 123 | cierran sin levantar 7 | nunca cierran 0
+[F] BANDA: episodios 92 | vivos 91 | levantados 88 | cierran sin levantar 3 | nunca cierran 0
+[F] MESA: episodios 36 | vivos 32 | levantados 28 | cierran sin levantar 4 | nunca cierran 0
+[F] NO vivos (terminaron antes de tiempo): 5 | sup | dy | ang | r0 | paso en que terminaron
+[F]   M | +41.9 | +74 | 43.9 | 228
+[F]   M | +60.8 | +84 | 61.5 | 192
+[F]   B | +46.8 | +52 | 59.7 | 194
+[F]   M | +38.1 | +68 | 41.4 | 224
+[F]   M | +51.3 | +71 | 54.6 | 226
+[F] TODOS los vivos, r0 (cm): p10 40.7 | mediana 51.3 | p90 62.9
+[F] TODOS los vivos, |ang| (deg): p10 7.5 | mediana 32.0 | p90 77.4
+[F] TODOS los vivos, dy (cm): p10 -46.4 | mediana -5.3 | p90 39.9
+[F] POR EPISODIO NO levantados (7): sup | dy | ang | r0 | paso cierre (-1 nunca) | incl 10 antes | incl cierre | desp tomate hasta cierre o final (cm) | desp max (cm) | alt final (cm) | alt max (cm) | dist min (cm) | er | et | ez | A B P C
+[F]   B | +27.5 | +42 | 41.9 | 0 | 1.5 | 1.5 | 0.00 | 11.04 | -0.20 | 22.55 | 0.73 | +0.49 | -0.28 | +0.46 | 1111
+[F]   B | +28.4 | +42 | 42.8 | 0 | 1.5 | 1.5 | 0.00 | 31.47 | -0.51 | 22.95 | 1.07 | +0.56 | -0.18 | +0.89 | 1111
+[F]   M | +35.3 | +65 | 39.5 | 0 | 1.3 | 1.3 | 0.00 | 31.44 | -0.20 | -0.11 | 0.86 | -0.40 | -0.05 | +0.76 | 1111
+[F]   M | +39.0 | +69 | 42.2 | 0 | 1.3 | 1.3 | 0.00 | 29.93 | -0.20 | 23.35 | 0.07 | +0.04 | +0.01 | +0.06 | 1111
+[F]   B | +40.1 | +52 | 51.7 | 0 | 1.6 | 1.6 | 0.00 | 19.60 | -5.39 | 22.43 | 0.96 | -0.25 | +0.05 | +0.93 | 1110
+[F]   M | +44.3 | +72 | 46.8 | 0 | 1.4 | 1.4 | 0.00 | 24.52 | -0.20 | -0.20 | 1.28 | +1.00 | -0.41 | +0.69 | 1111
+[F]   M | +55.0 | +82 | 55.8 | 0 | 1.4 | 1.4 | 0.00 | 14.00 | -0.20 | -0.20 | 1.08 | -0.11 | -0.22 | +1.05 | 1111
+[F] === fin ===

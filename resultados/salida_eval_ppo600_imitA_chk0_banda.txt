@@ -1,0 +1,39 @@
+=== evaluacion ppo600_imitA_chk0_banda (2026-12-09_08-30-10/model_9997.pt) semillas 3000 y 3001 2026-12-11_12:19:49 ===
+umbral de cierre en el cfg: auto_incl_max_deg=8.0
+2026-12-11T17:20:02Z [12,857ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaCommon.h: 96
+2026-12-11T17:20:02Z [12,857ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 671088640 for mGpuContactPairsDev
+2026-12-11T17:20:03Z [12,947ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaKernels.cu: 534
+2026-12-11T17:20:03Z [12,948ms] [Error] [omni.physx.tensors.plugin] Failed to fetch DOF velocity attribute
+Traceback (most recent call last):
+2026-12-11T17:20:14Z [10,431ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaCommon.h: 96
+2026-12-11T17:20:14Z [10,432ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 671088640 for mGpuContactPairsDev
+2026-12-11T17:20:14Z [10,517ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaKernels.cu: 534
+2026-12-11T17:20:14Z [10,518ms] [Error] [omni.physx.tensors.plugin] Failed to fetch DOF velocity attribute
+Traceback (most recent call last):
+2026-12-11T17:20:26Z [10,615ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaCommon.h: 96
+2026-12-11T17:20:26Z [10,615ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 671088640 for mGpuContactPairsDev
+2026-12-11T17:20:26Z [10,661ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaKernels.cu: 534
+2026-12-11T17:20:26Z [10,661ms] [Error] [omni.physx.tensors.plugin] Failed to fetch DOF velocity attribute
+Traceback (most recent call last):
+2026-12-11T17:20:45Z [17,703ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaCommon.h: 96
+2026-12-11T17:20:45Z [17,703ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 671088640 for mGpuContactPairsDev
+2026-12-11T17:20:45Z [17,885ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaKernels.cu: 534
+2026-12-11T17:20:45Z [17,885ms] [Error] [omni.physx.tensors.plugin] Failed to fetch DOF velocity attribute
+Traceback (most recent call last):
+2026-12-11T17:21:13Z [24,421ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaCommon.h: 96
+2026-12-11T17:21:13Z [24,421ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 671088640 for mGpuContactPairsDev
+2026-12-11T17:21:13Z [24,573ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaKernels.cu: 534
+2026-12-11T17:21:13Z [24,574ms] [Error] [omni.physx.tensors.plugin] Failed to fetch DOF velocity attribute
+Traceback (most recent call last):
+2026-12-11T17:21:42Z [25,845ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaCommon.h: 96
+2026-12-11T17:21:42Z [25,845ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 671088640 for mGpuContactPairsDev
+2026-12-11T17:21:42Z [26,031ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaKernels.cu: 534
+2026-12-11T17:21:42Z [26,031ms] [Error] [omni.physx.tensors.plugin] Failed to fetch DOF velocity attribute
+Traceback (most recent call last):
+2026-12-11T17:22:07Z [21,797ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaCommon.h: 96
+2026-12-11T17:22:07Z [21,797ms] [Error] [omni.physx.tensors.plugin] Unable to allocate memory of size 671088640 for mGpuContactPairsDev
+2026-12-11T17:22:07Z [21,941ms] [Error] [omni.physx.tensors.plugin] CUDA error: out of memory: /builds/omniverse/physics/omni/ovruntime/source/omni.physx.tensors/plugins/gpu/CudaKernels.cu: 534
+2026-12-11T17:22:07Z [21,941ms] [Error] [omni.physx.tensors.plugin] Failed to fetch DOF velocity attribute
+Traceback (most recent call last):
+=== fin ppo600_imitA_chk0_banda ===
+error de posicion usado: vibracion sigma 0 cm, desfase sigma 0 cm (por eje)

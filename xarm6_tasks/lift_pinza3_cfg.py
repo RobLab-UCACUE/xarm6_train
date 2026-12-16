@@ -57,6 +57,10 @@ ANILLO_TOMATE = tuple(float(v) for v in _a.split(',')) if _a else None  # 11-dic
 INVERSO_PROB = float(_os.environ.get('XARM_INVERSO_PROB', '0'))  # 11-dic: fraccion de episodios que empiezan sobre el tomate; 0 = apagado
 
 ALTURAS = _os.environ.get('XARM_ALTURAS', '0') == '1'  # 15-dic alturas: 1 = mesa plana + banda alta, el tomate se apoya en la banda o en la mesa segun donde caiga
+TRASPASO = _os.environ.get('XARM_TRASPASO', '0') == '1'  # 16-dic: el traspaso verificado (tomate en pinza, alto, punta quieta) termina el episodio con exito; 0 = apagado
+TRASPASO_BONO = float(_os.environ.get('XARM_TRASPASO_BONO', '50'))  # 16-dic: premio total de una sola vez al traspaso (PROVISIONAL, a calibrar)
+COSTO_REABRIR = float(_os.environ.get('XARM_COSTO_REABRIR', '0'))  # 16-dic: costo por reapertura de la pinza antes del traspaso (PROVISIONAL, a calibrar); 0 = apagado
+COSTO_CAMBIO_PINZA = float(_os.environ.get('XARM_COSTO_CAMBIO_PINZA', '0'))  # 16-dic: peso del costo (accion pinza - anterior)^2 (PROVISIONAL, a calibrar); 0 = apagado
 MARGEN_BANDA = 0.06  # 15-dic alturas: m; PROVISIONAL (radio del tomate 0,035 + 2,5 cm de holgura para los dedos junto a la pared de la banda)
 if ALTURAS and ANILLO_TOMATE is None:
     raise RuntimeError('XARM_ALTURAS=1 necesita XARM_ANILLO (el sector de anillo es lo que coloca el tomate)')
@@ -159,7 +163,7 @@ class Pinza3TomateEnvCfg(LiftEnvCfg):
             scale=0.025,  # rad por aplicacion; decimation 2 -> ~0,05 rad por paso con accion 1
             use_zero_offset=True,
         )
-        self.actions.gripper_action = AcoplePinza3Cfg(asset_name="robot", auto_cierre=True, auto_incl_max_deg=8.0)  # B1 andamio; B2: quitar auto_cierre
+        self.actions.gripper_action = AcoplePinza3Cfg(asset_name="robot", auto_cierre=_os.environ.get('XARM_SIN_L3', '0') != '1', auto_incl_max_deg=8.0)  # B1 andamio; B2: quitar auto_cierre
 
         # Meta relativa a la base del robot: rangos PROVISIONALES (ver META_*); body_name verificado (existe "base_link")
         self.commands.object_pose.body_name = "base_link"
@@ -277,6 +281,17 @@ class Pinza3TomateEnvCfg(LiftEnvCfg):
         from isaaclab.managers import ObservationTermCfg as ObsTerm  # 3-dic (E)
         self.observations.policy.objeto_menos_punta = ObsTerm(func=objeto_menos_punta, params={"dz_obj": 0.017}, scale=(10, 40, 10))  # 3-dic (E): tomate (1,7 cm bajo su centro) menos punta, marco raiz; ULTIMO termino (columnas 37-39); checkpoints _ee3
         # self.actions.arm_action.alpha = 0.2  (desactivado 19-nov: accion relativa)  # EMA 17-nov tarde
+
+        if TRASPASO:  # 16-dic: traspaso como fin de episodio. time_out=True => no cuenta como fallo (terminacion -10 solo castiga las no-time_out)
+            from xarm6_tasks.traspaso_pinza3 import traspaso_listo, premio_traspaso
+            self.terminations.traspaso_listo = DoneTerm(func=traspaso_listo, time_out=True)
+            self.rewards.premio_traspaso = RewTerm(func=premio_traspaso, weight=TRASPASO_BONO)
+        if COSTO_REABRIR > 0:  # 16-dic: costo por cada vez que la pinza vuelve a abrirse antes del traspaso (cierra-abre-cierra)
+            from xarm6_tasks.traspaso_pinza3 import reabrir_pinza
+            self.rewards.reabrir_pinza = RewTerm(func=reabrir_pinza, weight=-COSTO_REABRIR)
+        if COSTO_CAMBIO_PINZA > 0:  # 16-dic: costo por cambio brusco de la orden de la pinza (cierra-abre repetido)
+            from xarm6_tasks.traspaso_pinza3 import cambio_accion_pinza
+            self.rewards.cambio_accion_pinza = RewTerm(func=cambio_accion_pinza, weight=-COSTO_CAMBIO_PINZA)
 
         # Marco del efector: punta de la pinza (PROVISIONAL; offset a medir)
         marker_cfg = FRAME_MARKER_CFG.copy()
