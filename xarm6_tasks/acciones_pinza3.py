@@ -32,6 +32,7 @@ class AcoplePinza3(ActionTerm):
         self._placa_obj = torch.full((self.num_envs,), float(cfg.placa_abre), device=self.device)
         self._cerrada = torch.zeros(self.num_envs, dtype=torch.bool, device=self.device)  # B1: estado del cierre automatico
         self._gracia = torch.zeros(self.num_envs, dtype=torch.long, device=self.device)  # L4: pasos sin reabrir tras empezar agarrado
+        self._placa_cmd = torch.full((self.num_envs,), float(cfg.placa_abre), device=self.device)  # objetivo de placa con rampa (placa_vel_max)
 
     @property
     def action_dim(self) -> int:
@@ -58,6 +59,9 @@ class AcoplePinza3(ActionTerm):
         self._raw_actions[:] = actions
         if self.cfg.auto_cierre:
             cierra = self._decidir_cierre_auto()  # B1: se ignora la accion de la politica
+        elif self.cfg.pestillo_politica:
+            self._cerrada = self._cerrada | (actions[:, 0] < 0)  # pestillo: cerrada hasta el reinicio del episodio
+            cierra = self._cerrada
         else:
             cierra = actions[:, 0] < 0
         self._placa_obj = torch.where(
@@ -65,6 +69,11 @@ class AcoplePinza3(ActionTerm):
             torch.full_like(self._placa_obj, float(self.cfg.placa_cierra)),
             torch.full_like(self._placa_obj, float(self.cfg.placa_abre)),
         )
+        if self.cfg.placa_vel_max > 0.0:  # limite de velocidad: el objetivo avanza como mucho vel_max * step_dt por paso de politica
+            paso = float(self.cfg.placa_vel_max) * float(self._env.step_dt)
+            self._placa_cmd = self._placa_cmd + torch.clamp(self._placa_obj - self._placa_cmd, -paso, paso)
+        else:
+            self._placa_cmd = self._placa_obj.clone()
 
     def _decidir_cierre_auto(self) -> torch.Tensor:
         """B1 (andamio): cierra con la punta centrada bajo el ecuador del tomate; reabre si lo pierde."""
@@ -88,13 +97,14 @@ class AcoplePinza3(ActionTerm):
     def apply_actions(self):
         pos_placa = self._asset.data.joint_pos.torch[:, self._id_placa]
         dedo = torch.clamp(-self.cfg.ganancia * pos_placa, self.cfg.dedo_min, self.cfg.dedo_max)
-        objetivo = torch.cat([self._placa_obj[:, None], dedo[:, None].expand(-1, self._n_dedos)], dim=1)
+        objetivo = torch.cat([self._placa_cmd[:, None], dedo[:, None].expand(-1, self._n_dedos)], dim=1)
         self._processed_actions = objetivo
         self._asset.set_joint_position_target_index(target=objetivo, joint_ids=self._joint_ids)
 
     def reset(self, env_ids: Sequence[int] | None = None) -> None:
         self._raw_actions[env_ids] = 0.0
         self._placa_obj[env_ids] = float(self.cfg.placa_abre)
+        self._placa_cmd[env_ids] = float(self.cfg.placa_abre)
         self._cerrada[env_ids] = False
         m = getattr(self._env, "_l4_cerrada", None)  # L4: el evento pidio empezar agarrado
         if m is not None:
@@ -102,6 +112,7 @@ class AcoplePinza3(ActionTerm):
             pon = ids[m[ids]]
             self._cerrada[pon] = True
             self._placa_obj[pon] = float(self.cfg.placa_cierra)
+            self._placa_cmd[pon] = float(self.cfg.placa_cierra)
             self._gracia[pon] = 2
             m[ids] = False
 
@@ -125,5 +136,7 @@ class AcoplePinza3Cfg(ActionTermCfg):
     auto_dz_max: float = 0.03  # m (guionizado: punta 0,016-0,018 bajo el centro)
     auto_reabre: float = 0.05  # m, si el tomate se aleja mas, se reabre (perdido)
     auto_incl_max_deg: float = 0.0  # 2-dic (opcion C): > 0 = el cierre automatico exige inclinacion < este valor (grados desde la vertical); 0 = desactivado
+    pestillo_politica: bool = False  # 17-dic: si True (y sin auto_cierre), una orden de cerrar de la politica queda latcheada hasta el reinicio
+    placa_vel_max: float = 0.0  # 17-dic: m/s, velocidad maxima del objetivo de la placa (0 = apagado = salto instantaneo)
     object_name: str = "object"
     ee_frame_name: str = "ee_frame"

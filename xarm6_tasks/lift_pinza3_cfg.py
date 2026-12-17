@@ -28,6 +28,7 @@ from xarm6_tasks.recompensas_pinza3 import ee_a_punto_agarre  # 19-nov
 from xarm6_tasks.recompensas_pinza3 import accion_muneca_l1, accion_muneca_golpe_l2, accion_muneca_en_pinza, accion_muneca_en_ascenso  # 23-nov
 from xarm6_tasks.recompensas_pinza3 import accion_joint5_levantado  # 27-nov
 from xarm6_tasks.eventos_pinza3 import empezar_en_previo, reset_tomate_anillo, empezar_sobre_tomate  # B1+
+from xarm6_tasks.escalera_pinza3 import reset_escalones, reset_tomate_anillo_escalera  # 17-dic escalera
 from isaaclab.managers import EventTermCfg as EventTerm  # B1+
 from xarm6_tasks.accion_suave_cfg import JointPositionEMAActionCfg  # EMA (config separada)
 from isaaclab.managers import CurriculumTermCfg as CurrTerm  # 23-nov
@@ -65,6 +66,16 @@ MARGEN_BANDA = 0.06  # 15-dic alturas: m; PROVISIONAL (radio del tomate 0,035 + 
 if ALTURAS and ANILLO_TOMATE is None:
     raise RuntimeError('XARM_ALTURAS=1 necesita XARM_ANILLO (el sector de anillo es lo que coloca el tomate)')
 _PARAMS_ALTURAS = dict(banda_x=BANDA_X, banda_y=BANDA_Y, z_banda=BANDA_Z + R_TOMATE, z_mesa=R_TOMATE, margen=MARGEN_BANDA) if ALTURAS else {}
+ESCALERA = _os.environ.get('XARM_ESCALERA', '0') == '1'  # 17-dic: 1 = 3 escalones de altura variable (sorteada en cada reinicio) en lugar de la banda; necesita XARM_ALTURAS=1
+ESC_H_MIN, ESC_H_MAX = 0.06, 0.27  # m, cara superior de cada escalon; PROVISIONAL (aprobado por el usuario 17-dic; alcance del brazo sin verificar)
+ESC_ALTO = 0.45  # m, alto de cada caja cinematica (la cara superior se coloca moviendo la caja)
+ESC_DIF_MIN = 0.06  # m, diferencia minima entre escalones contiguos (17-dic, pedido del usuario)
+ESC_NOMBRES = ('escalon0', 'escalon1', 'escalon2')
+ESC_Y_BORDES = tuple(BANDA_Y[0] + (BANDA_Y[1] - BANDA_Y[0]) * _k / 3 for _k in range(4))  # 3 franjas iguales a lo largo de y dentro de la huella de la banda
+if ESCALERA and not ALTURAS:
+    raise RuntimeError('XARM_ESCALERA=1 necesita XARM_ALTURAS=1')
+_PARAMS_ESCALONES = dict(h_min=ESC_H_MIN, h_max=ESC_H_MAX, alto=ESC_ALTO, nombres=ESC_NOMBRES, dif_min=ESC_DIF_MIN)
+_PARAMS_ESCALERA = dict(x_rango=BANDA_X, y_bordes=ESC_Y_BORDES, r_tomate=R_TOMATE, margen=MARGEN_BANDA, z_banda_ref=BANDA_Z + R_TOMATE) if ESCALERA else {}
 
 # --- Efector: altura de la punta en el marco de pinza3/base_link (PROVISIONAL; medir)
 OFFSET_EFECTOR = 0.214
@@ -140,7 +151,22 @@ class Pinza3TomateEnvCfg(LiftEnvCfg):
 
         # Banda quieta y 3 bandejas (estaticas)
         bx, by = 0.5 * (BANDA_X[0] + BANDA_X[1]), 0.5 * (BANDA_Y[0] + BANDA_Y[1])
-        self.scene.banda = _caja("Banda", (BANDA_X[1] - BANDA_X[0], BANDA_Y[1] - BANDA_Y[0], BANDA_Z), (bx, by, BANDA_Z / 2), (0.3, 0.3, 0.32))
+        if ESCALERA:  # 17-dic: 3 escalones cinematicos (altura sorteada en cada reinicio) en lugar de la banda
+            for _i, _nom in enumerate(ESC_NOMBRES):
+                _y0, _y1 = ESC_Y_BORDES[_i], ESC_Y_BORDES[_i + 1]
+                setattr(self.scene, _nom, RigidObjectCfg(
+                    prim_path="{ENV_REGEX_NS}/" + _nom.capitalize(),
+                    init_state=RigidObjectCfg.InitialStateCfg(pos=(bx, 0.5 * (_y0 + _y1), BANDA_Z - ESC_ALTO / 2), rot=(0.0, 0.0, 0.0, 1.0)),
+                    spawn=sim_utils.CuboidCfg(
+                        size=(BANDA_X[1] - BANDA_X[0], _y1 - _y0, ESC_ALTO),
+                        rigid_props=sim_utils.RigidBodyPropertiesCfg(kinematic_enabled=True),
+                        mass_props=sim_utils.MassPropertiesCfg(mass=100.0),
+                        collision_props=sim_utils.CollisionPropertiesCfg(),
+                        visual_material=sim_utils.PreviewSurfaceCfg(diffuse_color=(0.30 + 0.12 * _i, 0.30 + 0.12 * _i, 0.32 + 0.12 * _i)),
+                    ),
+                ))
+        else:
+            self.scene.banda = _caja("Banda", (BANDA_X[1] - BANDA_X[0], BANDA_Y[1] - BANDA_Y[0], BANDA_Z), (bx, by, BANDA_Z / 2), (0.3, 0.3, 0.32))
         # 11-dic: plataforma a la altura de la banda (color de la mesa), en 3 trozos que no se superponen con la banda
         trozos = (
             ("PlataformaA", (PLATAFORMA_X[0], BANDA_X[0]), PLATAFORMA_Y),
@@ -163,7 +189,14 @@ class Pinza3TomateEnvCfg(LiftEnvCfg):
             scale=0.025,  # rad por aplicacion; decimation 2 -> ~0,05 rad por paso con accion 1
             use_zero_offset=True,
         )
-        self.actions.gripper_action = AcoplePinza3Cfg(asset_name="robot", auto_cierre=_os.environ.get('XARM_SIN_L3', '0') != '1', auto_incl_max_deg=8.0)  # B1 andamio; B2: quitar auto_cierre
+        _cierre = _os.environ.get('XARM_CIERRE', '')  # '' = comportamiento previo (XARM_SIN_L3); 'politica' | 'pestillo' | 'regla'
+        _vel_placa = float(_os.environ.get('XARM_PLACA_VEL', '0'))  # m/s; 0 = apagado
+        if _cierre == 'regla':
+            self.actions.gripper_action = AcoplePinza3Cfg(asset_name="robot", auto_cierre=True, auto_incl_max_deg=0.0, auto_reabre=10.0, placa_vel_max=_vel_placa)
+        elif _cierre in ('politica', 'pestillo'):
+            self.actions.gripper_action = AcoplePinza3Cfg(asset_name="robot", auto_cierre=False, pestillo_politica=(_cierre == 'pestillo'), placa_vel_max=_vel_placa)
+        else:
+            self.actions.gripper_action = AcoplePinza3Cfg(asset_name="robot", auto_cierre=_os.environ.get('XARM_SIN_L3', '0') != '1', auto_incl_max_deg=8.0, placa_vel_max=_vel_placa)  # B1 andamio; B2: quitar auto_cierre
 
         # Meta relativa a la base del robot: rangos PROVISIONALES (ver META_*); body_name verificado (existe "base_link")
         self.commands.object_pose.body_name = "base_link"
@@ -250,7 +283,11 @@ class Pinza3TomateEnvCfg(LiftEnvCfg):
         self.events.empezar_en_agarre_abierta = EventTerm(func=empezar_en_previo, mode="reset", params={"prob": 0.0, "q": Q_AGARRE_ABIERTA_T0})  # 19-nov: L5 quitada (antes 0.5)  # L5 19-nov: curriculo inverso
         self.events.empezar_en_agarre = EventTerm(func=empezar_en_previo, mode="reset", params={"prob": 0.0, "q": Q_AGARRE_T0, "cerrar": True})
         if ANILLO_TOMATE is not None:  # 11-dic: tomate en sector de anillo; va DESPUES de reset_object_position
-            self.events.reset_tomate_anillo = EventTerm(func=reset_tomate_anillo, mode='reset', params={'r_min': ANILLO_TOMATE[0], 'r_max': ANILLO_TOMATE[1], 'ang_deg': (ANILLO_TOMATE[2], ANILLO_TOMATE[3]), **_PARAMS_ALTURAS})
+            if ESCALERA:  # 17-dic: reset_escalones va ANTES del evento del tomate
+                self.events.reset_escalones = EventTerm(func=reset_escalones, mode='reset', params=dict(_PARAMS_ESCALONES))
+                self.events.reset_tomate_anillo = EventTerm(func=reset_tomate_anillo_escalera, mode='reset', params={'r_min': ANILLO_TOMATE[0], 'r_max': ANILLO_TOMATE[1], 'ang_deg': (ANILLO_TOMATE[2], ANILLO_TOMATE[3]), **_PARAMS_ESCALERA})
+            else:
+                self.events.reset_tomate_anillo = EventTerm(func=reset_tomate_anillo, mode='reset', params={'r_min': ANILLO_TOMATE[0], 'r_max': ANILLO_TOMATE[1], 'ang_deg': (ANILLO_TOMATE[2], ANILLO_TOMATE[3]), **_PARAMS_ALTURAS})
         if INVERSO_PROB > 0:  # 11-dic: curriculo inverso por posicion (arranca sobre el tomate); va DESPUES del anillo
             self.events.empezar_sobre_tomate = EventTerm(func=empezar_sobre_tomate, mode='reset', params={'prob': INVERSO_PROB, 'tabla': '~/xarm6_lab/xarm6_tasks/tabla_previo_pinza3.json'})
         self.rewards.action_rate.weight = -5e-3  # EMA: vuelve a -5e-3
