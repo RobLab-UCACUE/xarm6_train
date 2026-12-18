@@ -191,10 +191,11 @@ class Pinza3TomateEnvCfg(LiftEnvCfg):
         )
         _cierre = _os.environ.get('XARM_CIERRE', '')  # '' = comportamiento previo (XARM_SIN_L3); 'politica' | 'pestillo' | 'regla'
         _vel_placa = float(_os.environ.get('XARM_PLACA_VEL', '0'))  # m/s; 0 = apagado
+        _dist = float(_os.environ.get("XARM_PESTILLO_DIST", "0"))  # m; 0 = sin compuerta del pestillo
         if _cierre == 'regla':
             self.actions.gripper_action = AcoplePinza3Cfg(asset_name="robot", auto_cierre=True, auto_incl_max_deg=0.0, auto_reabre=10.0, placa_vel_max=_vel_placa)
         elif _cierre in ('politica', 'pestillo'):
-            self.actions.gripper_action = AcoplePinza3Cfg(asset_name="robot", auto_cierre=False, pestillo_politica=(_cierre == 'pestillo'), placa_vel_max=_vel_placa)
+            self.actions.gripper_action = AcoplePinza3Cfg(asset_name="robot", auto_cierre=False, pestillo_politica=(_cierre == 'pestillo'), placa_vel_max=_vel_placa, pestillo_dist_max=_dist)
         else:
             self.actions.gripper_action = AcoplePinza3Cfg(asset_name="robot", auto_cierre=_os.environ.get('XARM_SIN_L3', '0') != '1', auto_incl_max_deg=8.0, placa_vel_max=_vel_placa)  # B1 andamio; B2: quitar auto_cierre
 

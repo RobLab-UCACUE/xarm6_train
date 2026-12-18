@@ -60,7 +60,12 @@ class AcoplePinza3(ActionTerm):
         if self.cfg.auto_cierre:
             cierra = self._decidir_cierre_auto()  # B1: se ignora la accion de la politica
         elif self.cfg.pestillo_politica:
-            self._cerrada = self._cerrada | (actions[:, 0] < 0)  # pestillo: cerrada hasta el reinicio del episodio
+            orden = actions[:, 0] < 0
+            if self.cfg.pestillo_dist_max > 0.0:  # 18-dic: compuerta, la orden de cerrar solo cuenta con la punta cerca del tomate
+                tomate = self._env.scene[self.cfg.object_name].data.root_pos_w.torch
+                punta = self._env.scene[self.cfg.ee_frame_name].data.target_pos_w.torch[..., 0, :]
+                orden = orden & (torch.linalg.norm(tomate - punta, dim=1) < self.cfg.pestillo_dist_max)
+            self._cerrada = self._cerrada | orden  # pestillo: cerrada hasta el reinicio del episodio
             cierra = self._cerrada
         else:
             cierra = actions[:, 0] < 0
@@ -138,5 +143,6 @@ class AcoplePinza3Cfg(ActionTermCfg):
     auto_incl_max_deg: float = 0.0  # 2-dic (opcion C): > 0 = el cierre automatico exige inclinacion < este valor (grados desde la vertical); 0 = desactivado
     pestillo_politica: bool = False  # 17-dic: si True (y sin auto_cierre), una orden de cerrar de la politica queda latcheada hasta el reinicio
     placa_vel_max: float = 0.0  # 17-dic: m/s, velocidad maxima del objetivo de la placa (0 = apagado = salto instantaneo)
+    pestillo_dist_max: float = 0.0  # 18-dic: m; > 0 = el pestillo solo engancha si la punta esta a menos de esta distancia 3D del centro del tomate; 0 = sin compuerta
     object_name: str = "object"
     ee_frame_name: str = "ee_frame"
